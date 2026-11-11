@@ -595,6 +595,25 @@ See song-library/README.md for scope, evidence and the continuation prompt.
   This completes preparation; native Windows/game acceptance and the user's
   older-song duplicate review remain pending.
 
+- [x] **DCF-LIB-020 [P0]** Complete the Avenged Sevenfold missing-recording catalog
+  preparation pass, prioritizing two pedals. Batches 45–51 append 95 Pro Drums /
+  Expert charts, including Almost Easy, Bat Country and Nobody, without repeating
+  the 22 previously published recordings. 51 editions contain 9,691 optional
+  kicks and one declares full 2x in ordinary notes; 43 retain unverified 2x.
+  All 555 runtime assets, 228 full audio decodes, 208,186 base gems and seven ZIPs
+  pass verification; 28 separate source imports preserve combined kick totals.
+  Isolated stdlib CLI checks rebuild native formats, run three fresh Onyx builds
+  and validate 25 real acquisition conversions as caches. Offline resume preserves
+  bytes/size/mtime; final helper/index/recipe pins pass. The 178 core tests, 19 DSP
+  checks and configured gates pass. Earlier recipes/helpers, Onyx corrections,
+  optional Nightmare, Qobuz coverage and frozen studies are preserved; only the
+  recovery index pin changes. Reports cover 122 groups/440 source candidates;
+  The Rev Drum Solo remains blocked by its public original returning HTML.
+  See song-library/AVENGED-SEVENFOLD.md and
+  docs/library-avenged-sevenfold-verification.md. This completes the preparation
+  pass, not worldwide discography coverage, native Windows/game acceptance or
+  the explicitly deferred review of pre-project duplicates.
+
 No real songs were searched, downloaded, converted or verified in the game during
 the organization slice. DCF-LIB-001 completion does not complete the workstream.
 The subsequent metadata-export slice captured the playlist only; it did not

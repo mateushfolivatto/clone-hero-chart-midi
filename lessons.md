@@ -352,3 +352,21 @@ finding. This file supplements the backlog; it does not redefine task completion
     record the new curated outcome separately. Five other charts' optional kicks
     and the paired Beauty 1x/2x comparison verify that title labels alone are weaker
     than actual note/source evidence.
+
+## 2026-11-11 — Avenged Sevenfold edition selection
+
+54. **A changelog can describe another pedal edition.** Tension and The Fight
+    mention replacing a 2x link, but the default selected URLs returned v3 1x
+    packages. Inspect the actual publication filename and notes, rather than
+    treating every textual 2x mention as a source claim. The real v3 2x originals
+    have 175/four optional kicks and preserve 870/656 combined kicks through Onyx.
+    Their separately prepared 1x editions have 806/653 kicks: optional count is
+    not necessarily the difference between editions because base/optional coding
+    can change. Verify each source's own combined total and retain source pairing.
+55. **Legacy source-ID prefixes are not unique staging identities.** Distinct old
+    RhythmVerse IDs share their first eight characters; preparing a replacement
+    edition in the same scratch song directory caused FileExistsError. Use a
+    separate acquisition root or a full-ID hash for new private staging, verify
+    source/output hashes and preserve the published folder/recipe identities.
+    The A7X pass resumed with hashed staging suffixes; old helpers/recipes stayed
+    byte-identical, and selected source/runtime hashes were checked again.

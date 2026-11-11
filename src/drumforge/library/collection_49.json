@@ -1,0 +1,1594 @@
+{
+  "schema_version": 1,
+  "batch_number": 49,
+  "collection_folder": "MixDrumRock - Lote 49 - Avenged Sevenfold",
+  "archive_name": "MixDrumRock-lote-49.zip",
+  "game_verified": false,
+  "drum_mode": "pro",
+  "theme": "avenged-sevenfold",
+  "theme_label": "Avenged Sevenfold",
+  "edition_group": "studio_and_other",
+  "songs": [
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "So Far Away",
+      "file_id": "encore_348252_fd9a4125",
+      "source_url": "https://drive.google.com/file/d/1YzJIaSG9H5wc5p6O25d5KwCOOpxcYKel/view",
+      "download_url": "https://drive.google.com/uc?export=download&id=1YzJIaSG9H5wc5p6O25d5KwCOOpxcYKel",
+      "archive_format": "sng",
+      "folder": "Avenged Sevenfold - So Far Away [encore34]",
+      "charter": "Harmonix",
+      "set_pro_drums": false,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "mid",
+          "expert_note_on_count": 1437,
+          "kick_note_on_count": 380,
+          "expert_plus_kick_note_on_count": 0,
+          "kick_note_on_count_with_2x": 380,
+          "tom_marker_count": 57,
+          "last_expert_onset_seconds": 322.291,
+          "validation_scope": "conductor and PART DRUMS; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 7,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "So Far Away",
+        "file_id": "encore_348252_fd9a4125",
+        "source_url": "https://drive.google.com/file/d/1YzJIaSG9H5wc5p6O25d5KwCOOpxcYKel/view",
+        "download_url": "https://drive.google.com/file/d/1YzJIaSG9H5wc5p6O25d5KwCOOpxcYKel/view",
+        "game": "ch",
+        "catalog": "encore",
+        "catalog_pro_drums": true,
+        "catalog_five_lane": false,
+        "catalog_has_2x": false,
+        "encore_chart_id": 348252,
+        "catalog_charter": "Harmonix",
+        "notes": "",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "drive:1YzJIaSG9H5wc5p6O25d5KwCOOpxcYKel",
+        "declared_two_pedals": false,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "album.jpg",
+          "name": "album.jpg",
+          "sha256": "bf8908c4c1c0f75610545a7bf855da2aae329a27e218834a7e3357bc8f0bf5a0"
+        },
+        {
+          "archive_name": "drums_1.opus",
+          "name": "drums_1.opus",
+          "sha256": "a797061185f14bf5f93ed41c317036ca194ce85de1432c67c8975c743b8b8295"
+        },
+        {
+          "archive_name": "drums_2.opus",
+          "name": "drums_2.opus",
+          "sha256": "4d2042d197eda53d6645a631cb6b7d90cbea7693d60fad3277526ddf9331be8f"
+        },
+        {
+          "archive_name": "guitar.opus",
+          "name": "guitar.opus",
+          "sha256": "c18336d27f884749b223db74fa564d0c8d783ec224732224b5d727857e2ed7c3"
+        },
+        {
+          "archive_name": "keys.opus",
+          "name": "keys.opus",
+          "sha256": "4ce1fba15437fa7c6846610899cc49beef74102a1e47451951c8280c852d0486"
+        },
+        {
+          "archive_name": "notes.mid",
+          "name": "notes.mid",
+          "sha256": "abb8470923a85843735a0258335b88f41cf872fc06b1b48d9338d17f7caae1c5"
+        },
+        {
+          "archive_name": "rhythm.opus",
+          "name": "rhythm.opus",
+          "sha256": "0a23c3732727ec840463717d461db22685cd465943cfb674ce02e8a69266f2ed"
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "5256f2016f480a01b9caea8fccbb57347c185990001b3b7a31e65e33303ec069"
+        },
+        {
+          "archive_name": "song.opus",
+          "name": "song.opus",
+          "sha256": "82cb1e451206aa4b3121792fa74f5c27fa96ea198239a0b5bfa5d2ca12a15c10"
+        },
+        {
+          "archive_name": "vocals.opus",
+          "name": "vocals.opus",
+          "sha256": "40c549983157f0f9864dfd265aa590fd9053f2730df8e688e23305409aa46ae2"
+        }
+      ],
+      "archive_sha256": "9916159436d707bb5380dad4907914226a5f8ca774644c25b625a0ebe51d5e51",
+      "archive_bytes": 23740319,
+      "prepared_bytes": 23739850,
+      "double_kick": {
+        "confirmed": false,
+        "status": "unverified",
+        "optional_kick_notes": 0,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "No optional Expert+ notes or verified full-2x claim in the selected source; release-history mentions of another 2x link do not establish support."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "sofaraway",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "studio_and_other"
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "STATICA",
+      "file_id": "fe9e30ac9f2040938a217b761712a828",
+      "source_url": "https://rhythmverse.co/songfile/fe9e30ac9f2040938a217b761712a828",
+      "download_url": "https://rhythmverse.co/download_file/mrdrummerboy97/fe9e30ac9f2040938a217b761712a828/STATICA.zip",
+      "archive_format": "zip",
+      "folder": "Avenged Sevenfold - STATICA [fe9e30ac]",
+      "charter": "<color=#ff0000\">M<color=#bf0240\">r<color=#800480\">D<color=#4005bf\">r<color=#0007ff\">u<color=#3306cc\">m<color=#660499\">m<color=#990366\">e<color=#cc0133\">r<color=#ff0000\">b<color=#bf0240\">o<color=#800480\">y<color=#4005bf\">9<color=#0007ff\">7",
+      "set_pro_drums": true,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "chart",
+          "expert_note_on_count": 1599,
+          "kick_note_on_count": 422,
+          "expert_plus_kick_note_on_count": 0,
+          "kick_note_on_count_with_2x": 422,
+          "cymbal_marker_count": 549,
+          "last_expert_onset_seconds": 327.858,
+          "validation_scope": "ExpertDrums and tempo map; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 1,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "STATICA",
+        "file_id": "fe9e30ac9f2040938a217b761712a828",
+        "source_url": "https://rhythmverse.co/songfile/fe9e30ac9f2040938a217b761712a828",
+        "download_url": "https://rhythmverse.co/download_file/mrdrummerboy97/fe9e30ac9f2040938a217b761712a828/STATICA.zip",
+        "game": "ch",
+        "catalog": "rhythmverse",
+        "catalog_pro_drums": 0,
+        "catalog_five_lane": false,
+        "catalog_has_2x": false,
+        "catalog_charter": null,
+        "notes": "",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "https://rhythmverse.co/download_file/mrdrummerboy97/fe9e30ac9f2040938a217b761712a828/STATICA.zip",
+        "declared_two_pedals": false,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "STATICA/album.jpg",
+          "name": "album.jpg",
+          "sha256": "fc0dcd1f12882be1e6f71aada5d53340f692dd116dc263bfcbce734b295e95f8"
+        },
+        {
+          "archive_name": "STATICA/background.png",
+          "name": "background.png",
+          "sha256": "071701fd6cbee8f776e682db48d53be9b52b34d7e1d9d0cbeb568bdbd949377c"
+        },
+        {
+          "archive_name": "STATICA/notes.chart",
+          "name": "notes.chart",
+          "sha256": "2bb278240f6d1e4a88e08a0b52ebc834d2c67912efdb462233d91beda0358cdc"
+        },
+        {
+          "archive_name": "STATICA/song.ini",
+          "name": "song.ini",
+          "sha256": "7d31638a4674fa00a474bef791fdcaac849a9761fd641cd57d871c3403f5cb73"
+        },
+        {
+          "archive_name": "STATICA/song.ogg",
+          "name": "song.ogg",
+          "sha256": "89e7b3cb849ce8649e639d47de5e703c39e6795c3ff807d27b9fce268a53c89b"
+        }
+      ],
+      "archive_sha256": "809e5b8b28ba95f5c7a82f8db9baf01cd844a0350c40d80bcdb418f39e8bdffc",
+      "archive_bytes": 8987642,
+      "prepared_bytes": 9158682,
+      "double_kick": {
+        "confirmed": false,
+        "status": "unverified",
+        "optional_kick_notes": 0,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "No optional Expert+ notes or verified full-2x claim in the selected source; release-history mentions of another 2x link do not establish support."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "statica",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "studio_and_other"
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "St. James",
+      "file_id": "encore_354619_3ccb8959",
+      "source_url": "https://drive.google.com/file/d/1MhZqG9DYkYK0GRAGwEmHlzcyXw2Y0Os_/view",
+      "download_url": "https://drive.google.com/uc?export=download&id=1MhZqG9DYkYK0GRAGwEmHlzcyXw2Y0Os_",
+      "archive_format": "zip",
+      "folder": "Avenged Sevenfold - St. James [encore35]",
+      "charter": "LMBECIL1832",
+      "set_pro_drums": true,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "chart",
+          "expert_note_on_count": 2135,
+          "kick_note_on_count": 926,
+          "expert_plus_kick_note_on_count": 0,
+          "kick_note_on_count_with_2x": 926,
+          "cymbal_marker_count": 784,
+          "last_expert_onset_seconds": 289.0,
+          "validation_scope": "ExpertDrums and tempo map; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 1,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "St. James",
+        "file_id": "encore_354619_3ccb8959",
+        "source_url": "https://drive.google.com/file/d/1MhZqG9DYkYK0GRAGwEmHlzcyXw2Y0Os_/view",
+        "download_url": "https://drive.google.com/file/d/1MhZqG9DYkYK0GRAGwEmHlzcyXw2Y0Os_/view",
+        "game": "ch",
+        "catalog": "encore",
+        "catalog_pro_drums": false,
+        "catalog_five_lane": false,
+        "catalog_has_2x": false,
+        "encore_chart_id": 354619,
+        "catalog_charter": "LMBECIL1832",
+        "notes": "",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "drive:1MhZqG9DYkYK0GRAGwEmHlzcyXw2Y0Os_",
+        "declared_two_pedals": false,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "Avenged Sevenfold - St. James [LMBECIL1832]/album.png",
+          "name": "album.png",
+          "sha256": "afbe91d63a9fc6e7d98d2a9adbfba8a1abd05503e8235c0a80da43a17c877e51"
+        },
+        {
+          "archive_name": "Avenged Sevenfold - St. James [LMBECIL1832]/notes.chart",
+          "name": "notes.chart",
+          "sha256": "d7e1a1730043f8c0c368f15760309a9ecab19efa63331a0e2b3736afb020fd5e"
+        },
+        {
+          "archive_name": "Avenged Sevenfold - St. James [LMBECIL1832]/song.ini",
+          "name": "song.ini",
+          "sha256": "8e9388006066f1f5bd3898d3a692ba435492c580700b0e03abd8f97792847f83"
+        },
+        {
+          "archive_name": "Avenged Sevenfold - St. James [LMBECIL1832]/song.ogg",
+          "name": "song.ogg",
+          "sha256": "81530ac31d532cad41beb7dedaed0b03e32fab7ba84856d0b65af286e998f34d"
+        }
+      ],
+      "archive_sha256": "db0a8df06531f4e0ffd867efff03afd2d557c03e14b910e8cc52c096ddfa5c7e",
+      "archive_bytes": 10367855,
+      "prepared_bytes": 10471597,
+      "double_kick": {
+        "confirmed": false,
+        "status": "unverified",
+        "optional_kick_notes": 0,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "No optional Expert+ notes or verified full-2x claim in the selected source; release-history mentions of another 2x link do not establish support."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "stjames",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "studio_and_other"
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Streets",
+      "file_id": "encore_349375_2fbf3f24",
+      "source_url": "https://drive.google.com/drive/folders/1AQaQG0VVP_byV5ky_b58osXq-KFpOwa7",
+      "download_url": "https://drive.google.com/drive/folders/1AQaQG0VVP_byV5ky_b58osXq-KFpOwa7",
+      "archive_format": "files",
+      "folder": "Avenged Sevenfold - Streets [encore34]",
+      "charter": "metalli3212",
+      "set_pro_drums": false,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "mid",
+          "expert_note_on_count": 2084,
+          "kick_note_on_count": 693,
+          "expert_plus_kick_note_on_count": 0,
+          "kick_note_on_count_with_2x": 693,
+          "tom_marker_count": 205,
+          "last_expert_onset_seconds": 180.351,
+          "validation_scope": "conductor and PART DRUMS; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 4,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "Streets",
+        "file_id": "encore_349375_2fbf3f24",
+        "source_url": "https://drive.google.com/drive/folders/1AQaQG0VVP_byV5ky_b58osXq-KFpOwa7",
+        "download_url": "https://drive.google.com/drive/folders/1AQaQG0VVP_byV5ky_b58osXq-KFpOwa7",
+        "game": "ch",
+        "catalog": "encore",
+        "catalog_pro_drums": true,
+        "catalog_five_lane": false,
+        "catalog_has_2x": false,
+        "encore_chart_id": 349375,
+        "catalog_charter": "metalli3212",
+        "notes": "",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "drive:1AQaQG0VVP_byV5ky_b58osXq-KFpOwa7",
+        "declared_two_pedals": false,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "album.jpg",
+          "name": "album.jpg",
+          "sha256": "d0887b487f758dd3227910cfa559da80da3b7693b99bd94c75926bc86ed2e557",
+          "download_url": "https://drive.google.com/uc?export=download&id=1g3UNgD6hs5ZtLao5ubMiBvhio6OsqkBV",
+          "source_sha256": "d0887b487f758dd3227910cfa559da80da3b7693b99bd94c75926bc86ed2e557",
+          "bytes": 276164
+        },
+        {
+          "archive_name": "background.jpg",
+          "name": "background.jpg",
+          "sha256": "67c2e1f66e03ca18cbc9fe819dc4b58d793846f195dffcba63a59a0b1255263c",
+          "download_url": "https://drive.google.com/uc?export=download&id=13wQ9AqmehhIa-68R4DuQilZxpWmCACLM",
+          "source_sha256": "67c2e1f66e03ca18cbc9fe819dc4b58d793846f195dffcba63a59a0b1255263c",
+          "bytes": 226855
+        },
+        {
+          "archive_name": "bass.wav",
+          "name": "bass.wav",
+          "sha256": "dbf7d75f6c15e7bb27896ce89d7c448f0d17d80668af8278ea305d9f3193283a",
+          "download_url": "https://drive.google.com/uc?export=download&id=1t6dJkeqVigtNNf27oYo8C6Vr94rWo4U_",
+          "source_sha256": "dbf7d75f6c15e7bb27896ce89d7c448f0d17d80668af8278ea305d9f3193283a",
+          "bytes": 33532628
+        },
+        {
+          "archive_name": "drums.wav",
+          "name": "drums.wav",
+          "sha256": "c694917741f5511e76207861e91e5926199f43b356339fd2d4f572beec87b12a",
+          "download_url": "https://drive.google.com/uc?export=download&id=1JP0RsZsBqQztNwkQ4ap9p9PgFIgSGas8",
+          "source_sha256": "c694917741f5511e76207861e91e5926199f43b356339fd2d4f572beec87b12a",
+          "bytes": 33532628
+        },
+        {
+          "archive_name": "guitar.wav",
+          "name": "guitar.wav",
+          "sha256": "6dbee8b153e665efd4e08c2dc257e3e2da43544cb75ba71a61644bfe7be857a8",
+          "download_url": "https://drive.google.com/uc?export=download&id=1yIUD9oX6yowKzm-shqy-30yaiUOM2hbZ",
+          "source_sha256": "6dbee8b153e665efd4e08c2dc257e3e2da43544cb75ba71a61644bfe7be857a8",
+          "bytes": 33532628
+        },
+        {
+          "archive_name": "notes.mid",
+          "name": "notes.mid",
+          "sha256": "6f677e150ec8fe0721e7e2d1b0fb6164e50bb79e96759457d01de45e41814207",
+          "download_url": "https://drive.google.com/uc?export=download&id=1G7z_bVFKiCvZwf2TwDr-AWtSFSvih_Gt",
+          "source_sha256": "6f677e150ec8fe0721e7e2d1b0fb6164e50bb79e96759457d01de45e41814207",
+          "bytes": 44402
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "2a1f5074d1817488e5e74e4e20e79fe1e15b60527f9a6504fd5abd3b0b3db760",
+          "download_url": "https://drive.google.com/uc?export=download&id=1plSgjMEms70G5pGBNmJCn1rugDe14ksb",
+          "source_sha256": "2a1f5074d1817488e5e74e4e20e79fe1e15b60527f9a6504fd5abd3b0b3db760",
+          "bytes": 796
+        },
+        {
+          "archive_name": "vocals.wav",
+          "name": "vocals.wav",
+          "sha256": "a427f6543a6e09a6d0efc7e13eb81eec32614f5c6af95b0dcac3ccc94da02787",
+          "download_url": "https://drive.google.com/uc?export=download&id=107ta-wfvudpPVtRZFDRsH3mPvwwxBZi7",
+          "source_sha256": "a427f6543a6e09a6d0efc7e13eb81eec32614f5c6af95b0dcac3ccc94da02787",
+          "bytes": 33532628
+        }
+      ],
+      "prepared_bytes": 134678729,
+      "double_kick": {
+        "confirmed": false,
+        "status": "unverified",
+        "optional_kick_notes": 0,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "No optional Expert+ notes or verified full-2x claim in the selected source; release-history mentions of another 2x link do not establish support."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "streets",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "studio_and_other"
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Strength of the World",
+      "file_id": "encore_543896_15a13244",
+      "source_url": "https://drive.google.com/drive/folders/1MB-PzwFP5tIZZEvAtDs3RxZk6NV7_xFV",
+      "download_url": "https://drive.google.com/drive/folders/1MB-PzwFP5tIZZEvAtDs3RxZk6NV7_xFV",
+      "archive_format": "files",
+      "folder": "Avenged Sevenfold - Strength of the World [encore54]",
+      "charter": "Hoph2o",
+      "set_pro_drums": false,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "mid",
+          "expert_note_on_count": 2957,
+          "kick_note_on_count": 796,
+          "expert_plus_kick_note_on_count": 24,
+          "kick_note_on_count_with_2x": 820,
+          "tom_marker_count": 177,
+          "last_expert_onset_seconds": 547.5,
+          "validation_scope": "conductor and PART DRUMS; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 2,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "Strength of the World",
+        "file_id": "encore_543896_15a13244",
+        "source_url": "https://drive.google.com/drive/folders/1MB-PzwFP5tIZZEvAtDs3RxZk6NV7_xFV",
+        "download_url": "https://drive.google.com/drive/folders/1MB-PzwFP5tIZZEvAtDs3RxZk6NV7_xFV",
+        "game": "ch",
+        "catalog": "encore",
+        "catalog_pro_drums": true,
+        "catalog_five_lane": false,
+        "catalog_has_2x": true,
+        "encore_chart_id": 543896,
+        "catalog_charter": "Hoph2o",
+        "notes": "",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "drive:1MB-PzwFP5tIZZEvAtDs3RxZk6NV7_xFV",
+        "declared_two_pedals": true,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "album.jpg",
+          "name": "album.jpg",
+          "sha256": "3fe23e30b1cd88f28ec9e490db67e6aad1fa2e6c380adf1a37c779cd5c19837b",
+          "download_url": "https://drive.google.com/uc?export=download&id=1TfevL_kEoinBpiL1M-aTrYft3cQ95X6W",
+          "source_sha256": "3fe23e30b1cd88f28ec9e490db67e6aad1fa2e6c380adf1a37c779cd5c19837b",
+          "bytes": 232049
+        },
+        {
+          "archive_name": "crowd.ogg",
+          "name": "crowd.ogg",
+          "sha256": "9bccce2f15313b015214b6ed91af0ffb4dacce6a03d85e69cfad57a0bb11d3e2",
+          "download_url": "https://drive.google.com/uc?export=download&id=1TZnBZrx6x_KSA3aMcYS_WWCUP6gva_iO",
+          "source_sha256": "9bccce2f15313b015214b6ed91af0ffb4dacce6a03d85e69cfad57a0bb11d3e2",
+          "bytes": 55322
+        },
+        {
+          "archive_name": "notes.mid",
+          "name": "notes.mid",
+          "sha256": "1a5427f6ffe8aefba799c0773c4ded8211d229692c1664853e0257a784030468",
+          "download_url": "https://drive.google.com/uc?export=download&id=1TWFJyjwYtLrlul84BpekuuW2bYGZ4orn",
+          "source_sha256": "1a5427f6ffe8aefba799c0773c4ded8211d229692c1664853e0257a784030468",
+          "bytes": 91043
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "7b008d2d5e1cb5e349c3380b74d9b90b29e4768d0b058b23ff5699873bd73751",
+          "download_url": "https://drive.google.com/uc?export=download&id=1TVxRgAZtslFW3hkK3Ykrrr22yPSbAY0W",
+          "source_sha256": "7b008d2d5e1cb5e349c3380b74d9b90b29e4768d0b058b23ff5699873bd73751",
+          "bytes": 622
+        },
+        {
+          "archive_name": "song.ogg",
+          "name": "song.ogg",
+          "sha256": "a3049088b22e3aa4a4bceade07a00528944133728835e8065010f206def7879e",
+          "download_url": "https://drive.google.com/uc?export=download&id=1TVBBuhqpkZeWVFVH8rbw6cqzPcnyMKIY",
+          "source_sha256": "a3049088b22e3aa4a4bceade07a00528944133728835e8065010f206def7879e",
+          "bytes": 16600903
+        }
+      ],
+      "prepared_bytes": 16979939,
+      "double_kick": {
+        "confirmed": true,
+        "status": "confirmed_expert_plus",
+        "optional_kick_notes": 24,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "Actual optional Expert+ notes inspected."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "strengthoftheworld",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "studio_and_other"
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Sunny Disposition",
+      "file_id": "encore_448746_8f744a6e",
+      "source_url": "https://drive.google.com/drive/folders/1-102JJipyrblNyIFdnVD6iDQjOIaJtvy",
+      "download_url": "https://drive.google.com/drive/folders/1-102JJipyrblNyIFdnVD6iDQjOIaJtvy",
+      "archive_format": "files",
+      "folder": "Avenged Sevenfold - Sunny Disposition [encore44]",
+      "charter": "Youngblood",
+      "set_pro_drums": true,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "chart",
+          "expert_note_on_count": 2893,
+          "kick_note_on_count": 806,
+          "expert_plus_kick_note_on_count": 130,
+          "kick_note_on_count_with_2x": 936,
+          "cymbal_marker_count": 1011,
+          "last_expert_onset_seconds": 381.016,
+          "validation_scope": "ExpertDrums and tempo map; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 1,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "Sunny Disposition",
+        "file_id": "encore_448746_8f744a6e",
+        "source_url": "https://drive.google.com/drive/folders/1-102JJipyrblNyIFdnVD6iDQjOIaJtvy",
+        "download_url": "https://drive.google.com/drive/folders/1-102JJipyrblNyIFdnVD6iDQjOIaJtvy",
+        "game": "ch",
+        "catalog": "encore",
+        "catalog_pro_drums": false,
+        "catalog_five_lane": false,
+        "catalog_has_2x": true,
+        "encore_chart_id": 448746,
+        "catalog_charter": "Youngblood",
+        "notes": "",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "drive:1-102JJipyrblNyIFdnVD6iDQjOIaJtvy",
+        "declared_two_pedals": true,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "album.jpeg",
+          "name": "album.jpeg",
+          "sha256": "73fa353311b38714802dfd0b0ebd6d7a8f7fe763d2120d2625f2317f5428e6a2",
+          "download_url": "https://drive.google.com/uc?export=download&id=1ox6jxPYRHRl8O17KldAWYjmDzCxSfgVX",
+          "source_sha256": "73fa353311b38714802dfd0b0ebd6d7a8f7fe763d2120d2625f2317f5428e6a2",
+          "bytes": 8399
+        },
+        {
+          "archive_name": "background.jpg",
+          "name": "background.jpg",
+          "sha256": "57c33c6a66a65f7b33c20062080efb41e001ab234e7a855722b7cce3891c461a",
+          "download_url": "https://drive.google.com/uc?export=download&id=1-cPswToUcSHgaUBj2FO1ggafjGNXhT0C",
+          "source_sha256": "57c33c6a66a65f7b33c20062080efb41e001ab234e7a855722b7cce3891c461a",
+          "bytes": 406386
+        },
+        {
+          "archive_name": "notes.chart",
+          "name": "notes.chart",
+          "sha256": "f2fdaca139b992849aa13976047bf21e00272c8e0f6ecdc3e93e1446c617a32b",
+          "download_url": "https://drive.google.com/uc?export=download&id=1MoBmSx8B1P7WgD2_8dJdYVSCAUw-OtQL",
+          "source_sha256": "f2fdaca139b992849aa13976047bf21e00272c8e0f6ecdc3e93e1446c617a32b",
+          "bytes": 93399
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "4adbbc9954f0ab878c3a865dbe849889568c064bec3915f8322c951758ce77aa",
+          "download_url": "https://drive.google.com/uc?export=download&id=1B1xAzCjut-YnB_AsozoENMdDVfpXUz_V",
+          "source_sha256": "583c13772deddf9067f1cdca867123ae399d729a3d2d57ade45eccf34b367563",
+          "bytes": 443
+        },
+        {
+          "archive_name": "song.ogg",
+          "name": "song.ogg",
+          "sha256": "02f7c1e39ef41b195ffa366a3974bf012e07b626624b247feae9c96b2b1f18e1",
+          "download_url": "https://drive.google.com/uc?export=download&id=1Ki_RqtchZZB-rV5uaDBau4gW0e9RjrBM",
+          "source_sha256": "02f7c1e39ef41b195ffa366a3974bf012e07b626624b247feae9c96b2b1f18e1",
+          "bytes": 12260805
+        }
+      ],
+      "prepared_bytes": 12769433,
+      "double_kick": {
+        "confirmed": true,
+        "status": "confirmed_expert_plus",
+        "optional_kick_notes": 130,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "Actual optional Expert+ notes inspected."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "sunnydisposition",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "studio_and_other"
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Tension",
+      "file_id": "5f791249c146c3.99929184",
+      "source_url": "https://rhythmverse.co/songfile/5f791249c146c3.99929184",
+      "download_url": "https://www.mediafire.com/file/57nujsf6v25h9q4/A7x_Tensionv32x_rb3con/file",
+      "archive_format": "onyx",
+      "folder": "Avenged Sevenfold - Tension [30cdaf27f875]",
+      "charter": "nicholasp248",
+      "set_pro_drums": false,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "mid",
+          "expert_note_on_count": 1939,
+          "kick_note_on_count": 695,
+          "expert_plus_kick_note_on_count": 175,
+          "kick_note_on_count_with_2x": 870,
+          "tom_marker_count": 181,
+          "last_expert_onset_seconds": 275.893,
+          "validation_scope": "conductor and PART DRUMS; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 1,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "Tension",
+        "file_id": "5f791249c146c3.99929184",
+        "source_url": "https://rhythmverse.co/songfile/5f791249c146c3.99929184",
+        "download_url": "http://www.mediafire.com/file/57nujsf6v25h9q4/A7x_Tensionv32x_rb3con/file",
+        "game": "rb3xbox",
+        "catalog": "rhythmverse",
+        "catalog_pro_drums": 0,
+        "catalog_five_lane": false,
+        "catalog_has_2x": false,
+        "catalog_charter": null,
+        "notes": "<p>05/03/19 - Replaced 2x link with correct song</p>",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "https://www.mediafire.com/file/57nujsf6v25h9q4/A7x_Tensionv32x_rb3con/file",
+        "declared_two_pedals": true,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "Avenged Sevenfold - Tension/album.png",
+          "name": "album.png",
+          "sha256": "4e4c92491b3a7ec5498a43450eda26510b6945e8db4c18ba7045fe9a1e19e62d"
+        },
+        {
+          "archive_name": "Avenged Sevenfold - Tension/notes.mid",
+          "name": "notes.mid",
+          "sha256": "861dac7afb8fc6f7d81baad4de6604d39464ada85a55cb42be9f5c47dd8b8cc8"
+        },
+        {
+          "archive_name": "Avenged Sevenfold - Tension/song.ini",
+          "name": "song.ini",
+          "sha256": "e743b147fd27441c9244cc23a288cfcd48074aa392c023967fdb71e0fa104e8f"
+        },
+        {
+          "archive_name": "Avenged Sevenfold - Tension/song.ogg",
+          "name": "song.ogg",
+          "sha256": "b7a88aaa74d33ca713888c1c2efbb5aa009385449daa8ba32aa28d975fa00468"
+        }
+      ],
+      "archive_sha256": "7ec538e8cfb64ca8272cf1ede9c014b1a35fc87998fd7ac0a21c1a1732ebfcbb",
+      "archive_bytes": 5554176,
+      "prepared_bytes": 5461404,
+      "double_kick": {
+        "confirmed": true,
+        "status": "confirmed_expert_plus",
+        "optional_kick_notes": 175,
+        "author_claim": true,
+        "author_claim_basis": "explicit original publication filename: A7x_Tensionv32x_rb3con",
+        "basis": "Actual optional Expert+ notes inspected.",
+        "paired_1x_source": "https://rhythmverse.co/songfile/5f791249c128f4.03439793",
+        "paired_1x_kicks": 806,
+        "source_kick_counts": {
+          "kick_note_on_count": 870,
+          "expert_plus_kick_note_on_count": 0,
+          "kick_note_on_count_with_2x": 870
+        },
+        "source_kick_total_preserved": true
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "tension",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "studio_and_other"
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "The Art Of Subconscious Illusion",
+      "file_id": "encore_349374_174146b2",
+      "source_url": "https://drive.google.com/drive/folders/1KL8iae1rxCehW725nyzFqmpZ4FnvafOB",
+      "download_url": "https://drive.google.com/drive/folders/1KL8iae1rxCehW725nyzFqmpZ4FnvafOB",
+      "archive_format": "files",
+      "folder": "Avenged Sevenfold - The Art Of Subconscious Illusion [encore34]",
+      "charter": "metalli3212",
+      "set_pro_drums": false,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "mid",
+          "expert_note_on_count": 1795,
+          "kick_note_on_count": 642,
+          "expert_plus_kick_note_on_count": 0,
+          "kick_note_on_count_with_2x": 642,
+          "tom_marker_count": 249,
+          "last_expert_onset_seconds": 215.899,
+          "validation_scope": "conductor and PART DRUMS; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 4,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "The Art Of Subconscious Illusion",
+        "file_id": "encore_349374_174146b2",
+        "source_url": "https://drive.google.com/drive/folders/1KL8iae1rxCehW725nyzFqmpZ4FnvafOB",
+        "download_url": "https://drive.google.com/drive/folders/1KL8iae1rxCehW725nyzFqmpZ4FnvafOB",
+        "game": "ch",
+        "catalog": "encore",
+        "catalog_pro_drums": true,
+        "catalog_five_lane": false,
+        "catalog_has_2x": false,
+        "encore_chart_id": 349374,
+        "catalog_charter": "metalli3212",
+        "notes": "",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "drive:1KL8iae1rxCehW725nyzFqmpZ4FnvafOB",
+        "declared_two_pedals": false,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "album.jpg",
+          "name": "album.jpg",
+          "sha256": "d0887b487f758dd3227910cfa559da80da3b7693b99bd94c75926bc86ed2e557",
+          "download_url": "https://drive.google.com/uc?export=download&id=1L2DmC2STKb0qFgWTob6CbIZd1ny0U1fY",
+          "source_sha256": "d0887b487f758dd3227910cfa559da80da3b7693b99bd94c75926bc86ed2e557",
+          "bytes": 276164
+        },
+        {
+          "archive_name": "background.jpg",
+          "name": "background.jpg",
+          "sha256": "67c2e1f66e03ca18cbc9fe819dc4b58d793846f195dffcba63a59a0b1255263c",
+          "download_url": "https://drive.google.com/uc?export=download&id=1437483-URNz7wZGmNpxRL0ZiOZjsYdbm",
+          "source_sha256": "67c2e1f66e03ca18cbc9fe819dc4b58d793846f195dffcba63a59a0b1255263c",
+          "bytes": 226855
+        },
+        {
+          "archive_name": "bass.wav",
+          "name": "bass.wav",
+          "sha256": "5525ab7701cbca39596fe0aaef68be6302f4ee02e08118084dec010e413c80ef",
+          "download_url": "https://drive.google.com/uc?export=download&id=189NHCHcUwWstZvvujtlsuqmA2oxEMj4D",
+          "source_sha256": "5525ab7701cbca39596fe0aaef68be6302f4ee02e08118084dec010e413c80ef",
+          "bytes": 40330376
+        },
+        {
+          "archive_name": "drums.wav",
+          "name": "drums.wav",
+          "sha256": "cc285ccab88a80d5007d007c4fff43d439434da468b7e330d2f6b3393ce3905a",
+          "download_url": "https://drive.google.com/uc?export=download&id=1YhVKSCEJIxntMGF6A9h05XDUp4Vbsjni",
+          "source_sha256": "cc285ccab88a80d5007d007c4fff43d439434da468b7e330d2f6b3393ce3905a",
+          "bytes": 40330376
+        },
+        {
+          "archive_name": "guitar.wav",
+          "name": "guitar.wav",
+          "sha256": "f09ea41df8d57b7547f8a0d8705d3c8a4cd1bad81e25eeb281f39de88e1512e4",
+          "download_url": "https://drive.google.com/uc?export=download&id=1-sfR4rsjsrfaMq1Lh0QwqO8VdhR1ms60",
+          "source_sha256": "f09ea41df8d57b7547f8a0d8705d3c8a4cd1bad81e25eeb281f39de88e1512e4",
+          "bytes": 40330376
+        },
+        {
+          "archive_name": "notes.mid",
+          "name": "notes.mid",
+          "sha256": "1b849106497999f4bfc73027bd798750b6fe225adf5313aec81235982d42f3f4",
+          "download_url": "https://drive.google.com/uc?export=download&id=1P_T_kJg0aNYQAsqChALXE6XK4ecMdxac",
+          "source_sha256": "1b849106497999f4bfc73027bd798750b6fe225adf5313aec81235982d42f3f4",
+          "bytes": 38821
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "a0e2f1440ca25aad0f1dd50eb554dbedd072378d144f8553c6cf0777dd4e544e",
+          "download_url": "https://drive.google.com/uc?export=download&id=18XHpsq9VoQ3c50paLGwiApO-fEEECiF-",
+          "source_sha256": "a0e2f1440ca25aad0f1dd50eb554dbedd072378d144f8553c6cf0777dd4e544e",
+          "bytes": 822
+        },
+        {
+          "archive_name": "vocals.wav",
+          "name": "vocals.wav",
+          "sha256": "1d21916abc2315d5619ed57d968d403630380d15f176a06dc6bc95702615a0b4",
+          "download_url": "https://drive.google.com/uc?export=download&id=1T8eMxPb-0JWNUpLtCZQGn67ojA7oRC-z",
+          "source_sha256": "1d21916abc2315d5619ed57d968d403630380d15f176a06dc6bc95702615a0b4",
+          "bytes": 40330376
+        }
+      ],
+      "prepared_bytes": 161864166,
+      "double_kick": {
+        "confirmed": false,
+        "status": "unverified",
+        "optional_kick_notes": 0,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "No optional Expert+ notes or verified full-2x claim in the selected source; release-history mentions of another 2x link do not establish support."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "theartofsubconsciousillusion",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "studio_and_other"
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "The Fight",
+      "file_id": "5f791249c0e855.10353648",
+      "source_url": "https://rhythmverse.co/songfile/5f791249c0e855.10353648",
+      "download_url": "https://www.mediafire.com/file/bt4c1e23c49nr39/A7x_TheFightv32x_rb3con/file",
+      "archive_format": "onyx",
+      "folder": "Avenged Sevenfold - The Fight [c63a921676d4]",
+      "charter": "nicholasp248",
+      "set_pro_drums": false,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "mid",
+          "expert_note_on_count": 1655,
+          "kick_note_on_count": 652,
+          "expert_plus_kick_note_on_count": 4,
+          "kick_note_on_count_with_2x": 656,
+          "tom_marker_count": 77,
+          "last_expert_onset_seconds": 248.4,
+          "validation_scope": "conductor and PART DRUMS; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 1,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "The Fight",
+        "file_id": "5f791249c0e855.10353648",
+        "source_url": "https://rhythmverse.co/songfile/5f791249c0e855.10353648",
+        "download_url": "http://www.mediafire.com/file/bt4c1e23c49nr39/A7x_TheFightv32x_rb3con/file",
+        "game": "rb3xbox",
+        "catalog": "rhythmverse",
+        "catalog_pro_drums": 0,
+        "catalog_five_lane": false,
+        "catalog_has_2x": false,
+        "catalog_charter": null,
+        "notes": "<p>[color=rgb(40,40,40)][font=helvetica]05/03/19 - Replaced 2x link with correct song[/font][/color]</p>",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "https://www.mediafire.com/file/bt4c1e23c49nr39/A7x_TheFightv32x_rb3con/file",
+        "declared_two_pedals": true,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "Avenged Sevenfold - The Fight/album.png",
+          "name": "album.png",
+          "sha256": "4e4c92491b3a7ec5498a43450eda26510b6945e8db4c18ba7045fe9a1e19e62d"
+        },
+        {
+          "archive_name": "Avenged Sevenfold - The Fight/notes.mid",
+          "name": "notes.mid",
+          "sha256": "b4100cc16da3cd86c1ce8c394d61f6c8e6ab40f1fda8ce536910399ef7359459"
+        },
+        {
+          "archive_name": "Avenged Sevenfold - The Fight/song.ini",
+          "name": "song.ini",
+          "sha256": "f0e3756bfdcc269189a645cfc703d87d1ad88e6e35eb46932347c5134ccfbd4d"
+        },
+        {
+          "archive_name": "Avenged Sevenfold - The Fight/song.ogg",
+          "name": "song.ogg",
+          "sha256": "09fa5b80e7f359a787e1c474d1c2917acbc073e927a34e96f42d7f84bd56af8d"
+        }
+      ],
+      "archive_sha256": "2d833aa1954f8be5bf9f6f912bddf5c65d954e76a2b3718c8584e707ebcc6fcb",
+      "archive_bytes": 6004736,
+      "prepared_bytes": 4781532,
+      "double_kick": {
+        "confirmed": true,
+        "status": "confirmed_expert_plus",
+        "optional_kick_notes": 4,
+        "author_claim": true,
+        "author_claim_basis": "explicit original publication filename: A7x_TheFightv32x_rb3con",
+        "basis": "Actual optional Expert+ notes inspected.",
+        "paired_1x_source": "https://rhythmverse.co/songfile/5f791249c0cc06.31204889",
+        "paired_1x_kicks": 653,
+        "source_kick_counts": {
+          "kick_note_on_count": 656,
+          "expert_plus_kick_note_on_count": 0,
+          "kick_note_on_count_with_2x": 656
+        },
+        "source_kick_total_preserved": true
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "thefight",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "studio_and_other"
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "The Stage",
+      "file_id": "encore_386086_1aea922f",
+      "source_url": "https://drive.google.com/file/d/1TQvDvXbqPJyD0SVeAw_TiRZ-wV0z_N6Y/view",
+      "download_url": "https://drive.google.com/uc?export=download&id=1TQvDvXbqPJyD0SVeAw_TiRZ-wV0z_N6Y",
+      "archive_format": "7z",
+      "folder": "Avenged Sevenfold - The Stage [encore38]",
+      "charter": "<color=#6cc1ff>xX760Xx</color>, <color=#E2CA00>Boo</color>",
+      "set_pro_drums": true,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "mid",
+          "expert_note_on_count": 3055,
+          "kick_note_on_count": 1077,
+          "expert_plus_kick_note_on_count": 281,
+          "kick_note_on_count_with_2x": 1358,
+          "tom_marker_count": 323,
+          "last_expert_onset_seconds": 489.598,
+          "validation_scope": "conductor and PART DRUMS; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 1,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "The Stage",
+        "file_id": "encore_386086_1aea922f",
+        "source_url": "https://drive.google.com/file/d/1TQvDvXbqPJyD0SVeAw_TiRZ-wV0z_N6Y/view",
+        "download_url": "https://drive.google.com/file/d/1TQvDvXbqPJyD0SVeAw_TiRZ-wV0z_N6Y/view",
+        "game": "ch",
+        "catalog": "encore",
+        "catalog_pro_drums": false,
+        "catalog_five_lane": false,
+        "catalog_has_2x": true,
+        "encore_chart_id": 386086,
+        "catalog_charter": "xX760Xx, Boo",
+        "notes": "",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "drive:1TQvDvXbqPJyD0SVeAw_TiRZ-wV0z_N6Y",
+        "declared_two_pedals": true,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "Avenged Sevenfold - The Stage [xX760Xx, Boo]/album.png",
+          "name": "album.png",
+          "sha256": "eacf20a69c8f48b8e54c736657bfc7d23076fa90031d07e2e8b086e8200f1964"
+        },
+        {
+          "archive_name": "Avenged Sevenfold - The Stage [xX760Xx, Boo]/notes.mid",
+          "name": "notes.mid",
+          "sha256": "bafb4cc0e6362bb33d998cc43650f1963b6f7556e884702666643a7a77f42259"
+        },
+        {
+          "archive_name": "Avenged Sevenfold - The Stage [xX760Xx, Boo]/song.ini",
+          "name": "song.ini",
+          "sha256": "d013ece3726b9d1e7ab70fa8613f0ee4b2e85a3014f9df7668e77e6cd286413b"
+        },
+        {
+          "archive_name": "Avenged Sevenfold - The Stage [xX760Xx, Boo]/song.ogg",
+          "name": "song.ogg",
+          "sha256": "70b784d89766e05d09fee9be9652036095482ed54987f59a68da8d1e9049eba8"
+        }
+      ],
+      "archive_sha256": "73fc7159283707cf8f2b545528301e73ea34602510888b06724a5f5379d78040",
+      "archive_bytes": 16549654,
+      "prepared_bytes": 16858258,
+      "double_kick": {
+        "confirmed": true,
+        "status": "confirmed_expert_plus",
+        "optional_kick_notes": 281,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "Actual optional Expert+ notes inspected."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "thestage",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "studio_and_other"
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "The Wicked End",
+      "file_id": "encore_552391_0c3b4bce",
+      "source_url": "https://drive.google.com/drive/folders/1IM1k_idNC4z-R8c7kV1ATFCLlcSZZlfn",
+      "download_url": "https://drive.google.com/drive/folders/1IM1k_idNC4z-R8c7kV1ATFCLlcSZZlfn",
+      "archive_format": "files",
+      "folder": "Avenged Sevenfold - The Wicked End [encore55]",
+      "charter": "Youngblood",
+      "set_pro_drums": false,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "chart",
+          "expert_note_on_count": 2605,
+          "kick_note_on_count": 826,
+          "expert_plus_kick_note_on_count": 181,
+          "kick_note_on_count_with_2x": 1007,
+          "cymbal_marker_count": 996,
+          "last_expert_onset_seconds": 428.948,
+          "validation_scope": "ExpertDrums and tempo map; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 1,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "The Wicked End",
+        "file_id": "encore_552391_0c3b4bce",
+        "source_url": "https://drive.google.com/drive/folders/1IM1k_idNC4z-R8c7kV1ATFCLlcSZZlfn",
+        "download_url": "https://drive.google.com/drive/folders/1IM1k_idNC4z-R8c7kV1ATFCLlcSZZlfn",
+        "game": "ch",
+        "catalog": "encore",
+        "catalog_pro_drums": true,
+        "catalog_five_lane": false,
+        "catalog_has_2x": true,
+        "encore_chart_id": 552391,
+        "catalog_charter": "Youngblood",
+        "notes": "",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "drive:1IM1k_idNC4z-R8c7kV1ATFCLlcSZZlfn",
+        "declared_two_pedals": true,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "album.jpeg",
+          "name": "album.jpeg",
+          "sha256": "7af09f692dfb791809658603748e350b816813ff55560acd11d4f153f22bb6ec",
+          "download_url": "https://drive.google.com/uc?export=download&id=1z28_aMJS2atKM7O5J-9gO-zP5aAD6lrh",
+          "source_sha256": "7af09f692dfb791809658603748e350b816813ff55560acd11d4f153f22bb6ec",
+          "bytes": 13715
+        },
+        {
+          "archive_name": "background.jpg",
+          "name": "background.jpg",
+          "sha256": "a5a69149f541c2c2416f6b55cef311509df6f09fb5945ec1b78082fb5d20d473",
+          "download_url": "https://drive.google.com/uc?export=download&id=1fnp6Ak69XkoA5SaaJDFeRK8R0HfSOy6t",
+          "source_sha256": "a5a69149f541c2c2416f6b55cef311509df6f09fb5945ec1b78082fb5d20d473",
+          "bytes": 267326
+        },
+        {
+          "archive_name": "notes.chart",
+          "name": "notes.chart",
+          "sha256": "3f09964101ecd65e41a1856ebec97ecdd58d9b5e5c5345b022bd91e63634b0ac",
+          "download_url": "https://drive.google.com/uc?export=download&id=1nQXXalhyq9TK2LZT6sRDqwpmeni4_h4g",
+          "source_sha256": "3f09964101ecd65e41a1856ebec97ecdd58d9b5e5c5345b022bd91e63634b0ac",
+          "bytes": 88644
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "fdeba13852935d9fa22d17f9b9d428b9beae1e4c4424b50680a5c489990a187e",
+          "download_url": "https://drive.google.com/uc?export=download&id=1oEg5n13o8COsiE3XUW1yXKSTbA5fJgQY",
+          "source_sha256": "fdeba13852935d9fa22d17f9b9d428b9beae1e4c4424b50680a5c489990a187e",
+          "bytes": 451
+        },
+        {
+          "archive_name": "song.ogg",
+          "name": "song.ogg",
+          "sha256": "f0098370b645a4b62f75b6c0cdaac4d25b2c37a1256f59502c2bbdad71e24719",
+          "download_url": "https://drive.google.com/uc?export=download&id=17lq-U_SIv4VZSmeha0zxI13wgBMohTEu",
+          "source_sha256": "f0098370b645a4b62f75b6c0cdaac4d25b2c37a1256f59502c2bbdad71e24719",
+          "bytes": 12757950
+        }
+      ],
+      "prepared_bytes": 13128086,
+      "double_kick": {
+        "confirmed": true,
+        "status": "confirmed_expert_plus",
+        "optional_kick_notes": 181,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "Actual optional Expert+ notes inspected."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "thewickedend",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "studio_and_other"
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Thick And Thin",
+      "file_id": "encore_425238_21996bcd",
+      "source_url": "https://drive.google.com/drive/folders/1uuITRuo6Q6S0I-OkpFKhhRxxB9DaxhV8",
+      "download_url": "https://drive.google.com/drive/folders/1uuITRuo6Q6S0I-OkpFKhhRxxB9DaxhV8",
+      "archive_format": "files",
+      "folder": "Avenged Sevenfold - Thick And Thin [encore42]",
+      "charter": "metalli3212",
+      "set_pro_drums": false,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "mid",
+          "expert_note_on_count": 2364,
+          "kick_note_on_count": 953,
+          "expert_plus_kick_note_on_count": 0,
+          "kick_note_on_count_with_2x": 953,
+          "tom_marker_count": 114,
+          "last_expert_onset_seconds": 251.566,
+          "validation_scope": "conductor and PART DRUMS; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 4,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "Thick And Thin",
+        "file_id": "encore_425238_21996bcd",
+        "source_url": "https://drive.google.com/drive/folders/1uuITRuo6Q6S0I-OkpFKhhRxxB9DaxhV8",
+        "download_url": "https://drive.google.com/drive/folders/1uuITRuo6Q6S0I-OkpFKhhRxxB9DaxhV8",
+        "game": "ch",
+        "catalog": "encore",
+        "catalog_pro_drums": true,
+        "catalog_five_lane": false,
+        "catalog_has_2x": false,
+        "encore_chart_id": 425238,
+        "catalog_charter": "metalli3212",
+        "notes": "",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "drive:1uuITRuo6Q6S0I-OkpFKhhRxxB9DaxhV8",
+        "declared_two_pedals": false,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "album.jpg",
+          "name": "album.jpg",
+          "sha256": "d0887b487f758dd3227910cfa559da80da3b7693b99bd94c75926bc86ed2e557",
+          "download_url": "https://drive.google.com/uc?export=download&id=1mg8k_VE8666lo5_Fa_z4PSBA1mTk7uQT",
+          "source_sha256": "d0887b487f758dd3227910cfa559da80da3b7693b99bd94c75926bc86ed2e557",
+          "bytes": 276164
+        },
+        {
+          "archive_name": "background.jpg",
+          "name": "background.jpg",
+          "sha256": "67c2e1f66e03ca18cbc9fe819dc4b58d793846f195dffcba63a59a0b1255263c",
+          "download_url": "https://drive.google.com/uc?export=download&id=1IVc_8EBs2tOaEQSgs5GBBmDCodeRNYOD",
+          "source_sha256": "67c2e1f66e03ca18cbc9fe819dc4b58d793846f195dffcba63a59a0b1255263c",
+          "bytes": 226855
+        },
+        {
+          "archive_name": "bass.wav",
+          "name": "bass.wav",
+          "sha256": "2f31bbb7e87dea12acb9326e0e7267f174549c9883fdd6f678ac55c7572b45ab",
+          "download_url": "https://drive.google.com/uc?export=download&id=14h9j1oO8DFWd6UkSNwtd043A1IuqBs6z",
+          "source_sha256": "2f31bbb7e87dea12acb9326e0e7267f174549c9883fdd6f678ac55c7572b45ab",
+          "bytes": 45799484
+        },
+        {
+          "archive_name": "drums.wav",
+          "name": "drums.wav",
+          "sha256": "18026a9c891b42bd7aa74c5fdf61427a0aab804291a0c82e85e79573089755f5",
+          "download_url": "https://drive.google.com/uc?export=download&id=1PmZWPcWK6SOq5aUBjwa-FznQK1FzQR6R",
+          "source_sha256": "18026a9c891b42bd7aa74c5fdf61427a0aab804291a0c82e85e79573089755f5",
+          "bytes": 45799484
+        },
+        {
+          "archive_name": "guitar.wav",
+          "name": "guitar.wav",
+          "sha256": "abcda2527394c0ec19d3e26d8a4dde353a43b326f910e76cbfa1e283795682e1",
+          "download_url": "https://drive.google.com/uc?export=download&id=1nZHMPXeXpttSXNbM-CLEqrtB2j-7L1hv",
+          "source_sha256": "abcda2527394c0ec19d3e26d8a4dde353a43b326f910e76cbfa1e283795682e1",
+          "bytes": 45799484
+        },
+        {
+          "archive_name": "notes.mid",
+          "name": "notes.mid",
+          "sha256": "3fa9a3a8f3429ad3b8caadfaf67d74b8eae96a7ce05696050d21e81ac7107966",
+          "download_url": "https://drive.google.com/uc?export=download&id=1zwyqKymqjkrXpNklLmg60fhwHhWBJGkc",
+          "source_sha256": "3fa9a3a8f3429ad3b8caadfaf67d74b8eae96a7ce05696050d21e81ac7107966",
+          "bytes": 39250
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "55028bdde02082f3a00b1ff54dce5cfbe56ea9469a39422d6f325c2618e38c21",
+          "download_url": "https://drive.google.com/uc?export=download&id=1QoYr_333yWJPqqoT6P03jaUGOwhhPjC7",
+          "source_sha256": "55028bdde02082f3a00b1ff54dce5cfbe56ea9469a39422d6f325c2618e38c21",
+          "bytes": 806
+        },
+        {
+          "archive_name": "vocals.wav",
+          "name": "vocals.wav",
+          "sha256": "ace0ebc9cd8a5c740bea401780774d09022cf1e32ebdfe123306f3a245d7a38d",
+          "download_url": "https://drive.google.com/uc?export=download&id=1Hu7dWqnMc4g9ACg4vUcv7iWRshbULLwy",
+          "source_sha256": "ace0ebc9cd8a5c740bea401780774d09022cf1e32ebdfe123306f3a245d7a38d",
+          "bytes": 45799484
+        }
+      ],
+      "prepared_bytes": 183741011,
+      "double_kick": {
+        "confirmed": false,
+        "status": "unverified",
+        "optional_kick_notes": 0,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "No optional Expert+ notes or verified full-2x claim in the selected source; release-history mentions of another 2x link do not establish support."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "thickandthin",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "studio_and_other"
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "To End The Rapture",
+      "file_id": "encore_349371_4f4c1974",
+      "source_url": "https://drive.google.com/drive/folders/1FdlkqRSeOIG3znWGm1Z4eVRJrLZOMDe8",
+      "download_url": "https://drive.google.com/drive/folders/1FdlkqRSeOIG3znWGm1Z4eVRJrLZOMDe8",
+      "archive_format": "files",
+      "folder": "Avenged Sevenfold - To End The Rapture [encore34]",
+      "charter": "metalli3212",
+      "set_pro_drums": false,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "mid",
+          "expert_note_on_count": 406,
+          "kick_note_on_count": 133,
+          "expert_plus_kick_note_on_count": 0,
+          "kick_note_on_count_with_2x": 133,
+          "tom_marker_count": 67,
+          "last_expert_onset_seconds": 75.404,
+          "validation_scope": "conductor and PART DRUMS; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 4,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "To End The Rapture",
+        "file_id": "encore_349371_4f4c1974",
+        "source_url": "https://drive.google.com/drive/folders/1FdlkqRSeOIG3znWGm1Z4eVRJrLZOMDe8",
+        "download_url": "https://drive.google.com/drive/folders/1FdlkqRSeOIG3znWGm1Z4eVRJrLZOMDe8",
+        "game": "ch",
+        "catalog": "encore",
+        "catalog_pro_drums": true,
+        "catalog_five_lane": false,
+        "catalog_has_2x": false,
+        "encore_chart_id": 349371,
+        "catalog_charter": "metalli3212",
+        "notes": "",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "drive:1FdlkqRSeOIG3znWGm1Z4eVRJrLZOMDe8",
+        "declared_two_pedals": false,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "album.jpg",
+          "name": "album.jpg",
+          "sha256": "d0887b487f758dd3227910cfa559da80da3b7693b99bd94c75926bc86ed2e557",
+          "download_url": "https://drive.google.com/uc?export=download&id=1JOnLNSITNAENL9n_v85WQZbOSSa08okw",
+          "source_sha256": "d0887b487f758dd3227910cfa559da80da3b7693b99bd94c75926bc86ed2e557",
+          "bytes": 276164
+        },
+        {
+          "archive_name": "background.jpg",
+          "name": "background.jpg",
+          "sha256": "67c2e1f66e03ca18cbc9fe819dc4b58d793846f195dffcba63a59a0b1255263c",
+          "download_url": "https://drive.google.com/uc?export=download&id=162Sm0K9X0sXaZKcL2UDzvuXGveeocxSq",
+          "source_sha256": "67c2e1f66e03ca18cbc9fe819dc4b58d793846f195dffcba63a59a0b1255263c",
+          "bytes": 226855
+        },
+        {
+          "archive_name": "bass.wav",
+          "name": "bass.wav",
+          "sha256": "8412ed6444169e0307e85cd43e90a0b21437926c0e12f9d8fd256bc06a777b09",
+          "download_url": "https://drive.google.com/uc?export=download&id=14AX8PxE_nNHH7a83775Z1HMVPwOIYBbe",
+          "source_sha256": "8412ed6444169e0307e85cd43e90a0b21437926c0e12f9d8fd256bc06a777b09",
+          "bytes": 14839084
+        },
+        {
+          "archive_name": "drums.wav",
+          "name": "drums.wav",
+          "sha256": "d79a131459f907f842c1a5695f6c81839bd4211711a0adba4f665ac61d6f1b5e",
+          "download_url": "https://drive.google.com/uc?export=download&id=1LIfuTnO18A_B7eSdkWUeIkrjD47KT8FG",
+          "source_sha256": "d79a131459f907f842c1a5695f6c81839bd4211711a0adba4f665ac61d6f1b5e",
+          "bytes": 14839084
+        },
+        {
+          "archive_name": "guitar.wav",
+          "name": "guitar.wav",
+          "sha256": "a6586f36e7d2a134dd56f5743a141668537c084208bdae8136a37611931df4b3",
+          "download_url": "https://drive.google.com/uc?export=download&id=1Yd3Z_HzLUrQ17FrqP-qGN3KVeNemjlvq",
+          "source_sha256": "a6586f36e7d2a134dd56f5743a141668537c084208bdae8136a37611931df4b3",
+          "bytes": 14839084
+        },
+        {
+          "archive_name": "notes.mid",
+          "name": "notes.mid",
+          "sha256": "3e6587c08a38ac9dd6c6bf1f0d0b25e9d53e26c32ddc85c57857b05922298ed3",
+          "download_url": "https://drive.google.com/uc?export=download&id=1JRLrLRFiQv1QrjATzRRRNGkiE3gsJbCv",
+          "source_sha256": "3e6587c08a38ac9dd6c6bf1f0d0b25e9d53e26c32ddc85c57857b05922298ed3",
+          "bytes": 9199
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "0e9727daa71aa549971de032811cca79a8f2504e387b8c1c9482389583618eb9",
+          "download_url": "https://drive.google.com/uc?export=download&id=1gpd4pPfRwXWU3OcGO30ORsZXAiO3ZiEo",
+          "source_sha256": "0e9727daa71aa549971de032811cca79a8f2504e387b8c1c9482389583618eb9",
+          "bytes": 802
+        },
+        {
+          "archive_name": "vocals.wav",
+          "name": "vocals.wav",
+          "sha256": "9130c78b459a68e4c136be84c7a90786972ec2f033e56c1b300e7c81ce959700",
+          "download_url": "https://drive.google.com/uc?export=download&id=1WsQDT7Cq4pkJOSLlvxWFtd6Pcpdwj2mn",
+          "source_sha256": "9130c78b459a68e4c136be84c7a90786972ec2f033e56c1b300e7c81ce959700",
+          "bytes": 14839084
+        }
+      ],
+      "prepared_bytes": 59869356,
+      "double_kick": {
+        "confirmed": false,
+        "status": "unverified",
+        "optional_kick_notes": 0,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "No optional Expert+ notes or verified full-2x claim in the selected source; release-history mentions of another 2x link do not establish support."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "toendtherapture",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "studio_and_other"
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Tonight the World Dies",
+      "file_id": "encore_552400_3732de7c",
+      "source_url": "https://drive.google.com/drive/folders/1AAkOrFyr0Ixyr1SMQggJ5E8R6DKSFie6",
+      "download_url": "https://drive.google.com/drive/folders/1AAkOrFyr0Ixyr1SMQggJ5E8R6DKSFie6",
+      "archive_format": "files",
+      "folder": "Avenged Sevenfold - Tonight the World Dies [encore55]",
+      "charter": "Hoph2o",
+      "set_pro_drums": false,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "mid",
+          "expert_note_on_count": 1399,
+          "kick_note_on_count": 317,
+          "expert_plus_kick_note_on_count": 0,
+          "kick_note_on_count_with_2x": 317,
+          "tom_marker_count": 26,
+          "last_expert_onset_seconds": 273.778,
+          "validation_scope": "conductor and PART DRUMS; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 2,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "Tonight the World Dies",
+        "file_id": "encore_552400_3732de7c",
+        "source_url": "https://drive.google.com/drive/folders/1AAkOrFyr0Ixyr1SMQggJ5E8R6DKSFie6",
+        "download_url": "https://drive.google.com/drive/folders/1AAkOrFyr0Ixyr1SMQggJ5E8R6DKSFie6",
+        "game": "ch",
+        "catalog": "encore",
+        "catalog_pro_drums": true,
+        "catalog_five_lane": false,
+        "catalog_has_2x": false,
+        "encore_chart_id": 552400,
+        "catalog_charter": "Hoph2o",
+        "notes": "",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "drive:1AAkOrFyr0Ixyr1SMQggJ5E8R6DKSFie6",
+        "declared_two_pedals": false,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "album.png",
+          "name": "album.png",
+          "sha256": "1f7ce10f4473be11abd902d7c3603bceb284648f13b9a01bf4d82fd02fbfea20",
+          "download_url": "https://drive.google.com/uc?export=download&id=11mZMz8ffGfktEVInX_IL7OLeSaLf7PpC",
+          "source_sha256": "1f7ce10f4473be11abd902d7c3603bceb284648f13b9a01bf4d82fd02fbfea20",
+          "bytes": 2851636
+        },
+        {
+          "archive_name": "crowd.ogg",
+          "name": "crowd.ogg",
+          "sha256": "9a03dfc0e8e050af7cce938f81cfe88f56a6a3b7e7582e62ec9ba12e203e29ed",
+          "download_url": "https://drive.google.com/uc?export=download&id=12VNK28lNpCM0dKx_KAf0XAtFFVnIFuq2",
+          "source_sha256": "9a03dfc0e8e050af7cce938f81cfe88f56a6a3b7e7582e62ec9ba12e203e29ed",
+          "bytes": 30321
+        },
+        {
+          "archive_name": "notes.mid",
+          "name": "notes.mid",
+          "sha256": "9b5c645b22e5fad295f0753b7e81ab063e39226c2cc76d40804d8bdfd90a2a00",
+          "download_url": "https://drive.google.com/uc?export=download&id=1Xz1VQWE41xynjPhN3ZVaW0Xs05uLotCk",
+          "source_sha256": "9b5c645b22e5fad295f0753b7e81ab063e39226c2cc76d40804d8bdfd90a2a00",
+          "bytes": 43621
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "37e45a253bbff5fb3d8f3131213ca79dd91522242b305320c552a2984067d2e6",
+          "download_url": "https://drive.google.com/uc?export=download&id=1ZFoenk1TssDrZhdStRwYfQLiGm6hsmFD",
+          "source_sha256": "37e45a253bbff5fb3d8f3131213ca79dd91522242b305320c552a2984067d2e6",
+          "bytes": 688
+        },
+        {
+          "archive_name": "song.ogg",
+          "name": "song.ogg",
+          "sha256": "3b982ee44b3d0bc5d90e739c042e3f55d00f3d51d63936dbb0e6195d10d18374",
+          "download_url": "https://drive.google.com/uc?export=download&id=1zUj0It10sEtVrK5DWa3WkYiN2Cw8navs",
+          "source_sha256": "3b982ee44b3d0bc5d90e739c042e3f55d00f3d51d63936dbb0e6195d10d18374",
+          "bytes": 8481680
+        }
+      ],
+      "prepared_bytes": 11407946,
+      "double_kick": {
+        "confirmed": false,
+        "status": "unverified",
+        "optional_kick_notes": 0,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "No optional Expert+ notes or verified full-2x claim in the selected source; release-history mentions of another 2x link do not establish support."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "tonighttheworlddies",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "studio_and_other"
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Trashed and Scattered",
+      "file_id": "encore_543897_62603214",
+      "source_url": "https://drive.google.com/drive/folders/1MAVG0QKtV2SQRvhISP-hBVkBoxJ-Cp1L",
+      "download_url": "https://drive.google.com/drive/folders/1MAVG0QKtV2SQRvhISP-hBVkBoxJ-Cp1L",
+      "archive_format": "files",
+      "folder": "Avenged Sevenfold - Trashed and Scattered [encore54]",
+      "charter": "Hoph2o",
+      "set_pro_drums": false,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "mid",
+          "expert_note_on_count": 3493,
+          "kick_note_on_count": 1205,
+          "expert_plus_kick_note_on_count": 331,
+          "kick_note_on_count_with_2x": 1536,
+          "tom_marker_count": 86,
+          "last_expert_onset_seconds": 351.735,
+          "validation_scope": "conductor and PART DRUMS; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 2,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "Trashed and Scattered",
+        "file_id": "encore_543897_62603214",
+        "source_url": "https://drive.google.com/drive/folders/1MAVG0QKtV2SQRvhISP-hBVkBoxJ-Cp1L",
+        "download_url": "https://drive.google.com/drive/folders/1MAVG0QKtV2SQRvhISP-hBVkBoxJ-Cp1L",
+        "game": "ch",
+        "catalog": "encore",
+        "catalog_pro_drums": true,
+        "catalog_five_lane": false,
+        "catalog_has_2x": true,
+        "encore_chart_id": 543897,
+        "catalog_charter": "Hoph2o",
+        "notes": "",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "drive:1MAVG0QKtV2SQRvhISP-hBVkBoxJ-Cp1L",
+        "declared_two_pedals": true,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "album.jpg",
+          "name": "album.jpg",
+          "sha256": "3fe23e30b1cd88f28ec9e490db67e6aad1fa2e6c380adf1a37c779cd5c19837b",
+          "download_url": "https://drive.google.com/uc?export=download&id=1UC_3WW5iwIFYbvD_MfMhCpjYFfQGV_Wh",
+          "source_sha256": "3fe23e30b1cd88f28ec9e490db67e6aad1fa2e6c380adf1a37c779cd5c19837b",
+          "bytes": 232049
+        },
+        {
+          "archive_name": "crowd.ogg",
+          "name": "crowd.ogg",
+          "sha256": "112ae31b166bc7212534fe2a1b5399b51fe5d8770028d27993af9903afecf4c2",
+          "download_url": "https://drive.google.com/uc?export=download&id=1U9W50tEiWIzdI9Nls3tcY9x8qEB74nh5",
+          "source_sha256": "112ae31b166bc7212534fe2a1b5399b51fe5d8770028d27993af9903afecf4c2",
+          "bytes": 37030
+        },
+        {
+          "archive_name": "notes.mid",
+          "name": "notes.mid",
+          "sha256": "19918dec34bf69f0bec9579a928ef691a8a8a17fd868049803519d6577c54641",
+          "download_url": "https://drive.google.com/uc?export=download&id=1U5BJ9dEzfWTXeRs0MR4dpCRb1NOSTlIa",
+          "source_sha256": "19918dec34bf69f0bec9579a928ef691a8a8a17fd868049803519d6577c54641",
+          "bytes": 87589
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "a23bed7c40290f2d32fa0aa8c5f035116eeff2e50aef0c0ee3110bd37a9b051b",
+          "download_url": "https://drive.google.com/uc?export=download&id=1U1Ujp2Jm9GYgdaS2PCdQ7ZcbArpONszQ",
+          "source_sha256": "a23bed7c40290f2d32fa0aa8c5f035116eeff2e50aef0c0ee3110bd37a9b051b",
+          "bytes": 622
+        },
+        {
+          "archive_name": "song.ogg",
+          "name": "song.ogg",
+          "sha256": "2089e610d2da7bbea6764938b66d7a66f3ce7c684960a830027c6057b1bee27a",
+          "download_url": "https://drive.google.com/uc?export=download&id=1TzPygEXvPrVwzcUrv3qedjr2TedA0xZA",
+          "source_sha256": "2089e610d2da7bbea6764938b66d7a66f3ce7c684960a830027c6057b1bee27a",
+          "bytes": 11401204
+        }
+      ],
+      "prepared_bytes": 11758494,
+      "double_kick": {
+        "confirmed": true,
+        "status": "confirmed_expert_plus",
+        "optional_kick_notes": 331,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "Actual optional Expert+ notes inspected."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "trashedandscattered",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "studio_and_other"
+    }
+  ]
+}

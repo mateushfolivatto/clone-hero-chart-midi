@@ -27,6 +27,11 @@ Essa edição não tem 2x Kick confirmado; o guia explica como adicionar sem rep
 todas Pro Drums / Expert, seis com dois pedais confirmados. Por pedido do usuário,
 o lote completo é baixado antes da conferência das cópias antigas pelo log do jogo.
 
+[Avenged Sevenfold: 95 charts novos nos lotes 45–51](song-library/AVENGED-SEVENFOLD.md),
+incluindo Almost Easy, Bat Country e Nobody. Todos são Pro Drums / Expert;
+52 edições têm dois pedais confirmados. A coleção padrão passa a 781 charts,
+preservando os lotes anteriores e a alternativa opcional de Nightmare.
+
 ## Setup
 
 Python 3.11–3.12 and [uv](https://docs.astral.sh/uv/getting-started/installation/).

@@ -599,6 +599,42 @@ persistent Onyx logs/timing pairs. All 178 core and 19 DSP tests, lock/static/
 CLI/build and distribution-hygiene gates pass on Linux/Python 3.12.
 Native Windows, Scan Songs, timing and pedal playtesting still need user results.
 
+## Avenged Sevenfold expansion — 2026-11-11
+
+The user authorized all obtainable band drum recordings absent from existing
+batches, specifically Almost Easy, Bat Country and Nobody, retaining two-pedal
+priority. A 357-package RhythmVerse/168-row Encore pass groups 122 recordings:
+22 already published, four whole-album/combined charts excluded, 96 new candidates.
+95 are prepared in batches 45–51, all Pro Drums / Expert; The Rev Drum Solo's
+public original returns HTML and has no corresponding Encore fallback. Seven
+distinct live/demo/performance editions are labeled and separated. Format/pedal/
+remaster alternatives are grouped. The default collection now has 781 charts
+(664 Pro, 117 ordinary), plus the unchanged optional Nightmare alternate.
+
+51 editions contain 9,691 optional Expert+ kicks; one Second Heartbeat edition
+declares full 2x in ordinary notes. The other 43 retain unverified 2x. Almost Easy
+has 129 optional kicks and Bat Country 175; Nobody has none and no verified 2x
+claim. Original filenames exposed 2x choices omitted from catalog titles.
+Changelogs mentioning another 2x link are not proof for the selected download:
+Tension/The Fight now use the real v3 2x files, with 175/four optional kicks.
+All 28 separate source imports preserve combined kick counts through Onyx.
+
+The real sources yielded 555 runtime assets, 228 complete audio decodes and
+208,186 base Expert gems. Old recipes, source pairing, Onyx/helpers, optional
+Nightmare, Qobuz snapshot/coverage and frozen studies are preserved;
+recover_pilot.py changes only its index checksum pin. New receipts/reporting
+remain separate from the historical playlist coverage. The user accepts full
+new-batch recovery before reviewing pre-project copies with a later duplicate
+log; different charts of one composition may still need title comparison.
+Isolated stdlib CLI verification rebuilt native formats, ran three fresh Onyx
+conversions and validated the other 25 actual acquisition conversions as local
+caches. All 95 outputs/228 audio re-decodes, seven verification ZIPs and unchanged
+offline resumes passed. The 178 core tests, 19 DSP checks and configured gates
+pass; native Windows and game acceptance remain separate.
+See song-library/AVENGED-SEVENFOLD.md, docs/library-avenged-sevenfold-verification.md
+and canonical BACKLOG.md DCF-LIB-020. Windows/Scan Songs/timing/pedal playtests
+remain pending; no acoustic accuracy or complete worldwide availability is claimed.
+
 ## Do not do yet
 
 - GUI

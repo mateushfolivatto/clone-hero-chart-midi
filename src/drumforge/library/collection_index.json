@@ -2,10 +2,10 @@
   "schema_version": 1,
   "playlist_url": "https://open.qobuz.com/playlist/69773629",
   "playlist_entries": 744,
-  "unique_new_charts": 674,
+  "unique_new_charts": 769,
   "active_new_charts": 254,
   "drum_modes": {
-    "pro": 557,
+    "pro": 652,
     "standard": 117
   },
   "coverage_entries": {
@@ -15,9 +15,9 @@
     "pilot": 13,
     "blocked": 61
   },
-  "download_bytes": 10929217244,
-  "prepared_bytes": 8830531516,
-  "recommended_free_bytes": 30737763924,
+  "download_bytes": 15019779709,
+  "prepared_bytes": 12878623032,
+  "recommended_free_bytes": 42924509421,
   "game_verified": false,
   "batches": [
     {
@@ -418,6 +418,76 @@
       "drum_mode": "pro",
       "theme": "cod-zombies",
       "theme_label": "Kevin Sherwood / CoD Zombies"
+    },
+    {
+      "number": 45,
+      "manifest": "collection_45.json",
+      "sha256": "112c3910da7ecb26ed3fd8271ea8e4a0a95a70ca9a226f7f9284c286fc8fb4b2",
+      "songs": 22,
+      "drum_mode": "pro",
+      "theme": "avenged-sevenfold",
+      "theme_label": "Avenged Sevenfold",
+      "edition_group": "studio_and_other"
+    },
+    {
+      "number": 46,
+      "manifest": "collection_46.json",
+      "sha256": "306549323a36a49bc552d4dce373c1c778076800524797cf81d1df4433ac7364",
+      "songs": 16,
+      "drum_mode": "pro",
+      "theme": "avenged-sevenfold",
+      "theme_label": "Avenged Sevenfold",
+      "edition_group": "studio_and_other"
+    },
+    {
+      "number": 47,
+      "manifest": "collection_47.json",
+      "sha256": "148bd10349eee38124f97b77065a2393c5e4bcd1e0f882b13545e0e1e77d048e",
+      "songs": 2,
+      "drum_mode": "pro",
+      "theme": "avenged-sevenfold",
+      "theme_label": "Avenged Sevenfold",
+      "edition_group": "studio_and_other"
+    },
+    {
+      "number": 48,
+      "manifest": "collection_48.json",
+      "sha256": "d44a7bdfc4e338eb8e14ec49ffda7a774a1ff6978b51f82eca7b77c16f477b3f",
+      "songs": 24,
+      "drum_mode": "pro",
+      "theme": "avenged-sevenfold",
+      "theme_label": "Avenged Sevenfold",
+      "edition_group": "studio_and_other"
+    },
+    {
+      "number": 49,
+      "manifest": "collection_49.json",
+      "sha256": "6f4f7cd0f9dc6d9c898dcdb9fec3bfd16e19caf98f7db624ba6d5590d16b7e34",
+      "songs": 15,
+      "drum_mode": "pro",
+      "theme": "avenged-sevenfold",
+      "theme_label": "Avenged Sevenfold",
+      "edition_group": "studio_and_other"
+    },
+    {
+      "number": 50,
+      "manifest": "collection_50.json",
+      "sha256": "fb360498d2918fe0955373e2d249b4c590f795c7eec04edf4a900f21696e67f9",
+      "songs": 9,
+      "drum_mode": "pro",
+      "theme": "avenged-sevenfold",
+      "theme_label": "Avenged Sevenfold",
+      "edition_group": "studio_and_other"
+    },
+    {
+      "number": 51,
+      "manifest": "collection_51.json",
+      "sha256": "450394ce9255e1022caa749674dd3f25a41828e968b6692284456930a20a3ca5",
+      "songs": 7,
+      "drum_mode": "pro",
+      "theme": "avenged-sevenfold",
+      "theme_label": "Avenged Sevenfold",
+      "edition_group": "live_demo_performance"
     }
   ],
   "helpers": {
@@ -425,7 +495,7 @@
     "sevenzip.py": "822d12334b2ab821e3dfec5fcf38d99ce1dfc610c80cfae49170f8b83095da3a",
     "mega_recovery.py": "94149c758ca8f8d60989af41631fc4b2ba559a5f26039893f3704b52e9520191"
   },
-  "curated_charts": 420,
+  "curated_charts": 515,
   "curated_by_theme": {
     "lol": 13,
     "similar": 21,
@@ -434,11 +504,12 @@
     "skillet": 133,
     "strokes": 20,
     "requests": 1,
-    "cod-zombies": 10
+    "cod-zombies": 10,
+    "avenged-sevenfold": 95
   },
-  "curated_download_bytes": 6977127430,
-  "curated_prepared_bytes": 5474487130,
-  "curated_recommended_free_bytes": 20073585338,
+  "curated_download_bytes": 11067689895,
+  "curated_prepared_bytes": 9522578646,
+  "curated_recommended_free_bytes": 32260330835,
   "linkin_park_expansion": {
     "charts": 207,
     "existing_band_charts": 33,
@@ -512,5 +583,28 @@
     "download_bytes": 127354330,
     "prepared_bytes": 124334880,
     "recommended_free_bytes": 2772177498
+  },
+  "avenged_sevenfold_expansion": {
+    "charts": 95,
+    "prior_distinct_recordings": 22,
+    "catalog_packages": {
+      "rhythmverse": 357,
+      "encore": 168
+    },
+    "planned_new_recordings": 96,
+    "confirmed_two_pedal_editions": 52,
+    "optional_expert_plus_editions": 51,
+    "batch_numbers": [
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51
+    ],
+    "download_bytes": 4090562465,
+    "prepared_bytes": 4048091516,
+    "recommended_free_bytes": 14334229145
   }
 }

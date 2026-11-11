@@ -1,9 +1,15 @@
 # Biblioteca de músicas — MixDrumRock
 
+**Avenged Sevenfold:** [AVENGED-SEVENFOLD.md](AVENGED-SEVENFOLD.md) reúne 95 charts
+novos nos lotes 45–51, todos Pro Drums / Expert, incluindo Almost Easy, Bat Country
+e Nobody. São 52 edições com dois pedais confirmados e 43 sem confirmação.
+Os 22 títulos/gravações já publicados foram preservados sem outra cópia;
+a seleção padrão agora contém **781 charts**, mais Nightmare opcional.
+
 **Kevin Sherwood / CoD Zombies:** [COD-ZOMBIES.md](COD-ZOMBIES.md) reúne dez músicas
 no lote 44, todas Pro Drums / Expert; seis edições têm dois pedais confirmados.
 O download inclui o lote inteiro, com conferência das cópias antigas adiada pelo
-usuário até o envio do log de repetidas. A seleção padrão agora contém 686 charts.
+usuário até o envio do log de repetidas. Essa adição havia levado a seleção a 686 charts.
 
 **Sonne — Rammstein:** [SONNE.md](SONNE.md) oferece o lote 43, Pro Drums / Expert,
 com comparação com Songs. Dois pedais foram priorizados, mas 2x não foi confirmado
