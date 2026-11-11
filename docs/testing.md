@@ -1,5 +1,17 @@
 # Quality gates
 
+The Avenged Sevenfold expansion passes **178 existing core tests and 19 optional
+DSP checks** on Linux/Python 3.12. The eight collection/selection cases also pass
+after freezing batches 45–51. All 95 sources were actually acquired/prepared;
+28 independent source imports preserve combined kick totals. Isolated stdlib
+CLI verification rebuilds all native sources, runs three fresh Onyx conversions
+and validates 25 real acquisition conversions as seeded caches. All 555 assets,
+228 recovered audio decodes, seven ZIPs and byte/mtime-identical offline resumes
+pass. Old recipes/helpers and studies stay unchanged; recover_pilot.py changes
+only the index pin. See
+[library-avenged-sevenfold-verification.md](library-avenged-sevenfold-verification.md)
+for source coverage and exact recovery scope. Windows/game acceptance is pending.
+
 The CoD Zombies batch passes **178 existing core tests and 19 optional DSP
 checks** on Linux/Python 3.12. No production behavior changed beyond the index
 checksum pin; existing recipe tests verify counts, helper identities and novelty.

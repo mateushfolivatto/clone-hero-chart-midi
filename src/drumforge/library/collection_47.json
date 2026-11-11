@@ -1,0 +1,267 @@
+{
+  "schema_version": 1,
+  "batch_number": 47,
+  "collection_folder": "MixDrumRock - Lote 47 - Avenged Sevenfold",
+  "archive_name": "MixDrumRock-lote-47.zip",
+  "game_verified": false,
+  "drum_mode": "pro",
+  "theme": "avenged-sevenfold",
+  "theme_label": "Avenged Sevenfold",
+  "edition_group": "studio_and_other",
+  "songs": [
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "I Won't See You Tonight Part 1",
+      "file_id": "encore_792996_57367a43",
+      "source_url": "https://drive.google.com/drive/folders/1kF1zGZblp4ntZ1OACd45AmwnX7xOGVF2",
+      "download_url": "https://drive.google.com/drive/folders/1kF1zGZblp4ntZ1OACd45AmwnX7xOGVF2",
+      "archive_format": "files",
+      "folder": "Avenged Sevenfold - I Won't See You Tonight Part 1 [encore79]",
+      "charter": "metalli3212",
+      "set_pro_drums": true,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "chart",
+          "expert_note_on_count": 2861,
+          "kick_note_on_count": 1237,
+          "expert_plus_kick_note_on_count": 0,
+          "kick_note_on_count_with_2x": 1237,
+          "cymbal_marker_count": 1176,
+          "last_expert_onset_seconds": 534.581,
+          "validation_scope": "ExpertDrums and tempo map; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 4,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "I Won't See You Tonight Part 1",
+        "file_id": "encore_792996_57367a43",
+        "source_url": "https://drive.google.com/drive/folders/1kF1zGZblp4ntZ1OACd45AmwnX7xOGVF2",
+        "download_url": "https://drive.google.com/drive/folders/1kF1zGZblp4ntZ1OACd45AmwnX7xOGVF2",
+        "game": "ch",
+        "catalog": "encore",
+        "catalog_pro_drums": false,
+        "catalog_five_lane": false,
+        "catalog_has_2x": false,
+        "encore_chart_id": 792996,
+        "catalog_charter": "metalli3212",
+        "notes": "",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "drive:1kF1zGZblp4ntZ1OACd45AmwnX7xOGVF2",
+        "declared_two_pedals": false,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "album.jpg",
+          "name": "album.jpg",
+          "sha256": "53d5f7f4e52a388f47a52b358d8c762ca5775adc5eb38e8a9e0dcbe35b84fa1c",
+          "download_url": "https://drive.google.com/uc?export=download&id=1CDB49zKg5zVnAC2siDUogzc5C31rUXk4",
+          "source_sha256": "53d5f7f4e52a388f47a52b358d8c762ca5775adc5eb38e8a9e0dcbe35b84fa1c",
+          "bytes": 59227
+        },
+        {
+          "archive_name": "background.jpg",
+          "name": "background.jpg",
+          "sha256": "b3dcee85011bc283054f629beb87951286a4791e2fd074405967a14cfa1896ff",
+          "download_url": "https://drive.google.com/uc?export=download&id=1enUY84xib4sL_UzGx22gkc34zBaORDKj",
+          "source_sha256": "b3dcee85011bc283054f629beb87951286a4791e2fd074405967a14cfa1896ff",
+          "bytes": 314010
+        },
+        {
+          "archive_name": "bass.wav",
+          "name": "bass.wav",
+          "sha256": "56868b313be632f1046395e97a3744526afde1e7e4b158d39ee784513eb08cc9",
+          "download_url": "https://drive.google.com/uc?export=download&id=1tZcVhZ381uk0e_rYdAuv42-otUmC8NTA",
+          "source_sha256": "56868b313be632f1046395e97a3744526afde1e7e4b158d39ee784513eb08cc9",
+          "bytes": 94974252
+        },
+        {
+          "archive_name": "drums.wav",
+          "name": "drums.wav",
+          "sha256": "37a25feeea04a662b6b9439a3bd21f0e3c3412e64392a7f77561cc5157afd693",
+          "download_url": "https://drive.google.com/uc?export=download&id=1DvI4iC9LL7h8wUC6w5UyZzScOd9o26yl",
+          "source_sha256": "37a25feeea04a662b6b9439a3bd21f0e3c3412e64392a7f77561cc5157afd693",
+          "bytes": 94974252
+        },
+        {
+          "archive_name": "guitar.wav",
+          "name": "guitar.wav",
+          "sha256": "6db61c8892d474dadc2198963326dde4e1743ba2dd53e93e771cff6197d12274",
+          "download_url": "https://drive.google.com/uc?export=download&id=1GEjEoJPsDPl1AC0fcXqHlsfwfjgHd7Ob",
+          "source_sha256": "6db61c8892d474dadc2198963326dde4e1743ba2dd53e93e771cff6197d12274",
+          "bytes": 94974252
+        },
+        {
+          "archive_name": "notes.chart",
+          "name": "notes.chart",
+          "sha256": "a37cd64e821b1badd599f17b43e66c3b58b7633ef6dd7cbd6f8a6a858d8774a0",
+          "download_url": "https://drive.google.com/uc?export=download&id=1I3PL8jaAefYctJoEDvRvJ3iGY4qI0XuL",
+          "source_sha256": "a37cd64e821b1badd599f17b43e66c3b58b7633ef6dd7cbd6f8a6a858d8774a0",
+          "bytes": 305261
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "8d5d3140e68fdbddb2780ba69249ba2289c3a3942bc3f7cb6722bd234cb5e97a",
+          "download_url": "https://drive.google.com/uc?export=download&id=1WKoCu2-CymbvYTCY06Bum8PMVgbw09LC",
+          "source_sha256": "2a90a5b3ee1be0cf199d14da58e9b69bf08e4ca9f61ddbc903886ca40e2800e4",
+          "bytes": 596
+        },
+        {
+          "archive_name": "vocals.wav",
+          "name": "vocals.wav",
+          "sha256": "feee86f7ec94457fd415b52bbb3024bac2243572711453332617b64c19f96db8",
+          "download_url": "https://drive.google.com/uc?export=download&id=1TXqOrWFSotzM8Rd-wM6GBJRvUL9xsydy",
+          "source_sha256": "feee86f7ec94457fd415b52bbb3024bac2243572711453332617b64c19f96db8",
+          "bytes": 94974252
+        }
+      ],
+      "prepared_bytes": 380576073,
+      "double_kick": {
+        "confirmed": false,
+        "status": "unverified",
+        "optional_kick_notes": 0,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "No optional Expert+ notes or verified full-2x claim in the selected source; release-history mentions of another 2x link do not establish support."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "iwontseeyoutonightpart1",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "studio_and_other"
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "I Won't See You Tonight Part 2",
+      "file_id": "encore_792100_9ccc03d0",
+      "source_url": "https://drive.google.com/drive/folders/13_C-GhcoelaY6d0n_7z2YWENitxHJZ9L",
+      "download_url": "https://drive.google.com/drive/folders/13_C-GhcoelaY6d0n_7z2YWENitxHJZ9L",
+      "archive_format": "files",
+      "folder": "Avenged Sevenfold - I Won't See You Tonight Part 2 [encore79]",
+      "charter": "metalli3212",
+      "set_pro_drums": false,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "chart",
+          "expert_note_on_count": 2583,
+          "kick_note_on_count": 1250,
+          "expert_plus_kick_note_on_count": 0,
+          "kick_note_on_count_with_2x": 1250,
+          "cymbal_marker_count": 825,
+          "last_expert_onset_seconds": 282.496,
+          "validation_scope": "ExpertDrums and tempo map; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 4,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "I Won't See You Tonight Part 2",
+        "file_id": "encore_792100_9ccc03d0",
+        "source_url": "https://drive.google.com/drive/folders/13_C-GhcoelaY6d0n_7z2YWENitxHJZ9L",
+        "download_url": "https://drive.google.com/drive/folders/13_C-GhcoelaY6d0n_7z2YWENitxHJZ9L",
+        "game": "ch",
+        "catalog": "encore",
+        "catalog_pro_drums": true,
+        "catalog_five_lane": false,
+        "catalog_has_2x": false,
+        "encore_chart_id": 792100,
+        "catalog_charter": "metalli3212",
+        "notes": "",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "drive:13_C-GhcoelaY6d0n_7z2YWENitxHJZ9L",
+        "declared_two_pedals": false,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "album.jpg",
+          "name": "album.jpg",
+          "sha256": "53d5f7f4e52a388f47a52b358d8c762ca5775adc5eb38e8a9e0dcbe35b84fa1c",
+          "download_url": "https://drive.google.com/uc?export=download&id=1LgYdVy9_stXggwF6l75yc-_KKbIwBw4u",
+          "source_sha256": "53d5f7f4e52a388f47a52b358d8c762ca5775adc5eb38e8a9e0dcbe35b84fa1c",
+          "bytes": 59227
+        },
+        {
+          "archive_name": "background.jpg",
+          "name": "background.jpg",
+          "sha256": "b3dcee85011bc283054f629beb87951286a4791e2fd074405967a14cfa1896ff",
+          "download_url": "https://drive.google.com/uc?export=download&id=1GOD_2hLIh7Aba4jtEY7k_nf_wUE2rydv",
+          "source_sha256": "b3dcee85011bc283054f629beb87951286a4791e2fd074405967a14cfa1896ff",
+          "bytes": 314010
+        },
+        {
+          "archive_name": "bass.wav",
+          "name": "bass.wav",
+          "sha256": "99b348c4b9afa9e4b1df119ca17987d1af68297b6cdfb5f2893a6636880b68ac",
+          "download_url": "https://drive.google.com/uc?export=download&id=1S2yZVHWsFHaCBXcNqjjDJV2jdjn1GCWl",
+          "source_sha256": "99b348c4b9afa9e4b1df119ca17987d1af68297b6cdfb5f2893a6636880b68ac",
+          "bytes": 50413168
+        },
+        {
+          "archive_name": "drums.wav",
+          "name": "drums.wav",
+          "sha256": "850656890bedf9397738f026dc964aef1b23dec9ced5c271d6824208ebdd9127",
+          "download_url": "https://drive.google.com/uc?export=download&id=1n91zN7Vw9-gh4y4sBOkNdOn7CyLR4CsM",
+          "source_sha256": "850656890bedf9397738f026dc964aef1b23dec9ced5c271d6824208ebdd9127",
+          "bytes": 50413168
+        },
+        {
+          "archive_name": "guitar.wav",
+          "name": "guitar.wav",
+          "sha256": "403b268c9635f8423d78b19b80460855698fe6b823d2f1d1085936bd9ba5ecf1",
+          "download_url": "https://drive.google.com/uc?export=download&id=1KTcJzRMOF3-qGpTkEEnD46YhSXKCnbKR",
+          "source_sha256": "403b268c9635f8423d78b19b80460855698fe6b823d2f1d1085936bd9ba5ecf1",
+          "bytes": 50413168
+        },
+        {
+          "archive_name": "notes.chart",
+          "name": "notes.chart",
+          "sha256": "ddaee7ebf874dce34d59acc5fd4a863b44b7682cad9293858cd2e2b88535b78b",
+          "download_url": "https://drive.google.com/uc?export=download&id=1aZqWHPcZSQkMEZdPW_VLJ5e5PL2Yh_zv",
+          "source_sha256": "ddaee7ebf874dce34d59acc5fd4a863b44b7682cad9293858cd2e2b88535b78b",
+          "bytes": 200040
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "fef4667d60340550d4aed19466e47e170703b663e2999e081100812c37a06c09",
+          "download_url": "https://drive.google.com/uc?export=download&id=1gsYqwA5GXNqrt_x6dc0eOhn2OhdRUgCh",
+          "source_sha256": "fef4667d60340550d4aed19466e47e170703b663e2999e081100812c37a06c09",
+          "bytes": 575
+        },
+        {
+          "archive_name": "vocals.wav",
+          "name": "vocals.wav",
+          "sha256": "9d14ba51776a266e4421a74c8760dc99c0664652ab44d44233329eeb13c3eac4",
+          "download_url": "https://drive.google.com/uc?export=download&id=1ON03RulAM5J-GUyQp3mZO6y60WpM-78W",
+          "source_sha256": "9d14ba51776a266e4421a74c8760dc99c0664652ab44d44233329eeb13c3eac4",
+          "bytes": 50413168
+        }
+      ],
+      "prepared_bytes": 202226524,
+      "double_kick": {
+        "confirmed": false,
+        "status": "unverified",
+        "optional_kick_notes": 0,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "No optional Expert+ notes or verified full-2x claim in the selected source; release-history mentions of another 2x link do not establish support."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "iwontseeyoutonightpart2",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "studio_and_other"
+    }
+  ]
+}

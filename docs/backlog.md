@@ -1,5 +1,18 @@
 # Backlog navigation and Phase 0 report
 
+## 2026-11-11 — Avenged Sevenfold missing recordings
+
+95 new Pro Drums / Expert charts in batches 45–51 include Almost Easy, Bat Country
+and Nobody, with 52 confirmed two-pedal editions. The 22 existing recordings are
+retained without another copy; one inaccessible solo source remains documented.
+The default collection totals 781 charts, plus optional Nightmare. Original notes/
+audio, previous recipes, Onyx corrections, coverage and frozen studies remain
+preserved. See the [Windows guide and next prompt](../song-library/AVENGED-SEVENFOLD.md)
+and [verification evidence](library-avenged-sevenfold-verification.md) for the
+catalog scope, isolated recovery/cache checks and remaining Windows/game testing.
+Canonical preparation status belongs to BACKLOG.md DCF-LIB-020. The user accepts
+reviewing pre-project duplicates later from their scan log.
+
 ## 2026-10-30 — Kevin Sherwood / CoD Zombies
 
 One batch (44) contains all ten requested Pro Drums / Expert charts, with six

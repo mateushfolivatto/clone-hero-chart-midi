@@ -1,0 +1,750 @@
+{
+  "schema_version": 1,
+  "batch_number": 51,
+  "collection_folder": "MixDrumRock - Lote 51 - Avenged Sevenfold - Ao vivo e extras",
+  "archive_name": "MixDrumRock-lote-51.zip",
+  "game_verified": false,
+  "drum_mode": "pro",
+  "theme": "avenged-sevenfold",
+  "theme_label": "Avenged Sevenfold",
+  "edition_group": "live_demo_performance",
+  "songs": [
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Beast and the Harlot (Live)",
+      "file_id": "encore_779090_627a45eb",
+      "source_url": "https://drive.google.com/drive/folders/1ULyxVMU21VBMNaIUJxp3VspuJjW1au_J",
+      "download_url": "https://drive.google.com/drive/folders/1ULyxVMU21VBMNaIUJxp3VspuJjW1au_J",
+      "archive_format": "files",
+      "folder": "Avenged Sevenfold - Beast and the Harlot (Live) [encore77]",
+      "charter": "metalli3212",
+      "set_pro_drums": false,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "mid",
+          "expert_note_on_count": 3921,
+          "kick_note_on_count": 1790,
+          "expert_plus_kick_note_on_count": 0,
+          "kick_note_on_count_with_2x": 1790,
+          "tom_marker_count": 154,
+          "last_expert_onset_seconds": 346.439,
+          "validation_scope": "conductor and PART DRUMS; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 1,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "Beast and the Harlot (Live)",
+        "file_id": "encore_779090_627a45eb",
+        "source_url": "https://drive.google.com/drive/folders/1ULyxVMU21VBMNaIUJxp3VspuJjW1au_J",
+        "download_url": "https://drive.google.com/drive/folders/1ULyxVMU21VBMNaIUJxp3VspuJjW1au_J",
+        "game": "ch",
+        "catalog": "encore",
+        "catalog_pro_drums": true,
+        "catalog_five_lane": false,
+        "catalog_has_2x": false,
+        "encore_chart_id": 779090,
+        "catalog_charter": "metalli3212",
+        "notes": "",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "drive:1ULyxVMU21VBMNaIUJxp3VspuJjW1au_J",
+        "declared_two_pedals": false,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "album.jpg",
+          "name": "album.jpg",
+          "sha256": "58635f8a10e014cb2dcd6803c726048cf413ac9d12961b929c734b3fb532f9bb",
+          "download_url": "https://drive.google.com/uc?export=download&id=10druf0U805RF4-QROKH1gIac2PLmiWrE",
+          "source_sha256": "58635f8a10e014cb2dcd6803c726048cf413ac9d12961b929c734b3fb532f9bb",
+          "bytes": 318887
+        },
+        {
+          "archive_name": "background.png",
+          "name": "background.png",
+          "sha256": "943c595df7364f8b48672755b6f207705d805c7f7c3cfb7a97cd12e19c5231c7",
+          "download_url": "https://drive.google.com/uc?export=download&id=1CsJmxEoBKvTWtCCXzwP55KyBl7oKzi6g",
+          "source_sha256": "943c595df7364f8b48672755b6f207705d805c7f7c3cfb7a97cd12e19c5231c7",
+          "bytes": 1800564
+        },
+        {
+          "archive_name": "guitar.ogg",
+          "name": "guitar.ogg",
+          "sha256": "1526df669df61b5de36098766712d61d7cca474e6c3b2ecd7f0c1f48981fa597",
+          "download_url": "https://drive.google.com/uc?export=download&id=1sloFzPEBzoZe5cgbhthAmHprnG7jhS7l",
+          "source_sha256": "1526df669df61b5de36098766712d61d7cca474e6c3b2ecd7f0c1f48981fa597",
+          "bytes": 10040337
+        },
+        {
+          "archive_name": "notes.mid",
+          "name": "notes.mid",
+          "sha256": "8f8eaab37a50d11a561f9bc7f866ec261499773d7b5962d92bb18acdc82f2d3b",
+          "download_url": "https://drive.google.com/uc?export=download&id=1OXx6kxLEURfHl7tS6VUOv6YW1lC2PP5o",
+          "source_sha256": "8f8eaab37a50d11a561f9bc7f866ec261499773d7b5962d92bb18acdc82f2d3b",
+          "bytes": 80392
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "fece04e4caa124db8f637b2b834b029f3ab760971447a70e45bd1643ca404498",
+          "download_url": "https://drive.google.com/uc?export=download&id=1j-PBCsJJjKHB3kKyruDDjsvGAW8Sn7ku",
+          "source_sha256": "fece04e4caa124db8f637b2b834b029f3ab760971447a70e45bd1643ca404498",
+          "bytes": 813
+        }
+      ],
+      "prepared_bytes": 12240993,
+      "double_kick": {
+        "confirmed": false,
+        "status": "unverified",
+        "optional_kick_notes": 0,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "No optional Expert+ notes or verified full-2x claim in the selected source; release-history mentions of another 2x link do not establish support."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "beastandtheharlotlive",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "live_demo_performance"
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Chapter Four (Demo)",
+      "file_id": "encore_611079_9f24dc8b",
+      "source_url": "https://drive.google.com/drive/folders/1Qsje68Gg_zRGcZpsFtvLUZv1I3cHAZWj",
+      "download_url": "https://drive.google.com/drive/folders/1Qsje68Gg_zRGcZpsFtvLUZv1I3cHAZWj",
+      "archive_format": "files",
+      "folder": "Avenged Sevenfold - Chapter Four (Demo) [encore61]",
+      "charter": "metalli3212",
+      "set_pro_drums": false,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "mid",
+          "expert_note_on_count": 3436,
+          "kick_note_on_count": 1371,
+          "expert_plus_kick_note_on_count": 0,
+          "kick_note_on_count_with_2x": 1371,
+          "tom_marker_count": 102,
+          "last_expert_onset_seconds": 374.74,
+          "validation_scope": "conductor and PART DRUMS; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 4,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "Chapter Four (Demo)",
+        "file_id": "encore_611079_9f24dc8b",
+        "source_url": "https://drive.google.com/drive/folders/1Qsje68Gg_zRGcZpsFtvLUZv1I3cHAZWj",
+        "download_url": "https://drive.google.com/drive/folders/1Qsje68Gg_zRGcZpsFtvLUZv1I3cHAZWj",
+        "game": "ch",
+        "catalog": "encore",
+        "catalog_pro_drums": true,
+        "catalog_five_lane": false,
+        "catalog_has_2x": false,
+        "encore_chart_id": 611079,
+        "catalog_charter": "metalli3212",
+        "notes": "",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "drive:1Qsje68Gg_zRGcZpsFtvLUZv1I3cHAZWj",
+        "declared_two_pedals": false,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "album.jpg",
+          "name": "album.jpg",
+          "sha256": "8c649b85b0c1f928363cb47bc72c1e08ec1416f58ad48b8c624a297464a7565e",
+          "download_url": "https://drive.google.com/uc?export=download&id=1N2AHI0nTMRAjerCQbddZ6LiBMWxkNU54",
+          "source_sha256": "8c649b85b0c1f928363cb47bc72c1e08ec1416f58ad48b8c624a297464a7565e",
+          "bytes": 130297
+        },
+        {
+          "archive_name": "background.png",
+          "name": "background.png",
+          "sha256": "7f8c2f61f8ad1426a5236378fa0e1f366c87435a4c6468990ae1289715a0ab0d",
+          "download_url": "https://drive.google.com/uc?export=download&id=1QufEnxqMElG5ibt86M0ewc5LaaxTwBV7",
+          "source_sha256": "7f8c2f61f8ad1426a5236378fa0e1f366c87435a4c6468990ae1289715a0ab0d",
+          "bytes": 338491
+        },
+        {
+          "archive_name": "bass.wav",
+          "name": "bass.wav",
+          "sha256": "b32af303d69537d5f48122fe7fe8c69aeaa36c6b62f73010561dd8ab62455782",
+          "download_url": "https://drive.google.com/uc?export=download&id=1YWQZqHhVBi-1jy4jRODRzeGPcdMmhdGh",
+          "source_sha256": "b32af303d69537d5f48122fe7fe8c69aeaa36c6b62f73010561dd8ab62455782",
+          "bytes": 68329760
+        },
+        {
+          "archive_name": "drums.wav",
+          "name": "drums.wav",
+          "sha256": "3f3b4f6db01f63ebb7b0c1ce60a0c178a4220b0d4cd9aabc0fc0af8f50113685",
+          "download_url": "https://drive.google.com/uc?export=download&id=1bUsai-mcwb4L_owMjYJ58l28ujY14h1J",
+          "source_sha256": "3f3b4f6db01f63ebb7b0c1ce60a0c178a4220b0d4cd9aabc0fc0af8f50113685",
+          "bytes": 68329760
+        },
+        {
+          "archive_name": "guitar.wav",
+          "name": "guitar.wav",
+          "sha256": "8f5c18dd6225f4b589deb3b1aa0eb53d3e2c0b6685e99481dc6c966fd6295994",
+          "download_url": "https://drive.google.com/uc?export=download&id=1-Aj7UAAE1byZ3BEssEgBWsDw46ju2P_z",
+          "source_sha256": "8f5c18dd6225f4b589deb3b1aa0eb53d3e2c0b6685e99481dc6c966fd6295994",
+          "bytes": 68329760
+        },
+        {
+          "archive_name": "notes.mid",
+          "name": "notes.mid",
+          "sha256": "7b3b48f4eeae4f88d601058310300a3c4d73f7d3907933e4b5b9469e1cdcb39e",
+          "download_url": "https://drive.google.com/uc?export=download&id=1KtehztAb5yRqMsrIuDqbyg-7jbUjpMX2",
+          "source_sha256": "7b3b48f4eeae4f88d601058310300a3c4d73f7d3907933e4b5b9469e1cdcb39e",
+          "bytes": 84587
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "920623b6351709109cb34baaf6bdb9de18040f94941707f1e109f89dc09dbb62",
+          "download_url": "https://drive.google.com/uc?export=download&id=1lJxCPzSZbVhXYWadhm0VKdMdkR8osTLM",
+          "source_sha256": "920623b6351709109cb34baaf6bdb9de18040f94941707f1e109f89dc09dbb62",
+          "bytes": 828
+        },
+        {
+          "archive_name": "vocals.wav",
+          "name": "vocals.wav",
+          "sha256": "3a37b253e94eaf80d6db61897be89cd109c05f2d1e917014abfd6b26e574f55f",
+          "download_url": "https://drive.google.com/uc?export=download&id=1R0NG2kJgnm_3LE7jyxwPdZYSa6LBlmTk",
+          "source_sha256": "3a37b253e94eaf80d6db61897be89cd109c05f2d1e917014abfd6b26e574f55f",
+          "bytes": 68329760
+        }
+      ],
+      "prepared_bytes": 273873243,
+      "double_kick": {
+        "confirmed": false,
+        "status": "unverified",
+        "optional_kick_notes": 0,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "No optional Expert+ notes or verified full-2x claim in the selected source; release-history mentions of another 2x link do not establish support."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "chapterfourdemo",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "live_demo_performance"
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Critical Acclaim (Live)",
+      "file_id": "encore_629263_cfe4ffeb",
+      "source_url": "https://drive.google.com/drive/folders/184ANRFOJw8MG3zwg-tEdOp_OISfc-5zh",
+      "download_url": "https://drive.google.com/drive/folders/184ANRFOJw8MG3zwg-tEdOp_OISfc-5zh",
+      "archive_format": "files",
+      "folder": "Avenged Sevenfold - Critical Acclaim (Live) [encore62]",
+      "charter": "metalli3212",
+      "set_pro_drums": false,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "mid",
+          "expert_note_on_count": 2436,
+          "kick_note_on_count": 1257,
+          "expert_plus_kick_note_on_count": 0,
+          "kick_note_on_count_with_2x": 1257,
+          "tom_marker_count": 59,
+          "last_expert_onset_seconds": 316.077,
+          "validation_scope": "conductor and PART DRUMS; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 1,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "Critical Acclaim (Live)",
+        "file_id": "encore_629263_cfe4ffeb",
+        "source_url": "https://drive.google.com/drive/folders/184ANRFOJw8MG3zwg-tEdOp_OISfc-5zh",
+        "download_url": "https://drive.google.com/drive/folders/184ANRFOJw8MG3zwg-tEdOp_OISfc-5zh",
+        "game": "ch",
+        "catalog": "encore",
+        "catalog_pro_drums": true,
+        "catalog_five_lane": false,
+        "catalog_has_2x": false,
+        "encore_chart_id": 629263,
+        "catalog_charter": "metalli3212",
+        "notes": "",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "drive:184ANRFOJw8MG3zwg-tEdOp_OISfc-5zh",
+        "declared_two_pedals": false,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "album.jpg",
+          "name": "album.jpg",
+          "sha256": "58635f8a10e014cb2dcd6803c726048cf413ac9d12961b929c734b3fb532f9bb",
+          "download_url": "https://drive.google.com/uc?export=download&id=1AYMAOqEh40s2I_Nlj4yJ45LFQ0tMreIu",
+          "source_sha256": "58635f8a10e014cb2dcd6803c726048cf413ac9d12961b929c734b3fb532f9bb",
+          "bytes": 318887
+        },
+        {
+          "archive_name": "background.png",
+          "name": "background.png",
+          "sha256": "943c595df7364f8b48672755b6f207705d805c7f7c3cfb7a97cd12e19c5231c7",
+          "download_url": "https://drive.google.com/uc?export=download&id=1_ZFh9xhXJ0IQqCxLYWO7Mjpoeb11IJoe",
+          "source_sha256": "943c595df7364f8b48672755b6f207705d805c7f7c3cfb7a97cd12e19c5231c7",
+          "bytes": 1800564
+        },
+        {
+          "archive_name": "guitar.ogg",
+          "name": "guitar.ogg",
+          "sha256": "0ed70fc787bc0aab534f1f261c3bc9c56e9ab7343242763696f729bf4c9e8d39",
+          "download_url": "https://drive.google.com/uc?export=download&id=1Ruv8sTbwVgBJfg17uSz2FrQhwU6I9N1R",
+          "source_sha256": "0ed70fc787bc0aab534f1f261c3bc9c56e9ab7343242763696f729bf4c9e8d39",
+          "bytes": 9747457
+        },
+        {
+          "archive_name": "notes.mid",
+          "name": "notes.mid",
+          "sha256": "10b3a2a976fed5826f18a875482b840e1cc5d010dbd2fdf7d9ac1b50b2ca452b",
+          "download_url": "https://drive.google.com/uc?export=download&id=1tG0OFbZGv8mYb07t4xgNWgjLqrK5NiXy",
+          "source_sha256": "10b3a2a976fed5826f18a875482b840e1cc5d010dbd2fdf7d9ac1b50b2ca452b",
+          "bytes": 52694
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "cdd70992e8dc8bc85a008eb32bea9ff14b3053645f683f5bfeb6b8e4ca19901a",
+          "download_url": "https://drive.google.com/uc?export=download&id=1CVNbzcukwzUPlqYM9CWPfFdH96PPyNZb",
+          "source_sha256": "cdd70992e8dc8bc85a008eb32bea9ff14b3053645f683f5bfeb6b8e4ca19901a",
+          "bytes": 893
+        }
+      ],
+      "prepared_bytes": 11920495,
+      "double_kick": {
+        "confirmed": false,
+        "status": "unverified",
+        "optional_kick_notes": 0,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "No optional Expert+ notes or verified full-2x claim in the selected source; release-history mentions of another 2x link do not establish support."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "criticalacclaimlive",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "live_demo_performance"
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Scream (Live)",
+      "file_id": "encore_766425_ba181d1a",
+      "source_url": "https://drive.google.com/drive/folders/1U4LCWCbbNxehLezRhhFXDawlo2cAjn94",
+      "download_url": "https://drive.google.com/drive/folders/1U4LCWCbbNxehLezRhhFXDawlo2cAjn94",
+      "archive_format": "files",
+      "folder": "Avenged Sevenfold - Scream (Live) [encore76]",
+      "charter": "metalli3212",
+      "set_pro_drums": false,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "mid",
+          "expert_note_on_count": 2037,
+          "kick_note_on_count": 915,
+          "expert_plus_kick_note_on_count": 0,
+          "kick_note_on_count_with_2x": 915,
+          "tom_marker_count": 99,
+          "last_expert_onset_seconds": 283.474,
+          "validation_scope": "conductor and PART DRUMS; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 1,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "Scream (Live)",
+        "file_id": "encore_766425_ba181d1a",
+        "source_url": "https://drive.google.com/drive/folders/1U4LCWCbbNxehLezRhhFXDawlo2cAjn94",
+        "download_url": "https://drive.google.com/drive/folders/1U4LCWCbbNxehLezRhhFXDawlo2cAjn94",
+        "game": "ch",
+        "catalog": "encore",
+        "catalog_pro_drums": true,
+        "catalog_five_lane": false,
+        "catalog_has_2x": false,
+        "encore_chart_id": 766425,
+        "catalog_charter": "metalli3212",
+        "notes": "",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "drive:1U4LCWCbbNxehLezRhhFXDawlo2cAjn94",
+        "declared_two_pedals": false,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "album.jpg",
+          "name": "album.jpg",
+          "sha256": "2f51e00c3df0b4101690070f2ea25a1bf286af0078b57c51e6e017ba5d831284",
+          "download_url": "https://drive.google.com/uc?export=download&id=1QyZqPN__6VEY6W2KxZko5O64LTFN6ltj",
+          "source_sha256": "2f51e00c3df0b4101690070f2ea25a1bf286af0078b57c51e6e017ba5d831284",
+          "bytes": 318714
+        },
+        {
+          "archive_name": "background.png",
+          "name": "background.png",
+          "sha256": "943c595df7364f8b48672755b6f207705d805c7f7c3cfb7a97cd12e19c5231c7",
+          "download_url": "https://drive.google.com/uc?export=download&id=1P3RL0Zkai9AlAj5HNTFXxhCHWUDtes1C",
+          "source_sha256": "943c595df7364f8b48672755b6f207705d805c7f7c3cfb7a97cd12e19c5231c7",
+          "bytes": 1800564
+        },
+        {
+          "archive_name": "guitar.ogg",
+          "name": "guitar.ogg",
+          "sha256": "46a3f1a1031da19c64605ee0d58d485d7a4a77356d43610f9df373000edd3939",
+          "download_url": "https://drive.google.com/uc?export=download&id=1tDJsz8G7k-SE9hNXjOnDe0ZoqijazWN_",
+          "source_sha256": "46a3f1a1031da19c64605ee0d58d485d7a4a77356d43610f9df373000edd3939",
+          "bytes": 5853554
+        },
+        {
+          "archive_name": "notes.mid",
+          "name": "notes.mid",
+          "sha256": "4129438f9e0517b3ef1226f31f7b4ce61f3db692edee73ff924e729e5ff4ae2a",
+          "download_url": "https://drive.google.com/uc?export=download&id=1b-VCiNQ2Un3N_rtSQxOmIFirByS0CQN5",
+          "source_sha256": "4129438f9e0517b3ef1226f31f7b4ce61f3db692edee73ff924e729e5ff4ae2a",
+          "bytes": 50666
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "95ef95a5ca5ecded71e20e623a88b3d81e7e545d551d7e78b5db934509e4a2a8",
+          "download_url": "https://drive.google.com/uc?export=download&id=1vgUAXfA-7r3Kq51AhaBFYSzid62c49KM",
+          "source_sha256": "95ef95a5ca5ecded71e20e623a88b3d81e7e545d551d7e78b5db934509e4a2a8",
+          "bytes": 840
+        }
+      ],
+      "prepared_bytes": 8024338,
+      "double_kick": {
+        "confirmed": false,
+        "status": "unverified",
+        "optional_kick_notes": 0,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "No optional Expert+ notes or verified full-2x claim in the selected source; release-history mentions of another 2x link do not establish support."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "screamlive",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "live_demo_performance"
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Second Heartbeat (Live)",
+      "file_id": "encore_629262_9dc937ab",
+      "source_url": "https://drive.google.com/drive/folders/1pgy5NzdT_4mNboYCkQNRxugDSiTC_Jni",
+      "download_url": "https://drive.google.com/drive/folders/1pgy5NzdT_4mNboYCkQNRxugDSiTC_Jni",
+      "archive_format": "files",
+      "folder": "Avenged Sevenfold - Second Heartbeat (Live) [encore62]",
+      "charter": "metalli3212",
+      "set_pro_drums": false,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "mid",
+          "expert_note_on_count": 3060,
+          "kick_note_on_count": 1376,
+          "expert_plus_kick_note_on_count": 0,
+          "kick_note_on_count_with_2x": 1376,
+          "tom_marker_count": 121,
+          "last_expert_onset_seconds": 302.759,
+          "validation_scope": "conductor and PART DRUMS; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 1,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "Second Heartbeat (Live)",
+        "file_id": "encore_629262_9dc937ab",
+        "source_url": "https://drive.google.com/drive/folders/1pgy5NzdT_4mNboYCkQNRxugDSiTC_Jni",
+        "download_url": "https://drive.google.com/drive/folders/1pgy5NzdT_4mNboYCkQNRxugDSiTC_Jni",
+        "game": "ch",
+        "catalog": "encore",
+        "catalog_pro_drums": true,
+        "catalog_five_lane": false,
+        "catalog_has_2x": false,
+        "encore_chart_id": 629262,
+        "catalog_charter": "metalli3212",
+        "notes": "",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "drive:1pgy5NzdT_4mNboYCkQNRxugDSiTC_Jni",
+        "declared_two_pedals": false,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "album.jpg",
+          "name": "album.jpg",
+          "sha256": "58635f8a10e014cb2dcd6803c726048cf413ac9d12961b929c734b3fb532f9bb",
+          "download_url": "https://drive.google.com/uc?export=download&id=15Jvu-62Xh-vbPVFogVLIEPSDZzTT9sOF",
+          "source_sha256": "58635f8a10e014cb2dcd6803c726048cf413ac9d12961b929c734b3fb532f9bb",
+          "bytes": 318887
+        },
+        {
+          "archive_name": "background.png",
+          "name": "background.png",
+          "sha256": "943c595df7364f8b48672755b6f207705d805c7f7c3cfb7a97cd12e19c5231c7",
+          "download_url": "https://drive.google.com/uc?export=download&id=1GVNBvvHZm9wSQSEpFLuKImGYH5mkRSgr",
+          "source_sha256": "943c595df7364f8b48672755b6f207705d805c7f7c3cfb7a97cd12e19c5231c7",
+          "bytes": 1800564
+        },
+        {
+          "archive_name": "guitar.ogg",
+          "name": "guitar.ogg",
+          "sha256": "0247d872bf553d54a1ce3b3fef33492c9025b1403d569b1193474c5e3d705ab1",
+          "download_url": "https://drive.google.com/uc?export=download&id=1k0GuXhQSAOZBXtqUP_qtM1FfcoK3o3uE",
+          "source_sha256": "0247d872bf553d54a1ce3b3fef33492c9025b1403d569b1193474c5e3d705ab1",
+          "bytes": 9037358
+        },
+        {
+          "archive_name": "notes.mid",
+          "name": "notes.mid",
+          "sha256": "79d32f2effec42008b49e03dcea1bba041733a3b157253ab2597010657a4120f",
+          "download_url": "https://drive.google.com/uc?export=download&id=1I72bIVW0yXRwMq-rlFlKxe2bYxn3us5I",
+          "source_sha256": "79d32f2effec42008b49e03dcea1bba041733a3b157253ab2597010657a4120f",
+          "bytes": 67722
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "0674da25212c784e4860564792c65860beea3798836809502ae18f89141e352e",
+          "download_url": "https://drive.google.com/uc?export=download&id=1U_zeCiTi90uclFsp63MLUAuBjmZug8vv",
+          "source_sha256": "0674da25212c784e4860564792c65860beea3798836809502ae18f89141e352e",
+          "bytes": 857
+        }
+      ],
+      "prepared_bytes": 11225388,
+      "double_kick": {
+        "confirmed": false,
+        "status": "unverified",
+        "optional_kick_notes": 0,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "No optional Expert+ notes or verified full-2x claim in the selected source; release-history mentions of another 2x link do not establish support."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "secondheartbeatlive",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "live_demo_performance"
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Unholy Confessions (Brooks Wackerman Drum Playthrough)",
+      "file_id": "encore_454098_4daa36de",
+      "source_url": "https://drive.google.com/drive/folders/1la_0eeAlGJbcjzXmv6xKz6nasCbrbQsd",
+      "download_url": "https://drive.google.com/drive/folders/1la_0eeAlGJbcjzXmv6xKz6nasCbrbQsd",
+      "archive_format": "files",
+      "folder": "Avenged Sevenfold - Unholy Confessions (Brooks Wackerman Drum Playthrough) [encore45]",
+      "charter": "MathRabelo",
+      "set_pro_drums": true,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "chart",
+          "expert_note_on_count": 2305,
+          "kick_note_on_count": 809,
+          "expert_plus_kick_note_on_count": 221,
+          "kick_note_on_count_with_2x": 1030,
+          "cymbal_marker_count": 838,
+          "last_expert_onset_seconds": 283.703,
+          "validation_scope": "ExpertDrums and tempo map; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 1,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "Unholy Confessions (Brooks Wackerman Drum Playthrough)",
+        "file_id": "encore_454098_4daa36de",
+        "source_url": "https://drive.google.com/drive/folders/1la_0eeAlGJbcjzXmv6xKz6nasCbrbQsd",
+        "download_url": "https://drive.google.com/drive/folders/1la_0eeAlGJbcjzXmv6xKz6nasCbrbQsd",
+        "game": "ch",
+        "catalog": "encore",
+        "catalog_pro_drums": false,
+        "catalog_five_lane": false,
+        "catalog_has_2x": true,
+        "encore_chart_id": 454098,
+        "catalog_charter": "MathRabelo",
+        "notes": "",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "drive:1la_0eeAlGJbcjzXmv6xKz6nasCbrbQsd",
+        "declared_two_pedals": true,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "album.png",
+          "name": "album.png",
+          "sha256": "eb162a85e41b0eeb103608418d98b396405cb5ea7f16a8fb34ba546e67f5cba9",
+          "download_url": "https://drive.google.com/uc?export=download&id=1BtHueIOk7-C4KGf21OwiIUiZytKumZk2",
+          "source_sha256": "eb162a85e41b0eeb103608418d98b396405cb5ea7f16a8fb34ba546e67f5cba9",
+          "bytes": 424233
+        },
+        {
+          "archive_name": "notes.chart",
+          "name": "notes.chart",
+          "sha256": "c9f4e99d13901f166ce9adf4a00f7f7f21de6b3ad483c83e33c85d4617aae383",
+          "download_url": "https://drive.google.com/uc?export=download&id=1_i1UZC2SKbp4Exw9sXGMwzsrBQUYF7C4",
+          "source_sha256": "c9f4e99d13901f166ce9adf4a00f7f7f21de6b3ad483c83e33c85d4617aae383",
+          "bytes": 75308
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "f19c154e585d9a215db673f2823f1f62f05f37ac3baa0a4ecd332ef629881ed2",
+          "download_url": "https://drive.google.com/uc?export=download&id=1gEHx88F-76eCkgJ1gWiZR8YCCMd0Q_dJ",
+          "source_sha256": "c6b8b504b781c793b6ac73f86580722c192c46e60db474ff1172002dc5b4ec85",
+          "bytes": 334
+        },
+        {
+          "archive_name": "song.opus",
+          "name": "song.opus",
+          "sha256": "a7c1337ba559396c61d2f100cc8cc1593c65eab0f01b547a836e7ac9ea39a91a",
+          "download_url": "https://drive.google.com/uc?export=download&id=1sMZTxtmxxQfwI9THakRwQxoIVS721i0x",
+          "source_sha256": "a7c1337ba559396c61d2f100cc8cc1593c65eab0f01b547a836e7ac9ea39a91a",
+          "bytes": 11571646
+        }
+      ],
+      "prepared_bytes": 12071521,
+      "double_kick": {
+        "confirmed": true,
+        "status": "confirmed_expert_plus",
+        "optional_kick_notes": 221,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "Actual optional Expert+ notes inspected."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "unholyconfessionsbrookswackermandrumplaythrough",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "live_demo_performance"
+    },
+    {
+      "artist": "Avenged Sevenfold",
+      "title": "Unholy Confessions (Live)",
+      "file_id": "encore_794054_6252fa81",
+      "source_url": "https://drive.google.com/drive/folders/1CF0WHGR2AaT9paACUDugOHO7XIY2Plsg",
+      "download_url": "https://drive.google.com/drive/folders/1CF0WHGR2AaT9paACUDugOHO7XIY2Plsg",
+      "archive_format": "files",
+      "folder": "Avenged Sevenfold - Unholy Confessions (Live) [encore79]",
+      "charter": "metalli3212",
+      "set_pro_drums": false,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "mid",
+          "expert_note_on_count": 2400,
+          "kick_note_on_count": 1088,
+          "expert_plus_kick_note_on_count": 0,
+          "kick_note_on_count_with_2x": 1088,
+          "tom_marker_count": 81,
+          "last_expert_onset_seconds": 323.454,
+          "validation_scope": "conductor and PART DRUMS; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 1,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Avenged Sevenfold",
+        "title": "Unholy Confessions (Live)",
+        "file_id": "encore_794054_6252fa81",
+        "source_url": "https://drive.google.com/drive/folders/1CF0WHGR2AaT9paACUDugOHO7XIY2Plsg",
+        "download_url": "https://drive.google.com/drive/folders/1CF0WHGR2AaT9paACUDugOHO7XIY2Plsg",
+        "game": "ch",
+        "catalog": "encore",
+        "catalog_pro_drums": true,
+        "catalog_five_lane": false,
+        "catalog_has_2x": false,
+        "encore_chart_id": 794054,
+        "catalog_charter": "metalli3212",
+        "notes": "",
+        "match_basis": "Artist/title/recording curated across original drum catalogs; actual source inspection required",
+        "publication": "drive:1CF0WHGR2AaT9paACUDugOHO7XIY2Plsg",
+        "declared_two_pedals": false,
+        "supported_source": true
+      },
+      "files": [
+        {
+          "archive_name": "album.jpg",
+          "name": "album.jpg",
+          "sha256": "58635f8a10e014cb2dcd6803c726048cf413ac9d12961b929c734b3fb532f9bb",
+          "download_url": "https://drive.google.com/uc?export=download&id=1Q6lOoN8Y19_8EZ9cOvH7ov6DJbcgd3Wp",
+          "source_sha256": "58635f8a10e014cb2dcd6803c726048cf413ac9d12961b929c734b3fb532f9bb",
+          "bytes": 318887
+        },
+        {
+          "archive_name": "background.png",
+          "name": "background.png",
+          "sha256": "943c595df7364f8b48672755b6f207705d805c7f7c3cfb7a97cd12e19c5231c7",
+          "download_url": "https://drive.google.com/uc?export=download&id=1-84OIJsp9D3Ts6MyIQ5U16WHbdxL4yt_",
+          "source_sha256": "943c595df7364f8b48672755b6f207705d805c7f7c3cfb7a97cd12e19c5231c7",
+          "bytes": 1800564
+        },
+        {
+          "archive_name": "guitar.ogg",
+          "name": "guitar.ogg",
+          "sha256": "c2a4410ff5a39f10ca407c0e136b9a9f7e5f172f64064170a4ed0bf5cd1405c9",
+          "download_url": "https://drive.google.com/uc?export=download&id=1-5l9Wwpav0TPxEDcEmB3UWA4rk9XIELM",
+          "source_sha256": "c2a4410ff5a39f10ca407c0e136b9a9f7e5f172f64064170a4ed0bf5cd1405c9",
+          "bytes": 10173660
+        },
+        {
+          "archive_name": "notes.mid",
+          "name": "notes.mid",
+          "sha256": "d1584c5f8100d2a0b5d82024dcd5d9c72a7edc12eb9b9cd82e85ba6a06ddf4fb",
+          "download_url": "https://drive.google.com/uc?export=download&id=1XWtl6IDVJ9Zwvc_IgNZ2K20MIoVZo6tt",
+          "source_sha256": "d1584c5f8100d2a0b5d82024dcd5d9c72a7edc12eb9b9cd82e85ba6a06ddf4fb",
+          "bytes": 55876
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "b209d373a5a482a580725ff5b0f3f5a2a65f2b16199b77a27acd3ac07f8143d2",
+          "download_url": "https://drive.google.com/uc?export=download&id=1Asx_uSke4_1PhEIWadev-bDBmwr2YSL_",
+          "source_sha256": "b209d373a5a482a580725ff5b0f3f5a2a65f2b16199b77a27acd3ac07f8143d2",
+          "bytes": 854
+        }
+      ],
+      "prepared_bytes": 12349841,
+      "double_kick": {
+        "confirmed": false,
+        "status": "unverified",
+        "optional_kick_notes": 0,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "No optional Expert+ notes or verified full-2x claim in the selected source; release-history mentions of another 2x link do not establish support."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "unholyconfessionslive",
+      "selection_scope": "All obtainable Avenged Sevenfold drum recordings absent from published recipes; original notes/audio retained; two-pedal priority applied.",
+      "edition_group": "live_demo_performance"
+    }
+  ]
+}

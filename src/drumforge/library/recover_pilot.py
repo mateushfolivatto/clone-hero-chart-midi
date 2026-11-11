@@ -26,7 +26,7 @@ from urllib.request import Request, urlopen
 # Pinned after a fresh cloud inspection. Never change it to bypass a mismatch.
 MANIFEST_SHA256 = "b7751d6a29d45237984e0e03be5c002de3ac912e9d32dac6dc6d84b7c27b92ed"
 METADATA_FILES = {"LEIA-ME.txt", "musicas.csv", "receita-verificada.json"}
-COLLECTION_SHA256 = "7c86a95cc8ae33fc97d5f696a8b4e5cb01a6f22d99c725abae71347cd1c4dd2d"
+COLLECTION_SHA256 = "3b263fbb347c85bf28126d3921d3ab498297f59197888dfe8465d5f63e95345b"
 
 
 class DownloadLink(HTMLParser):

@@ -65,6 +65,34 @@ Por pedido explícito do usuário, o lote completo será comparado às músicas 
 ele instalou por fora somente após o envio do log de repetidas. Preserve esse
 escopo: logs não detectam necessariamente charts diferentes da mesma composição.
 
+Na ampliação Avenged Sevenfold de 2026-11-11, 95 pares novos forneceram 555 assets,
+228 áudios decodificados e 208.186 notas Expert básicas. 51 charts contêm 9.691
+bumbos opcionais; Second Heartbeat declara 2x completo nas notas normais, sem extras.
+Almost Easy tem 714 + 129 bumbos, Bat Country 850 + 175 e Nobody 378 + zero,
+com 2x não confirmado neste último. Preserve as diferentes categorias de evidência.
+
+Tension e The Fight ensinaram a conferir o arquivo escolhido: o histórico dizia
+que o link 2x tinha sido substituído, mas o download padrão era v3 1x. Os arquivos
+v3 2x originais corretos deram 175/quatro extras, respectivamente, com totais
+870/656. As versões 1x separadas tinham 806/653 bumbos; extras opcionais não são
+necessariamente a diferença entre essas edições. O Onyx pode redistribuir básicos
+e extras. As 28 importações independentes preservaram o total de cada fonte.
+
+Uma indicação 2x no nome original também pode existir sem aparecer no título do
+catálogo. Use título/arquivo da edição efetivamente obtida e notas inspecionadas;
+menção solta em changelog é somente pista. Nos relatórios A7X, esse indício fica
+em catalog_two_pedal_hint, separado do estado final conferido. A normalização
+local de '(2x Bass Pedal)' foi restrita à identificação dessa edição; não remova
+qualificadores live/demo globalmente. A aquisição temporária precisou de IDs
+completos/hasheados porque IDs antigos do RhythmVerse compartilham oito caracteres
+iniciais. As receitas e os helpers publicados anteriores não foram alterados.
+
+Fontes dos catálogos foram pesquisadas e os originais selecionados foram obtidos,
+lidos, convertidos quando necessário e decodificados localmente. Não houve modelo/
+transcritor, medição de acurácia acústica ou novo ensaio espectral; os estudos/
+perfis ficaram congelados.
+Veja song-library/AVENGED-SEVENFOLD.md e docs/library-avenged-sevenfold-verification.md.
+
 1. Inspecione o adaptador, o checkpoint, o pré-processamento e os argumentos reais.
    Diferencie código desta cópia de mudanças que só existem no PC do usuário.
 2. Localize áudio e MIDI privados. Se faltarem, entregue diagnóstico do código,

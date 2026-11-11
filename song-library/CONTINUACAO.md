@@ -1,5 +1,11 @@
 # Baixar a continuação da MixDrumRock
 
+**Avenged Sevenfold:** [AVENGED-SEVENFOLD.md](AVENGED-SEVENFOLD.md) traz 95 charts
+novos nos lotes 45–51, todos Pro Drums / Expert, incluindo Almost Easy, Bat Country
+e Nobody. Há 52 edições com dois pedais confirmados. O guia oferece o download
+seletivo dos novos lotes e recomenda 15 GB livres. A coleção padrão tem 781 charts,
+mais a alternativa opcional de Nightmare, mantida fora do comando geral.
+
 **Kevin Sherwood / CoD Zombies:** [COD-ZOMBIES.md](COD-ZOMBIES.md) traz o lote 44
 com dez músicas Pro Drums / Expert, seis com dois pedais confirmados. O usuário
 pediu baixar o lote completo e conferir as cópias anteriores pelo log depois.
@@ -29,7 +35,7 @@ As receitas anteriores e correções do Onyx foram preservadas.
 **Novos lotes temáticos 13–18:** [TEMATICOS.md](TEMATICOS.md) traz 45 charts
 adicionais de League of Legends, Imagine Dragons e bandas semelhantes a Linkin Park,
 sem repetir o piloto/lotes 02–12. Use o bloco dessa página para baixar somente
-os novos lotes. O comando geral abaixo agora percorre todos os lotes 02–44 e
+os novos lotes. O comando geral abaixo agora percorre todos os lotes 02–51 e
 reaproveita os já conferidos. As receitas antigas e correções do Onyx foram mantidas.
 
 Os números a seguir descrevem a preparação anterior da playlist Qobuz:
@@ -46,8 +52,8 @@ Os downloads originais somam aproximadamente **3,7 GiB**. Reserve pelo menos
 somam aproximadamente 3,1 GiB. Alguns originais incluem vídeo/arquivos extras que
 ficam fora das pastas entregues ao jogo.
 
-Para executar o comando geral com **todos os lotes 02–44**, incluindo a curadoria
-temática, reserve **31 GB livres**. Para somente os lotes 13–18, TEMATICOS.md
+Para executar o comando geral com **todos os lotes 02–51**, incluindo a curadoria
+temática, reserve **43 GB livres**. Para somente os lotes 13–18, TEMATICOS.md
 oferece o comando seletivo e recomenda 4 GB livres.
 
 Use a mesma pasta do piloto. As novas músicas ficam em `Songs\MixDrumRock - Lote XX`,
