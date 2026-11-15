@@ -1,5 +1,15 @@
 # Backlog navigation and Phase 0 report
 
+## 2026-11-15 — Everlong / One Punch Man
+
+Batch 52 adds both requested Pro Drums / Expert charts, with two pedals explicitly
+unverified after actual source inspection. Fresh isolated native recovery,
+unchanged offline resume, hashes/ZIP/audio, 178 core tests and 19 DSP checks pass.
+Old recipes and Onyx corrections remain intact. See the
+[download guide and next prompt](../song-library/EVERLONG-ONE-PUNCH-MAN.md) and
+[verification](library-everlong-one-punch-man-verification.md). Canonical task
+status is BACKLOG.md DCF-LIB-021; Windows/game testing remains pending.
+
 ## 2026-11-11 — Avenged Sevenfold missing recordings
 
 95 new Pro Drums / Expert charts in batches 45–51 include Almost Easy, Bat Country

@@ -93,6 +93,20 @@ transcritor, medição de acurácia acústica ou novo ensaio espectral; os estud
 perfis ficaram congelados.
 Veja song-library/AVENGED-SEVENFOLD.md e docs/library-avenged-sevenfold-verification.md.
 
+No pedido Everlong / One Punch Man de 2026-11-15, três fontes reais de Everlong
+(Harmonix, Hoph2o e ImPhanty) tiveram 571 bumbos cada, sem opcionais, mas contagens
+de notas/marcadores diferentes. Contagem igual não comprova timing ou áudio igual.
+A escolha Harmonix usa SNG: 2.436 notas Expert e 27 marcadores de tom. The Hero!!
+de Jam Project (Ghostbyob/GMP50) usa ZIP nativo, com 1.850 notas, 580 bumbos e
+191 marcadores de tom. Ambas têm Pro Drums e 2x não confirmado, sem declarar
+redução de um pedal. Os 15 assets/nove áudios escolhidos foram obtidos, lidos,
+decodificados e recuperados novamente em processo stdlib isolado. MIDI/áudio
+ficaram idênticos; o INI do SNG é restaurado do cabeçalho. Não houve transcritor,
+modelo, medição de precisão acústica ou novo ajuste dos estudos congelados.
+Veja song-library/EVERLONG-ONE-PUNCH-MAN.md e
+docs/library-everlong-one-punch-man-verification.md. No jogo, a abertura deve ser
+procurada pelo nome The Hero!! ou pelo artista Jam Project.
+
 1. Inspecione o adaptador, o checkpoint, o pré-processamento e os argumentos reais.
    Diferencie código desta cópia de mudanças que só existem no PC do usuário.
 2. Localize áudio e MIDI privados. Se faltarem, entregue diagnóstico do código,

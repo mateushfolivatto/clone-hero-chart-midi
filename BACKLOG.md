@@ -614,6 +614,21 @@ See song-library/README.md for scope, evidence and the continuation prompt.
   pass, not worldwide discography coverage, native Windows/game acceptance or
   the explicitly deferred review of pre-project duplicates.
 
+- [x] **DCF-LIB-021 [P0]** Add the requested Everlong and original One Punch Man
+  opening The Hero!! in batch 52, both Pro Drums / Expert. The selected SNG/ZIP
+  sources supply 15 assets, nine full audio decodes, 4,286 base gems and 1,151
+  kicks. Three real Everlong editions were inspected; all selected/reserve charts
+  have zero optional kicks, so 2x stays explicitly unverified. No notes invented.
+  Fresh isolated stdlib recovery downloads both originals without converter/
+  installer substitution; asset/ZIP/stat checks and byte/size/mtime-identical
+  offline resume pass. All 178 core tests, 19 DSP tests and configured gates pass.
+  Earlier recipes/helpers, Onyx fixes, Qobuz coverage, optional Nightmare and
+  frozen studies are preserved; recover_pilot.py changes only its index pin.
+  The default collection now totals 783 charts. ZIP, selective Windows recovery
+  and next prompt: song-library/EVERLONG-ONE-PUNCH-MAN.md; evidence:
+  docs/library-everlong-one-punch-man-verification.md. Preparation is complete;
+  native Windows/game acceptance and pre-project duplicate review stay pending.
+
 No real songs were searched, downloaded, converted or verified in the game during
 the organization slice. DCF-LIB-001 completion does not complete the workstream.
 The subsequent metadata-export slice captured the playlist only; it did not

@@ -635,6 +635,30 @@ See song-library/AVENGED-SEVENFOLD.md, docs/library-avenged-sevenfold-verificati
 and canonical BACKLOG.md DCF-LIB-020. Windows/Scan Songs/timing/pedal playtests
 remain pending; no acoustic accuracy or complete worldwide availability is claimed.
 
+## Everlong / One Punch Man request — 2026-11-15
+
+The user authorized downloading both songs after their availability lookup.
+Batch 52 adds Everlong (Foo Fighters, Harmonix, native SNG) and The Hero!!
+(Jam Project, Ghostbyob/GMP50, native ZIP), the first One Punch Man opening.
+Both have actual four-lane Pro Drums / Expert. Default collection: 783 charts,
+666 Pro/117 ordinary, plus the unchanged optional Nightmare alternate.
+The selected pair has 15 runtime assets, nine full audio decodes, 4,286 base
+gems and 1,151 kicks. Three inspected Everlong editions each have 571 kicks,
+The Hero has 580; all four have zero optional kicks and no verified full-2x
+claim. Both selected receipts keep 2x unverified. Preserve pairing and do not
+invent extra kicks or infer one-pedal reduction from absent optional notes.
+
+Fresh isolated stdlib recovery downloaded both originals and reproduced the
+native assets without Onyx or installer substitutions. All hashes, ZIP CRC/members,
+drum fields and nine recovered audio decodes pass. Offline resume preserves
+18 files' bytes, sizes and mtimes. All 178 core tests, 19 DSP checks and configured
+gates pass. Prior recipes/helpers, Onyx fixes, Qobuz coverage, optional Nightmare
+and frozen studies remain unchanged; recover_pilot.py changes only its index pin.
+See song-library/EVERLONG-ONE-PUNCH-MAN.md and
+docs/library-everlong-one-punch-man-verification.md; BACKLOG.md DCF-LIB-021 owns
+preparation status. Windows/Scan Songs/timing/pedal acceptance remain pending.
+This batch does not diagnose the user's earlier Windows console/Onyx delay.
+
 ## Do not do yet
 
 - GUI

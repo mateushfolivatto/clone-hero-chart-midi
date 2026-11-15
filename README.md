@@ -29,8 +29,12 @@ o lote completo é baixado antes da conferência das cópias antigas pelo log do
 
 [Avenged Sevenfold: 95 charts novos nos lotes 45–51](song-library/AVENGED-SEVENFOLD.md),
 incluindo Almost Easy, Bat Country e Nobody. Todos são Pro Drums / Expert;
-52 edições têm dois pedais confirmados. A coleção padrão passa a 781 charts,
+52 edições têm dois pedais confirmados. Essa ampliação levou a coleção a 781 charts,
 preservando os lotes anteriores e a alternativa opcional de Nightmare.
+
+[Everlong e THE HERO!! de One Punch Man estão no lote 52](song-library/EVERLONG-ONE-PUNCH-MAN.md),
+ambas Pro Drums / Expert, com 2x não confirmado. O guia baixa somente essas duas;
+a coleção padrão agora soma 783 charts, mais Nightmare opcional.
 
 ## Setup
 

@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "batch_number": 52,
+  "collection_folder": "MixDrumRock - Lote 52 - Everlong e One Punch Man",
+  "archive_name": "MixDrumRock-lote-52.zip",
+  "game_verified": false,
+  "drum_mode": "pro",
+  "theme": "requests",
+  "theme_label": "Pedidos — Everlong e One Punch Man",
+  "songs": [
+    {
+      "artist": "Foo Fighters",
+      "title": "Everlong",
+      "file_id": "encore_351037",
+      "source_url": "https://drive.google.com/file/d/1FzZn6tUvb11I5dEfenjOGNG1pmcdDONW/view",
+      "download_url": "https://drive.google.com/uc?export=download&id=1FzZn6tUvb11I5dEfenjOGNG1pmcdDONW",
+      "archive_format": "sng",
+      "folder": "Foo Fighters - Everlong [encore35]",
+      "charter": "Harmonix",
+      "set_pro_drums": false,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "mid",
+          "expert_note_on_count": 2436,
+          "kick_note_on_count": 571,
+          "expert_plus_kick_note_on_count": 0,
+          "kick_note_on_count_with_2x": 571,
+          "tom_marker_count": 27,
+          "last_expert_onset_seconds": 243.34,
+          "validation_scope": "conductor and PART DRUMS; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 8,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Foo Fighters",
+        "title": "Everlong",
+        "file_id": "encore_351037",
+        "source_url": "https://drive.google.com/file/d/1FzZn6tUvb11I5dEfenjOGNG1pmcdDONW/view",
+        "download_url": "https://drive.google.com/file/d/1FzZn6tUvb11I5dEfenjOGNG1pmcdDONW/view",
+        "game": "ch",
+        "catalog": "Encore",
+        "catalog_api": "https://api.enchor.us/search",
+        "catalog_charter": "Harmonix",
+        "catalog_has_2x": false,
+        "match_basis": "Exact requested artist/title; original creator publication; actual Expert four-lane/Pro inspection required."
+      },
+      "files": [
+        {
+          "archive_name": "album.jpg",
+          "name": "album.jpg",
+          "sha256": "072c28a61dd19aa99f3cf941e1190e8ec50bf432c80fc0896d96b72935156942"
+        },
+        {
+          "archive_name": "crowd.opus",
+          "name": "crowd.opus",
+          "sha256": "0114393b28ea87d3c22496cc6da60f16c9323084b3a9ff2fb9602e72aa128a25"
+        },
+        {
+          "archive_name": "drums_1.opus",
+          "name": "drums_1.opus",
+          "sha256": "bcd83230625434fdfcd5e5a32829adfcb615afb6f8d9fe9b45c3cb9988da2751"
+        },
+        {
+          "archive_name": "drums_2.opus",
+          "name": "drums_2.opus",
+          "sha256": "48fdc780409794676244688a7cfb137dbfcba516a79196b0ee946f4ae745da14"
+        },
+        {
+          "archive_name": "drums_3.opus",
+          "name": "drums_3.opus",
+          "sha256": "e2ab0fac19e6eb917f003ad1b1ed00f41a2d18f372b0ed97b31fda2db64c09b1"
+        },
+        {
+          "archive_name": "guitar.opus",
+          "name": "guitar.opus",
+          "sha256": "e76ed6d00fae89411152aa070bf468991e13e602054d34d8431e053315d7a025"
+        },
+        {
+          "archive_name": "notes.mid",
+          "name": "notes.mid",
+          "sha256": "41ba9ef718eb473c8484c4fdd9a402bf83f330fc7f29ce11e5a7f288eab5f98b"
+        },
+        {
+          "archive_name": "rhythm.opus",
+          "name": "rhythm.opus",
+          "sha256": "06b837d53f4ab9e96dbfc1eeb6dc695c15a91073a870f30e91113dbe908d1f8b"
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "98b6c2d475118ee1ef438717ec3dbafeacd91a1816a29e7041d9a257abd8c7b8"
+        },
+        {
+          "archive_name": "song.opus",
+          "name": "song.opus",
+          "sha256": "cbb804fddc9542d6c1a94c2ab6f1c2bda3f6a0e83bce9ef793811cc811ec6414"
+        },
+        {
+          "archive_name": "vocals.opus",
+          "name": "vocals.opus",
+          "sha256": "6fd87ce9b7a4ec2d9648f317ef3daced7102c44496049ba1608db94c9b011b9a"
+        }
+      ],
+      "archive_sha256": "db17b7d8351715e5b54763bf9ae0f7e9663ca7e2d675ff9e2c35c2ff30643429",
+      "archive_bytes": 15924014,
+      "prepared_bytes": 15923511,
+      "double_kick": {
+        "confirmed": false,
+        "status": "unverified",
+        "optional_kick_notes": 0,
+        "author_claim": false,
+        "basis": "No optional Expert+ notes or verified full-2x author claim in this original; zero extras does not establish a one-pedal reduction."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "everlong",
+      "selection_scope": "Requested Everlong and original JAM Project One Punch Man opening; two-pedal priority checked in actual original files."
+    },
+    {
+      "artist": "Jam Project",
+      "title": "The Hero!! (Ikareru Kobushi ni Hi wo Tsukero)",
+      "file_id": "encore_441763",
+      "source_url": "https://drive.google.com/file/d/1QnJN5dJsYIXPnjrvtXyIJygv0kyGU2-W/view",
+      "download_url": "https://drive.google.com/uc?export=download&id=1QnJN5dJsYIXPnjrvtXyIJygv0kyGU2-W",
+      "archive_format": "zip",
+      "folder": "Jam Project - The Hero!! (Ikareru Kobushi ni Hi wo Tsukero) [encore44]",
+      "charter": "Ghostbyob, GMP50",
+      "set_pro_drums": false,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "mid",
+          "expert_note_on_count": 1850,
+          "kick_note_on_count": 580,
+          "expert_plus_kick_note_on_count": 0,
+          "kick_note_on_count_with_2x": 580,
+          "tom_marker_count": 191,
+          "last_expert_onset_seconds": 225.955,
+          "validation_scope": "conductor and PART DRUMS; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 1,
+        "game_verified": false
+      },
+      "match": {
+        "artist": "Jam Project",
+        "title": "The Hero!! (Ikareru Kobushi ni Hi wo Tsukero)",
+        "file_id": "encore_441763",
+        "source_url": "https://drive.google.com/file/d/1QnJN5dJsYIXPnjrvtXyIJygv0kyGU2-W/view",
+        "download_url": "https://drive.google.com/file/d/1QnJN5dJsYIXPnjrvtXyIJygv0kyGU2-W/view",
+        "game": "ch",
+        "catalog": "Encore",
+        "catalog_api": "https://api.enchor.us/search",
+        "catalog_charter": "Ghostbyob, GMP50",
+        "catalog_has_2x": false,
+        "match_basis": "Exact requested artist/title; original creator publication; actual Expert four-lane/Pro inspection required."
+      },
+      "files": [
+        {
+          "archive_name": "Jam Project - The Hero!! (Ikareru Kobushi ni Hi wo Tsukero) [Ghostbyob, GMP50]/album.png",
+          "name": "album.png",
+          "sha256": "b8d12cfb5d30b2f10c83a41137d1b695c7933fae377cc3e0b65949430748ba6b"
+        },
+        {
+          "archive_name": "Jam Project - The Hero!! (Ikareru Kobushi ni Hi wo Tsukero) [Ghostbyob, GMP50]/notes.mid",
+          "name": "notes.mid",
+          "sha256": "ec0d99b8ea3d43f8836cd953fd33dfe9a47f9c7070af9b46d4a0ca6f19cd6928"
+        },
+        {
+          "archive_name": "Jam Project - The Hero!! (Ikareru Kobushi ni Hi wo Tsukero) [Ghostbyob, GMP50]/song.ini",
+          "name": "song.ini",
+          "sha256": "afcbd299434988c57be8dd92587d78357c974bc6adeb8ded43206395f316502b"
+        },
+        {
+          "archive_name": "Jam Project - The Hero!! (Ikareru Kobushi ni Hi wo Tsukero) [Ghostbyob, GMP50]/song.ogg",
+          "name": "song.ogg",
+          "sha256": "1403d95df38d13607f784f165f8feb802ad76a154ea994db50dd7c4db2e49730"
+        }
+      ],
+      "archive_sha256": "6c41baff8e801ea3c41cb3819a28f3e23ca6fed4be502f099337179805da7dbc",
+      "archive_bytes": 7215648,
+      "prepared_bytes": 7365835,
+      "double_kick": {
+        "confirmed": false,
+        "status": "unverified",
+        "optional_kick_notes": 0,
+        "author_claim": false,
+        "basis": "No optional Expert+ notes or verified full-2x author claim in this original; zero extras does not establish a one-pedal reduction."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "theheroikarerukobushinihiwotsukero",
+      "selection_scope": "Requested Everlong and original JAM Project One Punch Man opening; two-pedal priority checked in actual original files."
+    }
+  ]
+}

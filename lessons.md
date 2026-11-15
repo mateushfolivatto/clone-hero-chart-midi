@@ -339,6 +339,10 @@ finding. This file supplements the backlog; it does not redefine task completion
     adding exactly 27 kick attacks without removing other note-ons. Shared
     song.ogg is identical, but the 2x has an additional authored guitar.ogg;
     compare actual asset sets before claiming whole-package audio equality.
+    The Everlong/One Punch Man follow-up found zero optional kicks across three
+    real Everlong originals (571 ordinary kicks each) and The Hero (580). Keep
+    2x unverified without an authored full-2x claim; equal kick counts across
+    sources do not establish identical note timing, audio or acoustic accuracy.
 
 ## 2026-10-30 — CoD Zombies source identities
 
