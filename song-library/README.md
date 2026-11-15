@@ -1,10 +1,15 @@
 # Biblioteca de músicas — MixDrumRock
 
+**Everlong e One Punch Man:** [EVERLONG-ONE-PUNCH-MAN.md](EVERLONG-ONE-PUNCH-MAN.md)
+oferece o lote 52 com Everlong (Foo Fighters) e The Hero!! (Jam Project), ambas
+Pro Drums / Expert. Dois pedais ficam não confirmados nessas fontes. A seleção
+padrão agora tem **783 charts**, mais Nightmare opcional.
+
 **Avenged Sevenfold:** [AVENGED-SEVENFOLD.md](AVENGED-SEVENFOLD.md) reúne 95 charts
 novos nos lotes 45–51, todos Pro Drums / Expert, incluindo Almost Easy, Bat Country
 e Nobody. São 52 edições com dois pedais confirmados e 43 sem confirmação.
 Os 22 títulos/gravações já publicados foram preservados sem outra cópia;
-a seleção padrão agora contém **781 charts**, mais Nightmare opcional.
+essa ampliação havia levado a seleção padrão a **781 charts**, mais Nightmare opcional.
 
 **Kevin Sherwood / CoD Zombies:** [COD-ZOMBIES.md](COD-ZOMBIES.md) reúne dez músicas
 no lote 44, todas Pro Drums / Expert; seis edições têm dois pedais confirmados.

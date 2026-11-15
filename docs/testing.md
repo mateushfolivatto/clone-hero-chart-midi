@@ -1,5 +1,13 @@
 # Quality gates
 
+The Everlong / One Punch Man request passes **178 existing core tests and 19
+optional DSP checks** on Linux/Python 3.12. Batch 52's two native SNG/ZIP sources
+were freshly recovered under isolated stdlib Python without substitutions;
+all 15 hashes, nine full audio re-decodes, ZIP CRC/member checks and unchanged
+offline resume pass. Two pedals remain unverified. Existing recipes/Onyx fixes
+and frozen studies are preserved; only the recovery index pin changes. See
+[library-everlong-one-punch-man-verification.md](library-everlong-one-punch-man-verification.md).
+
 The Avenged Sevenfold expansion passes **178 existing core tests and 19 optional
 DSP checks** on Linux/Python 3.12. The eight collection/selection cases also pass
 after freezing batches 45–51. All 95 sources were actually acquired/prepared;

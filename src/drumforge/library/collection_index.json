@@ -2,10 +2,10 @@
   "schema_version": 1,
   "playlist_url": "https://open.qobuz.com/playlist/69773629",
   "playlist_entries": 744,
-  "unique_new_charts": 769,
+  "unique_new_charts": 771,
   "active_new_charts": 254,
   "drum_modes": {
-    "pro": 652,
+    "pro": 654,
     "standard": 117
   },
   "coverage_entries": {
@@ -15,9 +15,9 @@
     "pilot": 13,
     "blocked": 61
   },
-  "download_bytes": 15019779709,
-  "prepared_bytes": 12878623032,
-  "recommended_free_bytes": 42924509421,
+  "download_bytes": 15042919371,
+  "prepared_bytes": 12901912378,
+  "recommended_free_bytes": 42994227775,
   "game_verified": false,
   "batches": [
     {
@@ -488,6 +488,15 @@
       "theme": "avenged-sevenfold",
       "theme_label": "Avenged Sevenfold",
       "edition_group": "live_demo_performance"
+    },
+    {
+      "number": 52,
+      "manifest": "collection_52.json",
+      "sha256": "09621079e52b9737c1cfb51c48d5a95644717dd1ec1a990b8cb7da5b90e876f9",
+      "songs": 2,
+      "drum_mode": "pro",
+      "theme": "requests",
+      "theme_label": "Pedidos — Everlong e One Punch Man"
     }
   ],
   "helpers": {
@@ -495,7 +504,7 @@
     "sevenzip.py": "822d12334b2ab821e3dfec5fcf38d99ce1dfc610c80cfae49170f8b83095da3a",
     "mega_recovery.py": "94149c758ca8f8d60989af41631fc4b2ba559a5f26039893f3704b52e9520191"
   },
-  "curated_charts": 515,
+  "curated_charts": 517,
   "curated_by_theme": {
     "lol": 13,
     "similar": 21,
@@ -503,13 +512,13 @@
     "linkin-park": 207,
     "skillet": 133,
     "strokes": 20,
-    "requests": 1,
+    "requests": 3,
     "cod-zombies": 10,
     "avenged-sevenfold": 95
   },
-  "curated_download_bytes": 11067689895,
-  "curated_prepared_bytes": 9522578646,
-  "curated_recommended_free_bytes": 32260330835,
+  "curated_download_bytes": 11090829557,
+  "curated_prepared_bytes": 9545867992,
+  "curated_recommended_free_bytes": 32330049189,
   "linkin_park_expansion": {
     "charts": 207,
     "existing_band_charts": 33,

@@ -1,0 +1,5 @@
+artist;title;file_id;source_url;status;batch;drum_mode;base_gems;base_kicks;optional_kicks;double_kick_status
+Foo Fighters;Everlong;encore_351037;https://drive.google.com/file/d/1FzZn6tUvb11I5dEfenjOGNG1pmcdDONW/view;selected;52;pro;2436;571;0;unverified
+Foo Fighters;Everlong;encore_543905;https://drive.google.com/drive/folders/1IeQ_Hhm83boX-yzPiDjG3BsbCOAok-60;validated_reserve;;pro;2449;571;0;unverified
+Foo Fighters;Everlong;encore_361114;https://drive.google.com/file/d/1eooiCaQXnvNjtGON7_N-1jn6uAK3eb_U/view;validated_reserve;;pro;2423;571;0;unverified
+Jam Project;The Hero!! (Ikareru Kobushi ni Hi wo Tsukero);encore_441763;https://drive.google.com/file/d/1QnJN5dJsYIXPnjrvtXyIJygv0kyGU2-W/view;selected;52;pro;1850;580;0;unverified

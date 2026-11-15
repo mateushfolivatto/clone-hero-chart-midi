@@ -1,9 +1,15 @@
 # Baixar a continuação da MixDrumRock
 
+**Everlong e One Punch Man:** [EVERLONG-ONE-PUNCH-MAN.md](EVERLONG-ONE-PUNCH-MAN.md)
+traz o lote 52 com duas músicas Pro Drums / Expert: Everlong (Foo Fighters) e
+The Hero!! (Jam Project), abertura da primeira temporada de One Punch Man.
+O guia recupera somente esse lote e recomenda 1 GB livre; 2x não foi confirmado.
+A coleção padrão agora tem 783 charts, mais Nightmare opcional.
+
 **Avenged Sevenfold:** [AVENGED-SEVENFOLD.md](AVENGED-SEVENFOLD.md) traz 95 charts
 novos nos lotes 45–51, todos Pro Drums / Expert, incluindo Almost Easy, Bat Country
 e Nobody. Há 52 edições com dois pedais confirmados. O guia oferece o download
-seletivo dos novos lotes e recomenda 15 GB livres. A coleção padrão tem 781 charts,
+seletivo dos novos lotes e recomenda 15 GB livres. Essa ampliação chegou a 781 charts,
 mais a alternativa opcional de Nightmare, mantida fora do comando geral.
 
 **Kevin Sherwood / CoD Zombies:** [COD-ZOMBIES.md](COD-ZOMBIES.md) traz o lote 44
@@ -35,7 +41,7 @@ As receitas anteriores e correções do Onyx foram preservadas.
 **Novos lotes temáticos 13–18:** [TEMATICOS.md](TEMATICOS.md) traz 45 charts
 adicionais de League of Legends, Imagine Dragons e bandas semelhantes a Linkin Park,
 sem repetir o piloto/lotes 02–12. Use o bloco dessa página para baixar somente
-os novos lotes. O comando geral abaixo agora percorre todos os lotes 02–51 e
+os novos lotes. O comando geral abaixo agora percorre todos os lotes 02–52 e
 reaproveita os já conferidos. As receitas antigas e correções do Onyx foram mantidas.
 
 Os números a seguir descrevem a preparação anterior da playlist Qobuz:
@@ -52,7 +58,7 @@ Os downloads originais somam aproximadamente **3,7 GiB**. Reserve pelo menos
 somam aproximadamente 3,1 GiB. Alguns originais incluem vídeo/arquivos extras que
 ficam fora das pastas entregues ao jogo.
 
-Para executar o comando geral com **todos os lotes 02–51**, incluindo a curadoria
+Para executar o comando geral com **todos os lotes 02–52**, incluindo a curadoria
 temática, reserve **43 GB livres**. Para somente os lotes 13–18, TEMATICOS.md
 oferece o comando seletivo e recomenda 4 GB livres.
 
