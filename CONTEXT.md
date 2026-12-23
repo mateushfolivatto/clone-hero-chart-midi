@@ -683,6 +683,32 @@ for user choice: Avenged Sevenfold's `Nightmare` (ImPhanty vs Harmonix 2x) and
 `Shepherd of Fire` (metalli3212 vs Harmonix 2x). Clone Hero **Scan Songs**
 re-run and playtesting remain pending. See `BACKLOG.md` DCF-LIB-022.
 
+## Metal Mix direct-install batch — 2026-12-23
+
+The user provided the public Spotify Metal Mix playlist (50 entries; nine were
+already installed) and requested downloading all obtainable missing tracks
+directly into Clone Hero's `Songs/Pedidos/` folder. A reusable helper
+`src/drumforge/library/direct_install.py` (with unit coverage in
+`tests/test_direct_install.py`) downloads SNG/ZIP/RB3CON sources, converts
+console packages with pinned Windows Onyx 20261016, rejects five-lane charts,
+checks chart SHA256 against `song-library/catalogo-instalado.csv`, patches
+`pro_drums = True` only when actual markers exist, and installs atomically
+without touching any pinned recipe or helper.
+
+All **29** obtainable tracks installed cleanly with zero failures and zero
+duplicates: 22 Encore native SNGs, three RhythmVerse ZIPs and four RhythmVerse
+RB3CONs. All 29 have verified Pro Drums markers (seven received evidence-based
+`pro_drums = True` INI patches), and **15** include optional Expert+ 2x Kick
+notes (notably Painkiller 987, Raining Blood 290, Joseph 279, Violent Nature
+240, Arsenal 214, I Don't Trust Tomorrow 101, Psychosocial 86, Circle With Me
+76). Native Windows Onyx converted all four RB3CONs cleanly (1.00–2.73 s import,
+31.91–81.84 s export). Twelve playlist tracks remain unavailable on the
+searched public catalogs or lack a conservative four-lane match (including Laid
+to Rest, whose searched CH candidate is five-lane/unverified). Updated catalog
+snapshot: **970 unique songs**, 151 artists, 942 Pro Drums, 283 with optional
+2x Kick notes, 0 chart duplicates, 0 scan warnings. Clone Hero **Scan Songs**
+and playtesting remain pending. See `BACKLOG.md` DCF-LIB-023.
+
 ## Do not do yet
 
 - GUI

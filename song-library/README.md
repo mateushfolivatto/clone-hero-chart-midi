@@ -1,9 +1,10 @@
 # Biblioteca de músicas — MixDrumRock
 
 **Catálogo instalado no GitHub:** [MUSICAS.md](MUSICAS.md) e
-[catalogo-instalado.csv](catalogo-instalado.csv) listam as **941 músicas únicas**
-instaladas localmente (133 artistas, 0 duplicatas de chart) para consulta rápida
-antes de baixar pedidos novos em `Songs/Pedidos/`. Use
+[catalogo-instalado.csv](catalogo-instalado.csv) listam as **970 músicas únicas**
+instaladas localmente (151 artistas, 942 Pro Drums, 283 com notas 2x Kick
+opcionais, 0 duplicatas de chart) para consulta rápida antes de baixar pedidos
+novos em `Songs/Pedidos/` via `python -m drumforge.library.direct_install`. Use
 `python -m drumforge.library.catalog check` para consultar e `sync` para
 atualizar após novos downloads.
 

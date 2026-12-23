@@ -393,3 +393,12 @@ finding. This file supplements the backlog; it does not redefine task completion
     pinned `mega_recovery.py` checks `libcrypto-3.dll` and `libcrypto-1_1.dll`.
     Do not edit a hash-pinned helper without updating its release pins; report
     the exact environment mismatch alongside full test results.
+58. **Catalog flags lag actual chart markers, and native Windows Onyx works cleanly.**
+    During the Metal Mix batch, five Encore SNGs and two RhythmVerse ZIPs reported
+    `pro_drums = False` in catalog/INI metadata yet contained actual Expert tom
+    or cymbal markers (`midi_drums` / `chart_drums`). Inspecting real notes and
+    patching `pro_drums = True` only when markers are verified avoided discarding
+    usable Pro Drums charts. Also, all four RB3CON conversions ran cleanly on
+    native Windows 10/11 via pinned Onyx 20261016 with no RTS flags (import
+    1.00–2.73 s, export 31.91–81.84 s), confirming the platform-flag fix in
+    `onyx_recovery.py` works on this host.
