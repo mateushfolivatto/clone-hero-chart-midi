@@ -643,6 +643,20 @@ See song-library/README.md for scope, evidence and the continuation prompt.
   `song-library/MUSICAS.md`. User **Scan Songs** re-run and choice on the two
   different-chart pairs remain pending.
 
+- [x] **DCF-LIB-023 [P0]** Add reusable direct installer
+  (`src/drumforge/library/direct_install.py` + `tests/test_direct_install.py`)
+  and install all 29 obtainable missing tracks from the public Spotify Metal Mix
+  playlist into `Songs/Pedidos/`: 22 Encore native SNGs, 3 RhythmVerse ZIPs and
+  4 RhythmVerse RB3CONs converted natively on Windows with pinned Onyx 20261016
+  (1.00–2.73 s import, 31.91–81.84 s export). All 29 passed four-lane Expert and
+  Pro Drums marker checks (7 patched `pro_drums = True` from real markers), 15
+  include optional Expert+ 2x Kick notes, and 0 duplicates were added. Twelve
+  playlist entries remain unavailable/without a conservative four-lane source.
+  Re-synced `song-library/catalogo-instalado.csv` and `song-library/MUSICAS.md`
+  to **970 unique songs** (151 artists, 942 Pro Drums, 283 with optional 2x
+  Kick, 0 chart duplicates, 0 warnings). All pinned recipes/helpers remain
+  untouched. User **Scan Songs** and playtest remain pending.
+
 No real songs were searched, downloaded, converted or verified in the game during
 the organization slice. DCF-LIB-001 completion does not complete the workstream.
 The subsequent metadata-export slice captured the playlist only; it did not

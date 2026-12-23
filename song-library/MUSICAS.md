@@ -6,12 +6,12 @@ nenhum caminho pessoal do PC ou arquivo de áudio/chart é versionado.
 
 ## Resumo
 
-- **Total de músicas instaladas:** 941
-- **Artistas únicos (normalizados):** 133
-- **Pro Drums confirmado:** 913
+- **Total de músicas instaladas:** 970
+- **Artistas únicos (normalizados):** 151
+- **Pro Drums confirmado:** 942
 - **Drums comuns / sem Pro:** 0
 - **Pro não verificado:** 28
-- **Com bumbos 2x opcionais (Expert+):** 268
+- **Com bumbos 2x opcionais (Expert+):** 283
 - **Duplicatas de chart (mesmo hash):** 0
 
 ## Pares com mesmo artista e título, mas charts diferentes
@@ -73,6 +73,7 @@ Estes pares foram preservados por terem charts/charters distintos; escolha manua
 | `MixDrumRock - Lote 52 - Everlong e One Punch Man` | 2 |
 | `MixDrumRock - Lote teste 01` | 12 |
 | `MixDrumRock - Nightmare 2x` | 1 |
+| `Pedidos` | 29 |
 
 ## Como consultar e atualizar
 
