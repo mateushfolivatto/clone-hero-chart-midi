@@ -709,6 +709,17 @@ snapshot: **970 unique songs**, 151 artists, 942 Pro Drums, 283 with optional
 2x Kick notes, 0 chart duplicates, 0 scan warnings. Clone Hero **Scan Songs**
 and playtesting remain pending. See `BACKLOG.md` DCF-LIB-023.
 
+## Local drum-library skill — 2026-12-23
+
+Following a security audit confirming no consolidated official agent skill
+exists for Clone Hero drum scanning/downloading (and that unofficial external
+skills carry prompt-injection, supply-chain and data-exposure risks), the user
+authorized a self-contained local skill:
+`.agents/skills/clone-hero-drum-library/SKILL.md`. It documents the audited
+local workflow using only `drumforge.library.*` modules, pinned Onyx 20261016,
+no third-party scripts, strict 4-lane/Pro/2x checks, privacy placeholders and
+GitHub catalog sync rules. See `BACKLOG.md` DCF-LIB-024.
+
 ## Do not do yet
 
 - GUI

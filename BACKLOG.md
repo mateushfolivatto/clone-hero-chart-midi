@@ -657,6 +657,14 @@ See song-library/README.md for scope, evidence and the continuation prompt.
   Kick, 0 chart duplicates, 0 warnings). All pinned recipes/helpers remain
   untouched. User **Scan Songs** and playtest remain pending.
 
+- [x] **DCF-LIB-024 [P0]** Create project-local skill
+  `.agents/skills/clone-hero-drum-library/SKILL.md` standardizing safe drum-chart
+  lookup, Spotify/Qobuz cross-check, Encore/RhythmVerse search, direct install
+  via audited `drumforge.library.direct_install`, duplicate cleanup via
+  `local_library.scan`, privacy hygiene and GitHub catalog sync via
+  `drumforge.library.catalog`. No external/unofficial skills or tools were
+  downloaded. All pinned recipes/helpers remain untouched.
+
 No real songs were searched, downloaded, converted or verified in the game during
 the organization slice. DCF-LIB-001 completion does not complete the workstream.
 The subsequent metadata-export slice captured the playlist only; it did not
