@@ -374,3 +374,22 @@ finding. This file supplements the backlog; it does not redefine task completion
     source/output hashes and preserve the published folder/recipe identities.
     The A7X pass resumed with hashed staging suffixes; old helpers/recipes stayed
     byte-identical, and selected source/runtime hashes were checked again.
+
+## 2026-12-23 — Local duplicate cleanup and Windows OpenSSL library name
+
+56. **Nested extraction wrappers produce both full and partial duplicate batches.**
+    Inspecting `badsongs.txt` and `Songs/` found 24 duplicate charts from four
+    batch folders copied again inside `Songs/Songs/`, two duplicates from a
+    partial top-level `MixDrumRock - Lote 27 - Linkin Park` overlapping a complete
+    nested copy in `Songs/Novas-musicas/`, and one identical `notes.mid` copy of
+    Skillet's Burn It Down in `Complemento-antigas/`. Always verify full folder
+    membership and chart/audio SHA256 hashes before deleting; flatten remaining
+    nested folders only after collision checks so only unique charts remain.
+    Preserve same-artist/same-title pairs that have different charts/charters
+    for explicit user selection.
+57. **Standalone `uv` Windows CPython 3.12 ships `libcrypto-3-x64.dll`.**
+    Running the test suite under `uv`'s managed `cpython-3.12-windows-x86_64-none`
+    raised `OSError` in the three `tests/test_mega_recovery.py` tests because
+    pinned `mega_recovery.py` checks `libcrypto-3.dll` and `libcrypto-1_1.dll`.
+    Do not edit a hash-pinned helper without updating its release pins; report
+    the exact environment mismatch alongside full test results.

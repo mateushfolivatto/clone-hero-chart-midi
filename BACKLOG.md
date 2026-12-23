@@ -629,6 +629,20 @@ See song-library/README.md for scope, evidence and the continuation prompt.
   docs/library-everlong-one-punch-man-verification.md. Preparation is complete;
   native Windows/game acceptance and pre-project duplicate review stay pending.
 
+- [x] **DCF-LIB-022 [P0]** Deduplicate and flatten the user's local Clone Hero
+  `Songs` folder and publish a searchable installed-song catalog on GitHub.
+  Verified and removed 27 duplicate charts (24 from nested `Songs/Songs/` batches,
+  2 from a partial top-level Lote 27 copy, 1 identical Burn It Down `notes.mid`
+  in `Complemento-antigas/`), flattened the remaining nested batch folders with
+  zero collisions, and preserved the two different-chart same-song pairs
+  (`Nightmare` and `Shepherd of Fire`) for user choice. Added
+  `src/drumforge/library/catalog.py` and `tests/test_library_catalog.py` without
+  modifying any pinned recipes or helpers. Published
+  `song-library/catalogo-instalado.csv` (941 songs, 133 artists, 913 Pro Drums,
+  268 with optional 2x Kick notes, 0 chart duplicates, relative paths only) and
+  `song-library/MUSICAS.md`. User **Scan Songs** re-run and choice on the two
+  different-chart pairs remain pending.
+
 No real songs were searched, downloaded, converted or verified in the game during
 the organization slice. DCF-LIB-001 completion does not complete the workstream.
 The subsequent metadata-export slice captured the playlist only; it did not

@@ -659,6 +659,30 @@ docs/library-everlong-one-punch-man-verification.md; BACKLOG.md DCF-LIB-021 owns
 preparation status. Windows/Scan Songs/timing/pedal acceptance remain pending.
 This batch does not diagnose the user's earlier Windows console/Onyx delay.
 
+## Installed library deduplication and GitHub catalog — 2026-12-23
+
+The user requested direct installation into Clone Hero's `Songs` folder, removal
+of duplicate charts and a versioned catalog on GitHub to check whether a song
+already exists. Twenty-seven verified duplicate charts were removed locally
+after content/hash checks: four nested batch folders in `Songs/Songs/` (24
+charts), a partial top-level `MixDrumRock - Lote 27 - Linkin Park` copy (two
+charts overlapping the complete nested copy) and an identical `notes.mid` copy
+of Skillet's Burn It Down in `Complemento-antigas/`. The remaining nested batch
+folders under `Songs/Songs/` and `Songs/Novas-musicas/` were flattened to the
+top level of `Songs/` with no collisions.
+
+A new helper `src/drumforge/library/catalog.py` (with tests in
+`tests/test_library_catalog.py`) generates comma-delimited UTF-8
+`song-library/catalogo-instalado.csv` and summary `song-library/MUSICAS.md`,
+plus `check` and `sync` CLI commands. It keeps only relative paths inside
+`Songs/` and leaves all pinned recipes/helpers untouched. Current installed
+snapshot: **941 unique songs**, 133 normalized artists, 913 Pro Drums, 28
+unverified Pro status, 268 charts with optional Expert+ 2x Kick notes, 0 scan
+warnings and 0 chart-hash duplicates. Two non-identical same-song pairs remain
+for user choice: Avenged Sevenfold's `Nightmare` (ImPhanty vs Harmonix 2x) and
+`Shepherd of Fire` (metalli3212 vs Harmonix 2x). Clone Hero **Scan Songs**
+re-run and playtesting remain pending. See `BACKLOG.md` DCF-LIB-022.
+
 ## Do not do yet
 
 - GUI
