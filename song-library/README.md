@@ -1,5 +1,12 @@
 # Biblioteca de músicas — MixDrumRock
 
+**Catálogo instalado no GitHub:** [MUSICAS.md](MUSICAS.md) e
+[catalogo-instalado.csv](catalogo-instalado.csv) listam as **941 músicas únicas**
+instaladas localmente (133 artistas, 0 duplicatas de chart) para consulta rápida
+antes de baixar pedidos novos em `Songs/Pedidos/`. Use
+`python -m drumforge.library.catalog check` para consultar e `sync` para
+atualizar após novos downloads.
+
 **Everlong e One Punch Man:** [EVERLONG-ONE-PUNCH-MAN.md](EVERLONG-ONE-PUNCH-MAN.md)
 oferece o lote 52 com Everlong (Foo Fighters) e The Hero!! (Jam Project), ambas
 Pro Drums / Expert. Dois pedais ficam não confirmados nessas fontes. A seleção
