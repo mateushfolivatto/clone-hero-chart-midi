@@ -374,3 +374,15 @@ finding. This file supplements the backlog; it does not redefine task completion
     source/output hashes and preserve the published folder/recipe identities.
     The A7X pass resumed with hashed staging suffixes; old helpers/recipes stayed
     byte-identical, and selected source/runtime hashes were checked again.
+
+## 2026-12-28 — Comparing multiple confirmed 2x editions
+
+56. **Two confirmed 2x editions can differ sharply in stems and markers.** Both
+    inspected *Kingslayer* (BMTH) sources had catalog `pro_drums=false`, real
+    markers and confirmed MIDI-95 optional kicks (57 vs 59). Inspecting both
+    exposed that `Mrluigibear` (`zip`) provides 4 non-silent audio stems, 22 tom
+    markers and lower difficulties (2,618 notes), while `SunnieD_` (`files`) has
+    one `song.opus`, 5 tom markers and Expert only. Inspect every obtainable
+    edition before selecting the batch winner, and record the runner-up as
+    `validated_reserve`. Also note that Drive folders containing video/highway
+    assets are filtered cleanly by `acquire_native`/`packages.py`.

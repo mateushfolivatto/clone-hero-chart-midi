@@ -107,6 +107,26 @@ Veja song-library/EVERLONG-ONE-PUNCH-MAN.md e
 docs/library-everlong-one-punch-man-verification.md. No jogo, a abertura deve ser
 procurada pelo nome The Hero!! ou pelo artista Jam Project.
 
+No pedido OBKATIEKAT / Kingslayer de 2026-12-28, o cover de Kingslayer da
+OBKATIEKAT não possui chart pública de bateria (apenas guitarra no Encore). As
+quatro faixas com bateria da OBKATIEKAT e duas edições de Kingslayer do Bring Me
+The Horizon foram baixadas e inspecionadas localmente a partir das fontes primárias.
+Todos os seis catálogos marcavam `pro_drums=false`/`0`, mas os seis arquivos reais
+tinham marcadores de prato (415–851 em `.chart`) ou tom (5–22 em MIDI); apenas
+`pro_drums = True` foi acrescentado ao `song.ini`, mantendo notas e áudio intactos.
+Entre as duas edições de Kingslayer (ambas com bumbo duplo opcional MIDI 95),
+Mrluigibear (`zip`, 4 stems não silenciosos, 22 marcadores de tom, dificuldades
+inferiores, 1.478 notas / 507 + 57 bumbos) superou a reserva SunnieD_ (`files`,
+1 `song.opus`, 5 marcadores de tom, só Expert, 1.371 notas / 479 + 59 bumbos).
+BREAK (644 + 108 `.chart 32`) e To the Hellfire (1.483 + 1.322 `.chart 32`)
+também confirmam 2x opcional; A Match Into Water (593 + 0) e Chu Chu Lovely
+(520 + 0) ficam com 2x não confirmado. Undefeatable (SEGA SOUND TEAM) foi apenas
+pesquisada em metadados de catálogo, sem download ou inspeção. Os 25 assets/8 áudios
+do lote 53 passaram em recuperação `python3 -I -S` e retomada offline. Nenhum
+modelo/transcritor foi executado e nenhuma precisão acústica ou aceitação no jogo
+foi medida; os estudos/perfis anteriores seguem congelados. Veja
+song-library/OBKATIEKAT-KINGSLAYER.md e docs/library-obkatiekat-kingslayer-verification.md.
+
 1. Inspecione o adaptador, o checkpoint, o pré-processamento e os argumentos reais.
    Diferencie código desta cópia de mudanças que só existem no PC do usuário.
 2. Localize áudio e MIDI privados. Se faltarem, entregue diagnóstico do código,

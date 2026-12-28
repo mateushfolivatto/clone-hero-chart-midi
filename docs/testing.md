@@ -1,5 +1,18 @@
 # Quality gates
 
+The OBKATIEKAT / Kingslayer request (batch 53) updates only `COLLECTION_SHA256`,
+adds `collection_53.json` and updates `collection_index.json` (788 default charts).
+All six real primary sources were downloaded and inspected; batch 53's five Pro
+Drums / Expert songs passed fresh `python3 -I -S` recovery (25 assets, ZIP CRC/
+member hashes), 8 full FFmpeg audio decodes via `inspect_song` and offline resume
+(44 files byte/size/mtime-identical). Three editions confirm optional Expert+ kicks;
+two stay unverified. See [library-obkatiekat-kingslayer-verification.md](library-obkatiekat-kingslayer-verification.md).
+All configured gates pass on Linux/Python 3.12.16: **178 core tests**, **19
+optional DSP tests**, project and diagnostic script locks, Ruff lint/format
+(66 files), strict mypy (53 source files), CLI help/doctor/inspect-midi help,
+wheel/sdist build and archive/media hygiene (`drum_chart_forge-0.1.0-py3-none-any.whl`
+94 members, `drum_chart_forge-0.1.0.tar.gz` 166 members, zero bad entries).
+
 The Everlong / One Punch Man request passes **178 existing core tests and 19
 optional DSP checks** on Linux/Python 3.12. Batch 52's two native SNG/ZIP sources
 were freshly recovered under isolated stdlib Python without substitutions;

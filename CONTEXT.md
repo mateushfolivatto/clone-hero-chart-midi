@@ -659,6 +659,35 @@ docs/library-everlong-one-punch-man-verification.md; BACKLOG.md DCF-LIB-021 owns
 preparation status. Windows/Scan Songs/timing/pedal acceptance remain pending.
 This batch does not diagnose the user's earlier Windows console/Onyx delay.
 
+## OBKATIEKAT / Kingslayer request — 2026-12-28
+
+The user requested all obtainable drum charts for OBKATIEKAT plus the original
+Bring Me The Horizon (ft. BABYMETAL) *Kingslayer* (OBKATIEKAT's *Kingslayer* cover
+has no public drum chart; Encore lists a guitar-only chart by Sang Duta). The user
+also asked only for an availability lookup of *Undefeatable* by SEGA SOUND TEAM,
+which remains research-only and outside this batch.
+
+Batch 53 adds five verified four-lane Pro Drums / Expert charts: *BREAK* (Speeder,
+`files`, 644 + 108 `.chart 32` kicks), *To the Hellfire (Lorna Shore cover)*
+(Deltarak & NCV, `7z`, 1,483 + 1,322 `.chart 32` kicks), *A Match Into Water (Cover)*
+(Speeder, `files`, 593 + 0 kicks, 2x unverified), *Chu Chu Lovely* (Sang Duta &
+FbS-13, `files`, 520 + 0 kicks, 2x unverified), and *Kingslayer* (Mrluigibear /
+Gunnard Magnuson, `zip`, 507 + 57 MIDI-95 kicks, 4 non-silent audio stems, 22 tom
+markers, lower difficulties). `SunnieD_`'s *Kingslayer* edition (`files`, 1 `song.opus`,
+5 tom markers, 479 + 59 MIDI-95 kicks) stays a `validated_reserve`. All six sources
+reported catalog `pro_drums = false`/`0` despite real markers; `song.ini` received
+`pro_drums = True` while notes/audio stayed intact. Default collection: **788 charts**
+(671 Pro, 117 ordinary), plus the unchanged optional *Nightmare* alternate.
+
+Fresh isolated `python3 -I -S` recovery downloaded all five originals, verified 25
+asset hashes, ZIP CRC/members (`54,657,156` bytes), 8 full FFmpeg audio decodes via
+`inspect_song` and byte/size/mtime-identical offline resume across 44 files. Prior
+recipes/helpers, Onyx fixes, Qobuz coverage, optional Nightmare and frozen studies
+remain unchanged; `recover_pilot.py` updates only `COLLECTION_SHA256`. See
+`song-library/OBKATIEKAT-KINGSLAYER.md` and
+`docs/library-obkatiekat-kingslayer-verification.md`; `BACKLOG.md` `DCF-LIB-022` owns
+preparation status. Windows/Scan Songs/timing/pedal acceptance remain pending.
+
 ## Do not do yet
 
 - GUI

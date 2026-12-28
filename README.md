@@ -34,7 +34,11 @@ preservando os lotes anteriores e a alternativa opcional de Nightmare.
 
 [Everlong e THE HERO!! de One Punch Man estão no lote 52](song-library/EVERLONG-ONE-PUNCH-MAN.md),
 ambas Pro Drums / Expert, com 2x não confirmado. O guia baixa somente essas duas;
-a coleção padrão agora soma 783 charts, mais Nightmare opcional.
+essa adição levou a coleção padrão a 783 charts, mais Nightmare opcional.
+
+[OBKATIEKAT e Kingslayer (Bring Me The Horizon) estão no lote 53](song-library/OBKATIEKAT-KINGSLAYER.md),
+cinco charts Pro Drums / Expert (três com dois pedais confirmados). A coleção padrão
+agora soma 788 charts, mais Nightmare opcional.
 
 ## Setup
 
