@@ -682,6 +682,26 @@ See song-library/README.md for scope, evidence and the continuation prompt.
   docs/library-obkatiekat-kingslayer-verification.md. Windows/game acceptance
   stays pending.
 
+- [x] **DCF-LIB-026 [P0]** Prepare the requested *Undefeatable* (*Sonic Frontiers
+  OST* — SEGA SOUND TEAM / Tomoya Ohtani / Kellin Quinn) chart in batch 54 after
+  downloading, inspecting and comparing all six obtainable native Pro Drums /
+  Expert editions. Selected `Hoph2o/Benimaru` (`encore_346877`, live Encore Drive
+  folder replacing RhythmVerse's stale HTTP 404 link): native `pro_drums = True`
+  (zero INI patch), 2,276 base gems, 827 base + 275 optional MIDI-95 kicks (1,102
+  combined, highest of all six), 151 tom markers, full EMHX (4,400 lower-diff
+  notes) and 2 decoded audio files (`song.ogg`, `crowd.ogg`). Five native reserves
+  (notably `Equinox` and 5-stem `Underoath628 v2_ps` with unverified 2x) plus
+  three researched-only RB3CONs are recorded in
+  `song-library/reports/undefeatable.csv`. All 5 assets (`9,722,319` bytes),
+  `MixDrumRock-lote-54.zip` (`9,628,348` bytes, CRC/member SHA256), `inspect_song`
+  and byte/size/mtime-identical offline resume (11 files) pass under isolated
+  `python3 -I -S`. Earlier recipes/helpers, Onyx fixes, Qobuz coverage, optional
+  Nightmare, `catalogo-instalado.csv` and frozen studies stay preserved;
+  `recover_pilot.py` changes only `COLLECTION_SHA256`. Default collection now
+  totals 789 charts (672 Pro, 117 ordinary). See `song-library/UNDEFEATABLE.md`
+  and `docs/library-undefeatable-verification.md`. Windows/game acceptance and
+  post-install catalog sync stay pending.
+
 No real songs were searched, downloaded, converted or verified in the game during
 the organization slice. DCF-LIB-001 completion does not complete the workstream.
 The subsequent metadata-export slice captured the playlist only; it did not

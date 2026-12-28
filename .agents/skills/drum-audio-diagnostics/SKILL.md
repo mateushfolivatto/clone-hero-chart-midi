@@ -127,6 +127,29 @@ modelo/transcritor foi executado e nenhuma precisão acústica ou aceitação no
 foi medida; os estudos/perfis anteriores seguem congelados. Veja
 song-library/OBKATIEKAT-KINGSLAYER.md e docs/library-obkatiekat-kingslayer-verification.md.
 
+No pedido Undefeatable (*Sonic Frontiers OST*) de 2026-12-28, seis edições nativas
+(Pro Drums / Expert) foram baixadas e inspecionadas localmente; nenhuma estava no
+catálogo instalado ou em lotes anteriores. O link do Drive listado no RhythmVerse
+para `Hoph2o/Benimaru` (`7080670dd4e14d1da8c2779cba6de629`) retornou HTTP 404, mas
+o Encore (`chartId 346877`, MD5 `9b70a2dea3358586960e85b1a1b53756`) forneceu a pasta
+ativa. `Hoph2o/Benimaru` foi escolhida (lote 54): `pro_drums = True` nativo (sem
+patch no INI), 2.276 notas Expert básicas, 827 + 275 bumbos MIDI `95` (1.102 com 2x,
+maior total das seis), 151 marcadores de tom (`110: 101`, `111: 0`, `112: 50`),
+dificuldades EMHX (4.400 notas inferiores), `song.ogg` (-10,4 dB médio) e `crowd.ogg`
+(-69,1 dB). Entre as cinco reservas validadas, `Equinox` tem mais notas básicas
+(2.403) e 154 marcadores nos três tons, mas 1.094 bumbos, só Expert e erro
+`"Tomaya"` no INI; `Underoath628 v2_ps` entrega 5 stems (`song.ogg` apenas como
+fundo a -46,3 dB) e EMHX, mas 936 bumbos e zero extras MIDI `95` (`unverified`,
+116–166 a menos que as cinco edições 2x confirmadas). `TheNathannator` (`.7z`, 1.093
+com 2x), `SunnieD_` (`song.opus`, 1.087) e `NotMawii` (`video.mp4` omitido, 1.052)
+completam as reservas. Três pacotes RB3CON (`ThreeAreEss` 2x/1x e `Underoath628`)
+e o registro ParaDB `M4C0AF7` foram apenas pesquisados em metadados, sem download
+ou conversão. Os 5 assets/2 áudios do lote 54 passaram em recuperação `python3 -I -S`
+e retomada offline (11 arquivos). Nenhum modelo/transcritor foi executado e nenhuma
+precisão acústica ou aceitação no jogo foi medida; os estudos/perfis anteriores
+seguem congelados. Veja song-library/UNDEFEATABLE.md e
+docs/library-undefeatable-verification.md.
+
 1. Inspecione o adaptador, o checkpoint, o pré-processamento e os argumentos reais.
    Diferencie código desta cópia de mudanças que só existem no PC do usuário.
 2. Localize áudio e MIDI privados. Se faltarem, entregue diagnóstico do código,

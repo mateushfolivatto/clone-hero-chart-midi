@@ -37,8 +37,13 @@ ambas Pro Drums / Expert, com 2x não confirmado. O guia baixa somente essas dua
 essa adição levou a coleção padrão a 783 charts, mais Nightmare opcional.
 
 [OBKATIEKAT e Kingslayer (Bring Me The Horizon) estão no lote 53](song-library/OBKATIEKAT-KINGSLAYER.md),
-cinco charts Pro Drums / Expert (três com dois pedais confirmados). A coleção padrão
-agora soma 788 charts, mais Nightmare opcional.
+cinco charts Pro Drums / Expert (três com dois pedais confirmados). Essa adição
+havia levado a coleção padrão a 788 charts, mais Nightmare opcional.
+
+[Undefeatable (Sonic Frontiers — Tomoya Ohtani) está no lote 54](song-library/UNDEFEATABLE.md),
+edição `Hoph2o/Benimaru` em Pro Drums / Expert com dois pedais confirmados (827 +
+275 MIDI `95` = 1.102 bumbos) e dificuldades EMHX. A coleção padrão agora soma
+**789 charts**, mais Nightmare opcional.
 
 ## Setup
 

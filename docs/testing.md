@@ -1,5 +1,19 @@
 # Quality gates
 
+The Undefeatable request (batch 54) updates only `COLLECTION_SHA256`, adds
+`collection_54.json` and updates `collection_index.json` (789 default charts).
+All six obtainable native Pro Drums / Expert sources were downloaded and inspected;
+selected `Hoph2o/Benimaru` (`encore_346877`) passed fresh `python3 -I -S` recovery
+(5 assets, `9,722,319` bytes; `MixDrumRock-lote-54.zip` `9,628,348` bytes, CRC and
+member hashes), 2 full FFmpeg audio decodes via `inspect_song` and offline resume
+(11 files byte/size/mtime-identical). See
+[library-undefeatable-verification.md](library-undefeatable-verification.md).
+All configured gates pass on Linux/Python 3.12.16: **187 core tests**, **19 optional
+DSP tests**, project and diagnostic script locks, Ruff lint/format (70 files),
+strict mypy (57 source files), CLI help/doctor/inspect-midi help, wheel/sdist build
+and archive/media hygiene (`drum_chart_forge-0.1.0-py3-none-any.whl` 97 members,
+`drum_chart_forge-0.1.0.tar.gz` 171 members, zero bad entries).
+
 The OBKATIEKAT / Kingslayer request (batch 53) updates only `COLLECTION_SHA256`,
 adds `collection_53.json` and updates `collection_index.json` (788 default charts).
 All six real primary sources were downloaded and inspected; batch 53's five Pro

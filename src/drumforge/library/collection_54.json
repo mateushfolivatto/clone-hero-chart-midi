@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "batch_number": 54,
+  "collection_folder": "MixDrumRock - Lote 54 - Undefeatable",
+  "archive_name": "MixDrumRock-lote-54.zip",
+  "game_verified": false,
+  "drum_mode": "pro",
+  "theme": "requests",
+  "theme_label": "Pedidos — Undefeatable",
+  "songs": [
+    {
+      "artist": "Tomoya Ohtani",
+      "title": "Undefeatable",
+      "file_id": "encore_346877",
+      "source_url": "https://drive.google.com/drive/folders/1FA4heZkJGKhAiKLeIwYRSylsc9N27d9L",
+      "download_url": "https://drive.google.com/drive/folders/1FA4heZkJGKhAiKLeIwYRSylsc9N27d9L",
+      "archive_format": "files",
+      "folder": "Tomoya Ohtani - Undefeatable [encore34]",
+      "charter": "Hoph2o/Benimaru",
+      "set_pro_drums": false,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "mid",
+          "expert_note_on_count": 2276,
+          "kick_note_on_count": 827,
+          "expert_plus_kick_note_on_count": 275,
+          "kick_note_on_count_with_2x": 1102,
+          "tom_marker_count": 151,
+          "last_expert_onset_seconds": 253.05,
+          "validation_scope": "conductor and PART DRUMS; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 2,
+        "game_verified": false
+      },
+      "match": {
+        "file_id": "encore_346877",
+        "artist": "Tomoya Ohtani",
+        "title": "Undefeatable",
+        "source_url": "https://drive.google.com/drive/folders/1FA4heZkJGKhAiKLeIwYRSylsc9N27d9L",
+        "download_url": "https://drive.google.com/drive/folders/1FA4heZkJGKhAiKLeIwYRSylsc9N27d9L",
+        "game": "ch",
+        "catalog": "Encore",
+        "catalog_api": "https://api.enchor.us/search",
+        "catalog_charter": "Hoph2o/Benimaru",
+        "catalog_has_2x": true,
+        "catalog_md5": "9b70a2dea3358586960e85b1a1b53756",
+        "match_basis": "Exact requested Sonic Frontiers track (Undefeatable); live Encore creator Drive folder (RhythmVerse folder returned HTTP 404); actual Expert four-lane/Pro and double-kick inspection completed."
+      },
+      "files": [
+        {
+          "archive_name": "album.png",
+          "name": "album.png",
+          "sha256": "236e6a06eb90c632181496561ed14111a5407b47fe6fa8b5b4d049922450163b",
+          "download_url": "https://drive.google.com/uc?export=download&id=1FT6wBGthbEBd9mvJ2G-33jmhC9QmHqH8",
+          "source_sha256": "236e6a06eb90c632181496561ed14111a5407b47fe6fa8b5b4d049922450163b",
+          "bytes": 994422
+        },
+        {
+          "archive_name": "crowd.ogg",
+          "name": "crowd.ogg",
+          "sha256": "5e414f175e53c7f0a6a52b0ad9f1811b40e287d303cc304686e906a0f5409fa5",
+          "download_url": "https://drive.google.com/uc?export=download&id=1FRc50iR9tJ5teqw9rMQxS8heAaFXI2Jq",
+          "source_sha256": "5e414f175e53c7f0a6a52b0ad9f1811b40e287d303cc304686e906a0f5409fa5",
+          "bytes": 29007
+        },
+        {
+          "archive_name": "notes.mid",
+          "name": "notes.mid",
+          "sha256": "07f2cfcaff7d524baa99fb65aba35c369b38ccc4c5406cb9581e8b924df8bd31",
+          "download_url": "https://drive.google.com/uc?export=download&id=1FPfh4oHyU9e1LvDw-LihgLPzRi9IYoGJ",
+          "source_sha256": "07f2cfcaff7d524baa99fb65aba35c369b38ccc4c5406cb9581e8b924df8bd31",
+          "bytes": 66554
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "1cbc9b058bc455ce8e83965eacf100d7cc442dd2f6e1d080ccee96db129d7880",
+          "download_url": "https://drive.google.com/uc?export=download&id=1FPOSoK139ddjGOPEyoC-Sv0TvAiEMeo3",
+          "source_sha256": "1cbc9b058bc455ce8e83965eacf100d7cc442dd2f6e1d080ccee96db129d7880",
+          "bytes": 598
+        },
+        {
+          "archive_name": "song.ogg",
+          "name": "song.ogg",
+          "sha256": "d5d27f4bafc0e502866d8f9914420a776a3d17bcd463a29944e7a52792879fca",
+          "download_url": "https://drive.google.com/uc?export=download&id=1FKBHlliVplt0AJTou7TgeoYylXc1Dadz",
+          "source_sha256": "d5d27f4bafc0e502866d8f9914420a776a3d17bcd463a29944e7a52792879fca",
+          "bytes": 8631738
+        }
+      ],
+      "prepared_bytes": 9722319,
+      "double_kick": {
+        "confirmed": true,
+        "status": "confirmed_expert_plus",
+        "optional_kick_notes": 275,
+        "author_claim": true,
+        "author_claim_basis": "Encore catalog has2xKick=true",
+        "basis": "Actual optional Expert+ kick notes inspected (MIDI 95); enable Modifiers > 2x Kick in Clone Hero."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "undefeatable",
+      "selection_scope": "Requested Undefeatable (SEGA SOUND TEAM / Tomoya Ohtani / Kellin Quinn — Sonic Frontiers); six native editions downloaded and compared under Pro Drums and two-pedal priority."
+    }
+  ]
+}
