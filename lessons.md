@@ -375,14 +375,42 @@ finding. This file supplements the backlog; it does not redefine task completion
     The A7X pass resumed with hashed staging suffixes; old helpers/recipes stayed
     byte-identical, and selected source/runtime hashes were checked again.
 
+## 2026-12-23 — Local duplicate cleanup and Windows OpenSSL library name
+
+56. **Nested extraction wrappers produce both full and partial duplicate batches.**
+    Inspecting `badsongs.txt` and `Songs/` found 24 duplicate charts from four
+    batch folders copied again inside `Songs/Songs/`, two duplicates from a
+    partial top-level `MixDrumRock - Lote 27 - Linkin Park` overlapping a complete
+    nested copy in `Songs/Novas-musicas/`, and one identical `notes.mid` copy of
+    Skillet's Burn It Down in `Complemento-antigas/`. Always verify full folder
+    membership and chart/audio SHA256 hashes before deleting; flatten remaining
+    nested folders only after collision checks so only unique charts remain.
+    Preserve same-artist/same-title pairs that have different charts/charters
+    for explicit user selection.
+57. **Standalone `uv` Windows CPython 3.12 ships `libcrypto-3-x64.dll`.**
+    Running the test suite under `uv`'s managed `cpython-3.12-windows-x86_64-none`
+    raised `OSError` in the three `tests/test_mega_recovery.py` tests because
+    pinned `mega_recovery.py` checks `libcrypto-3.dll` and `libcrypto-1_1.dll`.
+    Do not edit a hash-pinned helper without updating its release pins; report
+    the exact environment mismatch alongside full test results.
+58. **Catalog flags lag actual chart markers, and native Windows Onyx works cleanly.**
+    During the Metal Mix batch, five Encore SNGs and two RhythmVerse ZIPs reported
+    `pro_drums = False` in catalog/INI metadata yet contained actual Expert tom
+    or cymbal markers (`midi_drums` / `chart_drums`). Inspecting real notes and
+    patching `pro_drums = True` only when markers are verified avoided discarding
+    usable Pro Drums charts. Also, all four RB3CON conversions ran cleanly on
+    native Windows 10/11 via pinned Onyx 20261016 with no RTS flags (import
+    1.00–2.73 s, export 31.91–81.84 s), confirming the platform-flag fix in
+    `onyx_recovery.py` works on this host.
+
 ## 2026-12-28 — Comparing multiple confirmed 2x editions
 
-56. **Two confirmed 2x editions can differ sharply in stems and markers.** Both
-    inspected *Kingslayer* (BMTH) sources had catalog `pro_drums=false`, real
-    markers and confirmed MIDI-95 optional kicks (57 vs 59). Inspecting both
-    exposed that `Mrluigibear` (`zip`) provides 4 non-silent audio stems, 22 tom
-    markers and lower difficulties (2,618 notes), while `SunnieD_` (`files`) has
-    one `song.opus`, 5 tom markers and Expert only. Inspect every obtainable
-    edition before selecting the batch winner, and record the runner-up as
-    `validated_reserve`. Also note that Drive folders containing video/highway
-    assets are filtered cleanly by `acquire_native`/`packages.py`.
+59. **Two confirmed 2x editions can differ sharply in stems and markers.** Both
+    inspected *Kingslayer* (BMTH) sources had real markers and confirmed MIDI-95
+    optional kicks (57 vs 59), yet `Mrluigibear` (`zip`) provides 4 non-silent
+    audio stems, 22 tom markers and lower difficulties (2,618 notes), while
+    `SunnieD_` (`files`) has one `song.opus`, 5 tom markers and Expert only.
+    Inspect every obtainable edition before selecting the batch winner, and
+    record the runner-up as `validated_reserve`. Also note that Drive folders
+    containing video/highway assets are filtered cleanly by
+    `acquire_native`/`packages.py`.

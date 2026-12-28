@@ -659,6 +659,67 @@ docs/library-everlong-one-punch-man-verification.md; BACKLOG.md DCF-LIB-021 owns
 preparation status. Windows/Scan Songs/timing/pedal acceptance remain pending.
 This batch does not diagnose the user's earlier Windows console/Onyx delay.
 
+## Installed library deduplication and GitHub catalog — 2026-12-23
+
+The user requested direct installation into Clone Hero's `Songs` folder, removal
+of duplicate charts and a versioned catalog on GitHub to check whether a song
+already exists. Twenty-seven verified duplicate charts were removed locally
+after content/hash checks: four nested batch folders in `Songs/Songs/` (24
+charts), a partial top-level `MixDrumRock - Lote 27 - Linkin Park` copy (two
+charts overlapping the complete nested copy) and an identical `notes.mid` copy
+of Skillet's Burn It Down in `Complemento-antigas/`. The remaining nested batch
+folders under `Songs/Songs/` and `Songs/Novas-musicas/` were flattened to the
+top level of `Songs/` with no collisions.
+
+A new helper `src/drumforge/library/catalog.py` (with tests in
+`tests/test_library_catalog.py`) generates comma-delimited UTF-8
+`song-library/catalogo-instalado.csv` and summary `song-library/MUSICAS.md`,
+plus `check` and `sync` CLI commands. It keeps only relative paths inside
+`Songs/` and leaves all pinned recipes/helpers untouched. Current installed
+snapshot: **941 unique songs**, 133 normalized artists, 913 Pro Drums, 28
+unverified Pro status, 268 charts with optional Expert+ 2x Kick notes, 0 scan
+warnings and 0 chart-hash duplicates. Two non-identical same-song pairs remain
+for user choice: Avenged Sevenfold's `Nightmare` (ImPhanty vs Harmonix 2x) and
+`Shepherd of Fire` (metalli3212 vs Harmonix 2x). Clone Hero **Scan Songs**
+re-run and playtesting remain pending. See `BACKLOG.md` DCF-LIB-022.
+
+## Metal Mix direct-install batch — 2026-12-23
+
+The user provided the public Spotify Metal Mix playlist (50 entries; nine were
+already installed) and requested downloading all obtainable missing tracks
+directly into Clone Hero's `Songs/Pedidos/` folder. A reusable helper
+`src/drumforge/library/direct_install.py` (with unit coverage in
+`tests/test_direct_install.py`) downloads SNG/ZIP/RB3CON sources, converts
+console packages with pinned Windows Onyx 20261016, rejects five-lane charts,
+checks chart SHA256 against `song-library/catalogo-instalado.csv`, patches
+`pro_drums = True` only when actual markers exist, and installs atomically
+without touching any pinned recipe or helper.
+
+All **29** obtainable tracks installed cleanly with zero failures and zero
+duplicates: 22 Encore native SNGs, three RhythmVerse ZIPs and four RhythmVerse
+RB3CONs. All 29 have verified Pro Drums markers (seven received evidence-based
+`pro_drums = True` INI patches), and **15** include optional Expert+ 2x Kick
+notes (notably Painkiller 987, Raining Blood 290, Joseph 279, Violent Nature
+240, Arsenal 214, I Don't Trust Tomorrow 101, Psychosocial 86, Circle With Me
+76). Native Windows Onyx converted all four RB3CONs cleanly (1.00–2.73 s import,
+31.91–81.84 s export). Twelve playlist tracks remain unavailable on the
+searched public catalogs or lack a conservative four-lane match (including Laid
+to Rest, whose searched CH candidate is five-lane/unverified). Updated catalog
+snapshot: **970 unique songs**, 151 artists, 942 Pro Drums, 283 with optional
+2x Kick notes, 0 chart duplicates, 0 scan warnings. Clone Hero **Scan Songs**
+and playtesting remain pending. See `BACKLOG.md` DCF-LIB-023.
+
+## Local drum-library skill — 2026-12-23
+
+Following a security audit confirming no consolidated official agent skill
+exists for Clone Hero drum scanning/downloading (and that unofficial external
+skills carry prompt-injection, supply-chain and data-exposure risks), the user
+authorized a self-contained local skill:
+`.agents/skills/clone-hero-drum-library/SKILL.md`. It documents the audited
+local workflow using only `drumforge.library.*` modules, pinned Onyx 20261016,
+no third-party scripts, strict 4-lane/Pro/2x checks, privacy placeholders and
+GitHub catalog sync rules. See `BACKLOG.md` DCF-LIB-024.
+
 ## OBKATIEKAT / Kingslayer request — 2026-12-28
 
 The user requested all obtainable drum charts for OBKATIEKAT plus the original
@@ -676,8 +737,10 @@ Gunnard Magnuson, `zip`, 507 + 57 MIDI-95 kicks, 4 non-silent audio stems, 22 to
 markers, lower difficulties). `SunnieD_`'s *Kingslayer* edition (`files`, 1 `song.opus`,
 5 tom markers, 479 + 59 MIDI-95 kicks) stays a `validated_reserve`. All six sources
 reported catalog `pro_drums = false`/`0` despite real markers; `song.ini` received
-`pro_drums = True` while notes/audio stayed intact. Default collection: **788 charts**
-(671 Pro, 117 ordinary), plus the unchanged optional *Nightmare* alternate.
+`pro_drums = True` while notes/audio stayed intact. Zero overlap exists with
+`song-library/catalogo-instalado.csv` (left unchanged until installed on the
+user's PC). Default collection: **788 charts** (671 Pro, 117 ordinary), plus the
+unchanged optional *Nightmare* alternate.
 
 Fresh isolated `python3 -I -S` recovery downloaded all five originals, verified 25
 asset hashes, ZIP CRC/members (`54,657,156` bytes), 8 full FFmpeg audio decodes via
@@ -685,7 +748,7 @@ asset hashes, ZIP CRC/members (`54,657,156` bytes), 8 full FFmpeg audio decodes 
 recipes/helpers, Onyx fixes, Qobuz coverage, optional Nightmare and frozen studies
 remain unchanged; `recover_pilot.py` updates only `COLLECTION_SHA256`. See
 `song-library/OBKATIEKAT-KINGSLAYER.md` and
-`docs/library-obkatiekat-kingslayer-verification.md`; `BACKLOG.md` `DCF-LIB-022` owns
+`docs/library-obkatiekat-kingslayer-verification.md`; `BACKLOG.md` `DCF-LIB-025` owns
 preparation status. Windows/Scan Songs/timing/pedal acceptance remain pending.
 
 ## Do not do yet

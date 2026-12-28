@@ -6,6 +6,16 @@ oferece o lote 53 com quatro faixas de bateria da OBKATIEKAT (*BREAK*, *To the H
 (Bring Me The Horizon ft. Babymetal), todas Pro Drums / Expert; três têm dois pedais
 confirmados. A seleção padrão agora tem **788 charts**, mais Nightmare opcional.
 
+**Catálogo instalado no GitHub:** [MUSICAS.md](MUSICAS.md) e
+[catalogo-instalado.csv](catalogo-instalado.csv) listam as **970 músicas únicas**
+instaladas localmente (151 artistas, 942 Pro Drums, 283 com notas 2x Kick
+opcionais, 0 duplicatas de chart) para consulta rápida antes de baixar pedidos
+novos em `Songs/Pedidos/` via `python -m drumforge.library.direct_install`. Use
+`python -m drumforge.library.catalog check` para consultar e `sync` para
+atualizar após novos downloads. O procedimento completo e seguro (somente módulos
+locais auditados) está na skill
+[clone-hero-drum-library](../.agents/skills/clone-hero-drum-library/SKILL.md).
+
 **Everlong e One Punch Man:** [EVERLONG-ONE-PUNCH-MAN.md](EVERLONG-ONE-PUNCH-MAN.md)
 oferece o lote 52 com Everlong (Foo Fighters) e The Hero!! (Jam Project), ambas
 Pro Drums / Expert. Dois pedais ficam não confirmados nessas fontes. Essa adição

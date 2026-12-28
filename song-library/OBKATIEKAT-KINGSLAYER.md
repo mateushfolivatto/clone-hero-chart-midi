@@ -67,6 +67,6 @@ The Horizon ft. Babymetal, Mrluigibear), todas Pro Drums / Expert. Três têm
 bumbos opcionais confirmados (BREAK 108, To the Hellfire 1.322, Kingslayer 57).
 Preserve o áudio/notas originais, receitas antigas, Nightmare opcional, correções
 do Onyx e estudos congelados. A coleção padrão soma 788 charts. Consulte BACKLOG.md
-DCF-LIB-022. Se o usuário pedir Undefeatable (SEGA SOUND TEAM / Sonic Frontiers),
+DCF-LIB-025. Se o usuário pedir Undefeatable (SEGA SOUND TEAM / Sonic Frontiers),
 baixe e inspecione os candidatos reais já listados na pesquisa antes de escolher.
 ```

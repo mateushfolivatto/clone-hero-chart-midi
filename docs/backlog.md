@@ -10,7 +10,7 @@ Fresh isolated stdlib recovery, offline resume (44 files), 8 full audio decodes 
 hashes/ZIP pass. Old recipes and Onyx fixes stay intact. See the
 [download guide and next prompt](../song-library/OBKATIEKAT-KINGSLAYER.md) and
 [verification](library-obkatiekat-kingslayer-verification.md). Canonical task
-status is `BACKLOG.md` `DCF-LIB-022`; Windows/game testing remains pending.
+status is `BACKLOG.md` `DCF-LIB-025`; Windows/game testing remains pending.
 
 ## 2026-11-15 — Everlong / One Punch Man
 

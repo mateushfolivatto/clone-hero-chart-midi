@@ -8,7 +8,7 @@ by SEGA SOUND TEAM, which was researched without downloading or adding it here.
 
 Batch 53 adds five verified four-lane **Pro Drums / Expert** charts. Default
 collection: **788 charts** (671 Pro, 117 ordinary), plus the unchanged optional
-*Nightmare* alternate. `BACKLOG.md` `DCF-LIB-022` owns preparation status. The
+*Nightmare* alternate. `BACKLOG.md` `DCF-LIB-025` owns preparation status. The
 [Windows guide](../song-library/OBKATIEKAT-KINGSLAYER.md) documents installation,
 selective recovery, `Modifiers > 2x Kick` and the next-session prompt.
 

@@ -629,7 +629,43 @@ See song-library/README.md for scope, evidence and the continuation prompt.
   docs/library-everlong-one-punch-man-verification.md. Preparation is complete;
   native Windows/game acceptance and pre-project duplicate review stay pending.
 
-- [x] **DCF-LIB-022 [P0]** Prepare all obtainable OBKATIEKAT drum charts (four
+- [x] **DCF-LIB-022 [P0]** Deduplicate and flatten the user's local Clone Hero
+  `Songs` folder and publish a searchable installed-song catalog on GitHub.
+  Verified and removed 27 duplicate charts (24 from nested `Songs/Songs/` batches,
+  2 from a partial top-level Lote 27 copy, 1 identical Burn It Down `notes.mid`
+  in `Complemento-antigas/`), flattened the remaining nested batch folders with
+  zero collisions, and preserved the two different-chart same-song pairs
+  (`Nightmare` and `Shepherd of Fire`) for user choice. Added
+  `src/drumforge/library/catalog.py` and `tests/test_library_catalog.py` without
+  modifying any pinned recipes or helpers. Published
+  `song-library/catalogo-instalado.csv` (941 songs, 133 artists, 913 Pro Drums,
+  268 with optional 2x Kick notes, 0 chart duplicates, relative paths only) and
+  `song-library/MUSICAS.md`. User **Scan Songs** re-run and choice on the two
+  different-chart pairs remain pending.
+
+- [x] **DCF-LIB-023 [P0]** Add reusable direct installer
+  (`src/drumforge/library/direct_install.py` + `tests/test_direct_install.py`)
+  and install all 29 obtainable missing tracks from the public Spotify Metal Mix
+  playlist into `Songs/Pedidos/`: 22 Encore native SNGs, 3 RhythmVerse ZIPs and
+  4 RhythmVerse RB3CONs converted natively on Windows with pinned Onyx 20261016
+  (1.00–2.73 s import, 31.91–81.84 s export). All 29 passed four-lane Expert and
+  Pro Drums marker checks (7 patched `pro_drums = True` from real markers), 15
+  include optional Expert+ 2x Kick notes, and 0 duplicates were added. Twelve
+  playlist entries remain unavailable/without a conservative four-lane source.
+  Re-synced `song-library/catalogo-instalado.csv` and `song-library/MUSICAS.md`
+  to **970 unique songs** (151 artists, 942 Pro Drums, 283 with optional 2x
+  Kick, 0 chart duplicates, 0 warnings). All pinned recipes/helpers remain
+  untouched. User **Scan Songs** and playtest remain pending.
+
+- [x] **DCF-LIB-024 [P0]** Create project-local skill
+  `.agents/skills/clone-hero-drum-library/SKILL.md` standardizing safe drum-chart
+  lookup, Spotify/Qobuz cross-check, Encore/RhythmVerse search, direct install
+  via audited `drumforge.library.direct_install`, duplicate cleanup via
+  `local_library.scan`, privacy hygiene and GitHub catalog sync via
+  `drumforge.library.catalog`. No external/unofficial skills or tools were
+  downloaded. All pinned recipes/helpers remain untouched.
+
+- [x] **DCF-LIB-025 [P0]** Prepare all obtainable OBKATIEKAT drum charts (four
   songs) plus original Bring Me The Horizon ft. Babymetal *Kingslayer* in batch 53,
   all Pro Drums / Expert. Six real primary sources were downloaded and inspected;
   Mrluigibear's ZIP (4 non-silent stems, 22 tom markers, 507 + 57 MIDI-95 kicks)
@@ -639,9 +675,11 @@ See song-library/README.md for scope, evidence and the continuation prompt.
   byte/size/mtime-identical offline resume (44 files) pass under isolated
   `python3 -I -S`. Earlier recipes/helpers, Onyx fixes, Qobuz coverage, optional
   Nightmare and frozen studies stay preserved; `recover_pilot.py` changes only its
-  index pin. Default collection now totals 788 charts. *Undefeatable* (SEGA SOUND
-  TEAM) was researched only and not added. See song-library/OBKATIEKAT-KINGSLAYER.md
-  and docs/library-obkatiekat-kingslayer-verification.md. Windows/game acceptance
+  index pin. Zero overlap exists with `song-library/catalogo-instalado.csv` (kept
+  unchanged until installed on the user's PC). Default collection now totals 788
+  charts. *Undefeatable* (SEGA SOUND TEAM) was researched only and not added. See
+  song-library/OBKATIEKAT-KINGSLAYER.md and
+  docs/library-obkatiekat-kingslayer-verification.md. Windows/game acceptance
   stays pending.
 
 No real songs were searched, downloaded, converted or verified in the game during
