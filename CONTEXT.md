@@ -751,6 +751,37 @@ remain unchanged; `recover_pilot.py` updates only `COLLECTION_SHA256`. See
 `docs/library-obkatiekat-kingslayer-verification.md`; `BACKLOG.md` `DCF-LIB-025` owns
 preparation status. Windows/Scan Songs/timing/pedal acceptance remain pending.
 
+## Undefeatable request — 2026-12-28
+
+Following the availability lookup, the user authorized executing the suggested
+prompt to download, inspect and compare all obtainable native drum editions of
+*Undefeatable* (*Sonic Frontiers OST* — SEGA SOUND TEAM / Tomoya Ohtani / Kellin
+Quinn), prioritizing four-lane Pro Drums / Expert and two pedals. All six native
+sources succeeded from active primary publications and passed four-lane/Pro Drums
+and novelty checks against all 788 existing songs. RhythmVerse's `Hoph2o/Benimaru`
+Drive link returned HTTP 404; Encore (`chartId 346877`) exposed the live folder.
+
+Batch 54 adds `Hoph2o/Benimaru` (`encore_346877`, Drive `files`): native
+`pro_drums = True` (zero INI patch), 2,276 base Expert gems, 827 base + 275 optional
+MIDI-95 kicks (**1,102** combined — highest of all six), 151 tom markers, full EMHX
+(4,400 lower-difficulty notes), `song.ogg` (-10.4 dB mean) and `crowd.ogg` (-69.1 dB).
+Five reserves stay recorded in `song-library/reports/undefeatable.csv`, notably
+`Equinox` (2,403 base gems, 154 tom markers, 894 + 200 kicks, Expert-only, `"Tomaya"`
+typo) and `Underoath628 v2_ps` (5 audio stems, 936 + 0 kicks, `unverified` 2x).
+Three RB3CON packages (`ThreeAreEss` 2x/1x, `Underoath628`) and ParaDB `M4C0AF7`
+stay researched-only because native Pro editions already existed without Onyx.
+
+Zero overlap exists with `song-library/catalogo-instalado.csv` (kept unchanged until
+installed). Default collection: **789 charts** (672 Pro, 117 ordinary), plus the
+unchanged optional *Nightmare* alternate. Fresh isolated `python3 -I -S` recovery
+reproduced all 5 assets (`9,722,319` bytes), `MixDrumRock-lote-54.zip` (`9,628,348`
+bytes), 2 full FFmpeg audio decodes via `inspect_song` and byte/size/mtime-identical
+offline resume across 11 files. Prior recipes/helpers, Onyx fixes, Qobuz coverage,
+optional Nightmare and frozen studies remain unchanged; `recover_pilot.py` updates
+only `COLLECTION_SHA256`. See `song-library/UNDEFEATABLE.md` and
+`docs/library-undefeatable-verification.md`; `BACKLOG.md` `DCF-LIB-026` owns
+preparation status. Windows/Scan Songs/timing/pedal acceptance remain pending.
+
 ## Do not do yet
 
 - GUI

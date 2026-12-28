@@ -414,3 +414,16 @@ finding. This file supplements the backlog; it does not redefine task completion
     record the runner-up as `validated_reserve`. Also note that Drive folders
     containing video/highway assets are filtered cleanly by
     `acquire_native`/`packages.py`.
+
+## 2026-12-28 — Stale RhythmVerse Drive links and stem-vs-2x tradeoffs
+
+60. **Cross-check Encore when a RhythmVerse Drive link returns HTTP 404, and weigh
+    stems against verified 2x kicks.** RhythmVerse's `Hoph2o/Benimaru` entry for
+    *Undefeatable* (`7080670dd4e14d1da8c2779cba6de629`) pointed to a dead Drive
+    folder (HTTP 404), while Encore (`chartId 346877`) exposed the live creator
+    folder and SNG mirror. Always check Encore's active `parentFolderId` before
+    marking a publication unavailable. Separately, `Underoath628 v2_ps` provided
+    five audio stems (`song.ogg` backing at -46.3 dB mean) yet only 936 ordinary
+    kicks with zero MIDI-95 extras (`unverified`), 116–166 fewer than the five
+    confirmed 2x editions. Inspect every candidate's kick/marker/diff/stem profile
+    and keep alternate trade-offs documented as `validated_reserve`.

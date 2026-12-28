@@ -2,10 +2,10 @@
   "schema_version": 1,
   "playlist_url": "https://open.qobuz.com/playlist/69773629",
   "playlist_entries": 744,
-  "unique_new_charts": 776,
+  "unique_new_charts": 777,
   "active_new_charts": 254,
   "drum_modes": {
-    "pro": 659,
+    "pro": 660,
     "standard": 117
   },
   "coverage_entries": {
@@ -15,9 +15,9 @@
     "pilot": 13,
     "blocked": 61
   },
-  "download_bytes": 15097765959,
-  "prepared_bytes": 12957326405,
-  "recommended_free_bytes": 43159902417,
+  "download_bytes": 15107488278,
+  "prepared_bytes": 12967048724,
+  "recommended_free_bytes": 43189069374,
   "game_verified": false,
   "batches": [
     {
@@ -506,6 +506,15 @@
       "drum_mode": "pro",
       "theme": "requests",
       "theme_label": "Pedidos — OBKATIEKAT e Kingslayer"
+    },
+    {
+      "number": 54,
+      "manifest": "collection_54.json",
+      "sha256": "287ecfa2cdb72353cafab7bd27f1855a46fbf46150429a2abbc36ac10a1d5b30",
+      "songs": 1,
+      "drum_mode": "pro",
+      "theme": "requests",
+      "theme_label": "Pedidos — Undefeatable"
     }
   ],
   "helpers": {
@@ -513,7 +522,7 @@
     "sevenzip.py": "822d12334b2ab821e3dfec5fcf38d99ce1dfc610c80cfae49170f8b83095da3a",
     "mega_recovery.py": "94149c758ca8f8d60989af41631fc4b2ba559a5f26039893f3704b52e9520191"
   },
-  "curated_charts": 522,
+  "curated_charts": 523,
   "curated_by_theme": {
     "lol": 13,
     "imagine": 15,
@@ -521,13 +530,13 @@
     "linkin-park": 207,
     "skillet": 133,
     "strokes": 20,
-    "requests": 8,
+    "requests": 9,
     "cod-zombies": 10,
     "avenged-sevenfold": 95
   },
-  "curated_download_bytes": 11145676145,
-  "curated_prepared_bytes": 9601282019,
-  "curated_recommended_free_bytes": 32495723831,
+  "curated_download_bytes": 11155398464,
+  "curated_prepared_bytes": 9611004338,
+  "curated_recommended_free_bytes": 32524890788,
   "linkin_park_expansion": {
     "charts": 207,
     "existing_band_charts": 33,

@@ -1,10 +1,15 @@
 # Biblioteca de músicas — MixDrumRock
 
+**Undefeatable (*Sonic Frontiers*):** [UNDEFEATABLE.md](UNDEFEATABLE.md) oferece o
+lote 54 com a edição `Hoph2o/Benimaru` (Tomoya Ohtani, Pro Drums / Expert, EMHX,
+827 + 275 bumbos MIDI `95` = 1.102 com 2x), escolhida entre seis fontes nativas
+inspecionadas. A seleção padrão agora tem **789 charts**, mais Nightmare opcional.
+
 **OBKATIEKAT e Kingslayer:** [OBKATIEKAT-KINGSLAYER.md](OBKATIEKAT-KINGSLAYER.md)
 oferece o lote 53 com quatro faixas de bateria da OBKATIEKAT (*BREAK*, *To the Hellfire*,
 *A Match Into Water (Cover)* e *Chu Chu Lovely*) e a versão original de *Kingslayer*
 (Bring Me The Horizon ft. Babymetal), todas Pro Drums / Expert; três têm dois pedais
-confirmados. A seleção padrão agora tem **788 charts**, mais Nightmare opcional.
+confirmados. Essa adição havia levado a seleção padrão a **788 charts**, mais Nightmare opcional.
 
 **Catálogo instalado no GitHub:** [MUSICAS.md](MUSICAS.md) e
 [catalogo-instalado.csv](catalogo-instalado.csv) listam as **970 músicas únicas**
