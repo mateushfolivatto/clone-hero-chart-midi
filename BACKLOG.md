@@ -629,6 +629,21 @@ See song-library/README.md for scope, evidence and the continuation prompt.
   docs/library-everlong-one-punch-man-verification.md. Preparation is complete;
   native Windows/game acceptance and pre-project duplicate review stay pending.
 
+- [x] **DCF-LIB-022 [P0]** Prepare all obtainable OBKATIEKAT drum charts (four
+  songs) plus original Bring Me The Horizon ft. Babymetal *Kingslayer* in batch 53,
+  all Pro Drums / Expert. Six real primary sources were downloaded and inspected;
+  Mrluigibear's ZIP (4 non-silent stems, 22 tom markers, 507 + 57 MIDI-95 kicks)
+  beat SunnieD_'s reserve (1 `song.opus`, 5 tom markers, 479 + 59 kicks). Three
+  selected songs confirm optional Expert+ kicks (1,487 total); two stay unverified.
+  All 25 assets, 8 full audio decodes, 9,428 base gems, ZIP CRC/hashes and
+  byte/size/mtime-identical offline resume (44 files) pass under isolated
+  `python3 -I -S`. Earlier recipes/helpers, Onyx fixes, Qobuz coverage, optional
+  Nightmare and frozen studies stay preserved; `recover_pilot.py` changes only its
+  index pin. Default collection now totals 788 charts. *Undefeatable* (SEGA SOUND
+  TEAM) was researched only and not added. See song-library/OBKATIEKAT-KINGSLAYER.md
+  and docs/library-obkatiekat-kingslayer-verification.md. Windows/game acceptance
+  stays pending.
+
 No real songs were searched, downloaded, converted or verified in the game during
 the organization slice. DCF-LIB-001 completion does not complete the workstream.
 The subsequent metadata-export slice captured the playlist only; it did not

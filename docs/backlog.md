@@ -1,5 +1,17 @@
 # Backlog navigation and Phase 0 report
 
+## 2026-12-28 — OBKATIEKAT / Kingslayer
+
+Batch 53 adds five requested Pro Drums / Expert charts (four OBKATIEKAT drum
+sources plus original Bring Me The Horizon ft. Babymetal *Kingslayer* by
+Mrluigibear; OBKATIEKAT's *Kingslayer* cover has no public drum chart). Three
+editions have confirmed optional Expert+ kicks (1,487 total); two remain unverified.
+Fresh isolated stdlib recovery, offline resume (44 files), 8 full audio decodes and
+hashes/ZIP pass. Old recipes and Onyx fixes stay intact. See the
+[download guide and next prompt](../song-library/OBKATIEKAT-KINGSLAYER.md) and
+[verification](library-obkatiekat-kingslayer-verification.md). Canonical task
+status is `BACKLOG.md` `DCF-LIB-022`; Windows/game testing remains pending.
+
 ## 2026-11-15 — Everlong / One Punch Man
 
 Batch 52 adds both requested Pro Drums / Expert charts, with two pedals explicitly

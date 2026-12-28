@@ -2,10 +2,10 @@
   "schema_version": 1,
   "playlist_url": "https://open.qobuz.com/playlist/69773629",
   "playlist_entries": 744,
-  "unique_new_charts": 771,
+  "unique_new_charts": 776,
   "active_new_charts": 254,
   "drum_modes": {
-    "pro": 654,
+    "pro": 659,
     "standard": 117
   },
   "coverage_entries": {
@@ -15,9 +15,9 @@
     "pilot": 13,
     "blocked": 61
   },
-  "download_bytes": 15042919371,
-  "prepared_bytes": 12901912378,
-  "recommended_free_bytes": 42994227775,
+  "download_bytes": 15097765959,
+  "prepared_bytes": 12957326405,
+  "recommended_free_bytes": 43159902417,
   "game_verified": false,
   "batches": [
     {
@@ -497,6 +497,15 @@
       "drum_mode": "pro",
       "theme": "requests",
       "theme_label": "Pedidos — Everlong e One Punch Man"
+    },
+    {
+      "number": 53,
+      "manifest": "collection_53.json",
+      "sha256": "c31606ca8dada0abf1ceb09b37fb1bcfcb857e314bd458f5d88ea93ea28c491f",
+      "songs": 5,
+      "drum_mode": "pro",
+      "theme": "requests",
+      "theme_label": "Pedidos — OBKATIEKAT e Kingslayer"
     }
   ],
   "helpers": {
@@ -504,21 +513,21 @@
     "sevenzip.py": "822d12334b2ab821e3dfec5fcf38d99ce1dfc610c80cfae49170f8b83095da3a",
     "mega_recovery.py": "94149c758ca8f8d60989af41631fc4b2ba559a5f26039893f3704b52e9520191"
   },
-  "curated_charts": 517,
+  "curated_charts": 522,
   "curated_by_theme": {
     "lol": 13,
-    "similar": 21,
     "imagine": 15,
+    "similar": 21,
     "linkin-park": 207,
     "skillet": 133,
     "strokes": 20,
-    "requests": 3,
+    "requests": 8,
     "cod-zombies": 10,
     "avenged-sevenfold": 95
   },
-  "curated_download_bytes": 11090829557,
-  "curated_prepared_bytes": 9545867992,
-  "curated_recommended_free_bytes": 32330049189,
+  "curated_download_bytes": 11145676145,
+  "curated_prepared_bytes": 9601282019,
+  "curated_recommended_free_bytes": 32495723831,
   "linkin_park_expansion": {
     "charts": 207,
     "existing_band_charts": 33,

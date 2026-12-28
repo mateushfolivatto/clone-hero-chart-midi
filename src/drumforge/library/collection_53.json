@@ -1,0 +1,462 @@
+{
+  "schema_version": 1,
+  "batch_number": 53,
+  "collection_folder": "MixDrumRock - Lote 53 - OBKATIEKAT e Kingslayer",
+  "archive_name": "MixDrumRock-lote-53.zip",
+  "game_verified": false,
+  "drum_mode": "pro",
+  "theme": "requests",
+  "theme_label": "Pedidos — OBKATIEKAT e Kingslayer",
+  "songs": [
+    {
+      "artist": "Obkatiekat",
+      "title": "BREAK",
+      "file_id": "encore_606264",
+      "source_url": "https://drive.google.com/drive/folders/1eem0cV8TOCu6o5PhpcdDKDAVM-zUxx0P",
+      "download_url": "https://drive.google.com/drive/folders/1eem0cV8TOCu6o5PhpcdDKDAVM-zUxx0P",
+      "archive_format": "files",
+      "folder": "Obkatiekat - BREAK [encore60]",
+      "charter": "Speeder",
+      "set_pro_drums": true,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "chart",
+          "expert_note_on_count": 1416,
+          "kick_note_on_count": 644,
+          "expert_plus_kick_note_on_count": 108,
+          "kick_note_on_count_with_2x": 752,
+          "cymbal_marker_count": 532,
+          "last_expert_onset_seconds": 271.446,
+          "validation_scope": "ExpertDrums and tempo map; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 1,
+        "game_verified": false
+      },
+      "match": {
+        "file_id": "encore_606264",
+        "artist": "Obkatiekat",
+        "title": "BREAK",
+        "source_url": "https://drive.google.com/drive/folders/1eem0cV8TOCu6o5PhpcdDKDAVM-zUxx0P",
+        "download_url": "https://drive.google.com/drive/folders/1eem0cV8TOCu6o5PhpcdDKDAVM-zUxx0P",
+        "game": "ch",
+        "catalog": "Encore",
+        "catalog_api": "https://api.enchor.us/search",
+        "catalog_charter": "Speeder",
+        "catalog_has_2x": true,
+        "catalog_md5": "5a1701adaf30e9b30bae6f40489980bd",
+        "match_basis": "Exact requested artist/song; original creator publication; actual Expert four-lane/Pro and double-kick inspection completed."
+      },
+      "files": [
+        {
+          "archive_name": "album.jpg",
+          "name": "album.jpg",
+          "sha256": "2bf59dcf3f5dec6b57f0cdd9796994f21b08a1331a5167822a21605b1bf5e166",
+          "download_url": "https://drive.google.com/uc?export=download&id=16cY9R-4iCZSWo7Eck-JncghhUfrLaqp_",
+          "source_sha256": "2bf59dcf3f5dec6b57f0cdd9796994f21b08a1331a5167822a21605b1bf5e166",
+          "bytes": 66342
+        },
+        {
+          "archive_name": "notes.chart",
+          "name": "notes.chart",
+          "sha256": "df6ee711ff6bebf47edad92bb2a23676236b2e200a41a80488766628f4f13e05",
+          "download_url": "https://drive.google.com/uc?export=download&id=1M-E6LN_PnJIbQjuvOnwvJ0fS0qdEUtfO",
+          "source_sha256": "df6ee711ff6bebf47edad92bb2a23676236b2e200a41a80488766628f4f13e05",
+          "bytes": 46049
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "51decd229d7c259e087626e9c70037d618d803221071eef123577eb9e1b86345",
+          "download_url": "https://drive.google.com/uc?export=download&id=1KLWN4s4l173J7TkAnQgjCPwtpGlZPxLB",
+          "source_sha256": "f2fd281a0227113cf025df43a01fdb941e8fe7a09b8413fd9b53af77e4936836",
+          "bytes": 226
+        },
+        {
+          "archive_name": "song.ogg",
+          "name": "song.ogg",
+          "sha256": "6ce33840619ffe5bca66167286679a3d4ffe567ebfba6e66fcb98ccf6951c843",
+          "download_url": "https://drive.google.com/uc?export=download&id=1fYEzPYeE7SiZzRSVyBdZCuIP6c8w66PD",
+          "source_sha256": "6ce33840619ffe5bca66167286679a3d4ffe567ebfba6e66fcb98ccf6951c843",
+          "bytes": 10194579
+        }
+      ],
+      "prepared_bytes": 10307213,
+      "double_kick": {
+        "confirmed": true,
+        "status": "confirmed_expert_plus",
+        "optional_kick_notes": 108,
+        "author_claim": true,
+        "author_claim_basis": "Encore catalog has2xKick=true",
+        "basis": "Actual optional Expert+ kick notes inspected (MIDI 95 or .chart 32); enable Modifiers > 2x Kick in Clone Hero."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "obkatiekatbreak",
+      "selection_scope": "Requested OBKATIEKAT drum charts and original Bring Me The Horizon (ft. BABYMETAL) Kingslayer; OBKATIEKAT Kingslayer cover has no public drum chart. Two-pedal priority checked in actual original files."
+    },
+    {
+      "artist": "OBKATIEKAT",
+      "title": "To the Hellfire (Lorna Shore cover)",
+      "file_id": "4421c2bbc0344051bd21a674771699a3",
+      "source_url": "https://rhythmverse.co/songfile/4421c2bbc0344051bd21a674771699a3",
+      "download_url": "https://drive.google.com/uc?export=download&id=1aMgTyZEXApNPIZoyD9GkTp8q-s0HAdCG",
+      "archive_format": "7z",
+      "folder": "OBKATIEKAT - To the Hellfire (Lorna Shore cover) [4421c2bb]",
+      "charter": "<color=#3DD33D>Deltarak</color> & NCV",
+      "set_pro_drums": true,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "chart",
+          "expert_note_on_count": 3446,
+          "kick_note_on_count": 1483,
+          "expert_plus_kick_note_on_count": 1322,
+          "kick_note_on_count_with_2x": 2805,
+          "cymbal_marker_count": 851,
+          "last_expert_onset_seconds": 364.141,
+          "validation_scope": "ExpertDrums and tempo map; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 1,
+        "game_verified": false
+      },
+      "match": {
+        "file_id": "4421c2bbc0344051bd21a674771699a3",
+        "artist": "OBKATIEKAT",
+        "title": "To the Hellfire (Lorna Shore cover)",
+        "source_url": "https://rhythmverse.co/songfile/4421c2bbc0344051bd21a674771699a3",
+        "download_url": "https://drive.google.com/file/d/1aMgTyZEXApNPIZoyD9GkTp8q-s0HAdCG/view",
+        "game": "ch",
+        "catalog": "RhythmVerse+Encore",
+        "catalog_api": "https://api.enchor.us/search",
+        "catalog_charter": "Deltarak & NCV",
+        "catalog_has_2x": true,
+        "catalog_md5": "b608b902f99489b8de0e60646608d62e",
+        "match_basis": "Exact requested artist/song; original creator publication; actual Expert four-lane/Pro and double-kick inspection completed."
+      },
+      "files": [
+        {
+          "archive_name": "OBKATIEKAT - To the Hellfire [Deltarak & NCV]/album.png",
+          "name": "album.png",
+          "sha256": "483fa87473e2ee188f3fee4a948e2206aa131b781bf5907b18ba7f2a478c0775"
+        },
+        {
+          "archive_name": "OBKATIEKAT - To the Hellfire [Deltarak & NCV]/background.jpg",
+          "name": "background.jpg",
+          "sha256": "423ab0288cd2b05174ef1155ee86bda138e37177dda38fa697af8c2ec81fe69c"
+        },
+        {
+          "archive_name": "OBKATIEKAT - To the Hellfire [Deltarak & NCV]/notes.chart",
+          "name": "notes.chart",
+          "sha256": "03d077f73a4b2828ebfd8440317cf1398957799906b75ce596764a1ca92d956c"
+        },
+        {
+          "archive_name": "OBKATIEKAT - To the Hellfire [Deltarak & NCV]/song.ini",
+          "name": "song.ini",
+          "sha256": "f4d681976d1aa7baa424f9f273c43aae5056a4e180a4a80af6f2b03c852e19d8"
+        },
+        {
+          "archive_name": "OBKATIEKAT - To the Hellfire [Deltarak & NCV]/song.ogg",
+          "name": "song.ogg",
+          "sha256": "b06684627bcdee1676af165cd5ae3d4506779a7cbf46303b76ff0ccc297cf356"
+        }
+      ],
+      "archive_sha256": "c9fe4c9faa4d4b74fa42446b790032e488b772fa731a1e0fcc76d38e83024493",
+      "archive_bytes": 14303422,
+      "prepared_bytes": 14645239,
+      "double_kick": {
+        "confirmed": true,
+        "status": "confirmed_expert_plus",
+        "optional_kick_notes": 1322,
+        "author_claim": true,
+        "author_claim_basis": "Encore catalog has2xKick=true",
+        "basis": "Actual optional Expert+ kick notes inspected (MIDI 95 or .chart 32); enable Modifiers > 2x Kick in Clone Hero."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "obkatiekattothehellfire",
+      "selection_scope": "Requested OBKATIEKAT drum charts and original Bring Me The Horizon (ft. BABYMETAL) Kingslayer; OBKATIEKAT Kingslayer cover has no public drum chart. Two-pedal priority checked in actual original files."
+    },
+    {
+      "artist": "CottontailVA, Obkatiekat",
+      "title": "A Match Into Water (Cover)",
+      "file_id": "encore_447863",
+      "source_url": "https://drive.google.com/drive/folders/1zFoAzzauti6LzTxvkMTkpQT1gqqZq7Bn",
+      "download_url": "https://drive.google.com/drive/folders/1zFoAzzauti6LzTxvkMTkpQT1gqqZq7Bn",
+      "archive_format": "files",
+      "folder": "CottontailVA, Obkatiekat - A Match Into Water (Cover) [encore44]",
+      "charter": "Speeder",
+      "set_pro_drums": true,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "chart",
+          "expert_note_on_count": 1664,
+          "kick_note_on_count": 593,
+          "expert_plus_kick_note_on_count": 0,
+          "kick_note_on_count_with_2x": 593,
+          "cymbal_marker_count": 415,
+          "last_expert_onset_seconds": 207.816,
+          "validation_scope": "ExpertDrums and tempo map; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 1,
+        "game_verified": false
+      },
+      "match": {
+        "file_id": "encore_447863",
+        "artist": "CottontailVA, Obkatiekat",
+        "title": "A Match Into Water (Cover)",
+        "source_url": "https://drive.google.com/drive/folders/1zFoAzzauti6LzTxvkMTkpQT1gqqZq7Bn",
+        "download_url": "https://drive.google.com/drive/folders/1zFoAzzauti6LzTxvkMTkpQT1gqqZq7Bn",
+        "game": "ch",
+        "catalog": "Encore",
+        "catalog_api": "https://api.enchor.us/search",
+        "catalog_charter": "Speeder",
+        "catalog_has_2x": false,
+        "catalog_md5": "0f9259cf5517e0ea39779d726e20f96c",
+        "match_basis": "Exact requested artist/song; original creator publication; actual Expert four-lane/Pro and double-kick inspection completed."
+      },
+      "files": [
+        {
+          "archive_name": "album.jpg",
+          "name": "album.jpg",
+          "sha256": "c4e8ab4baf2d67b604ef367369c065096dc8166a7884febf1c41e98605d4d4fc",
+          "download_url": "https://drive.google.com/uc?export=download&id=1NShYkEzYy7jCNstUvhF3mgWKw3KhIL73",
+          "source_sha256": "c4e8ab4baf2d67b604ef367369c065096dc8166a7884febf1c41e98605d4d4fc",
+          "bytes": 210110
+        },
+        {
+          "archive_name": "notes.chart",
+          "name": "notes.chart",
+          "sha256": "24d75ad00f54d2c2b745af1dc704e9034454b77de3c268f0e4c9a56c8a7552f0",
+          "download_url": "https://drive.google.com/uc?export=download&id=1n8ZiDs1OfaONtITtfR1O2ltoMJqbI-kV",
+          "source_sha256": "24d75ad00f54d2c2b745af1dc704e9034454b77de3c268f0e4c9a56c8a7552f0",
+          "bytes": 52717
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "95ec95cbbe572137401c3e1a0716a6e2d5a88108accc9f3f2d1759a8da3dd7bd",
+          "download_url": "https://drive.google.com/uc?export=download&id=1uqekEWGHtRhjNvZzquGhJgpGR3iulxMD",
+          "source_sha256": "497045f8e78aa5c23351a79df61750c38e3f0808e0577affc476503c049e6f38",
+          "bytes": 248
+        },
+        {
+          "archive_name": "song.ogg",
+          "name": "song.ogg",
+          "sha256": "63d7416a95c8e79cfb333386eea25f1aa4c996feff994215041b731547f626a2",
+          "download_url": "https://drive.google.com/uc?export=download&id=17BwiE89GwZl6jlt5aT61xXOi06My85-u",
+          "source_sha256": "63d7416a95c8e79cfb333386eea25f1aa4c996feff994215041b731547f626a2",
+          "bytes": 6273368
+        }
+      ],
+      "prepared_bytes": 6536446,
+      "double_kick": {
+        "confirmed": false,
+        "status": "unverified",
+        "optional_kick_notes": 0,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "No optional Expert+ notes or verified full-2x author claim in this original; zero extras does not establish a one-pedal reduction."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "cottontailvaobkatiekatamatchintowater",
+      "selection_scope": "Requested OBKATIEKAT drum charts and original Bring Me The Horizon (ft. BABYMETAL) Kingslayer; OBKATIEKAT Kingslayer cover has no public drum chart. Two-pedal priority checked in actual original files."
+    },
+    {
+      "artist": "Bao Feat Obkatiekat",
+      "title": "Chu Chu Lovely",
+      "file_id": "encore_416273",
+      "source_url": "https://drive.google.com/drive/folders/1tm66r_B35o4xvlMBShryiMtiDNJcEcbi",
+      "download_url": "https://drive.google.com/drive/folders/1tm66r_B35o4xvlMBShryiMtiDNJcEcbi",
+      "archive_format": "files",
+      "folder": "Bao Feat Obkatiekat - Chu Chu Lovely [encore41]",
+      "charter": "<b><color=#8700FF>S</color><color=#B900FF>a</color><color=#E800FF>n</color><color=#FF00D8>g</color> <color=#FF00A2>D</color><color=#FF0064>u</color><color=#FF003E>t</color><color=#FF0000>a</color></b> & FbS-13",
+      "set_pro_drums": true,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "chart",
+          "expert_note_on_count": 1424,
+          "kick_note_on_count": 520,
+          "expert_plus_kick_note_on_count": 0,
+          "kick_note_on_count_with_2x": 520,
+          "cymbal_marker_count": 460,
+          "last_expert_onset_seconds": 186.037,
+          "validation_scope": "ExpertDrums and tempo map; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 1,
+        "game_verified": false
+      },
+      "match": {
+        "file_id": "encore_416273",
+        "artist": "Bao Feat Obkatiekat",
+        "title": "Chu Chu Lovely",
+        "source_url": "https://drive.google.com/drive/folders/1tm66r_B35o4xvlMBShryiMtiDNJcEcbi",
+        "download_url": "https://drive.google.com/drive/folders/1tm66r_B35o4xvlMBShryiMtiDNJcEcbi",
+        "game": "ch",
+        "catalog": "Encore",
+        "catalog_api": "https://api.enchor.us/search",
+        "catalog_charter": "Sang Duta & FbS-13",
+        "catalog_has_2x": false,
+        "catalog_md5": "2a6f6cb28adb898491758d7f583017bc",
+        "match_basis": "Exact requested artist/song; original creator publication; actual Expert four-lane/Pro and double-kick inspection completed."
+      },
+      "files": [
+        {
+          "archive_name": "album.png",
+          "name": "album.png",
+          "sha256": "e00aa09c8a382bcd3d52e993626df61cf59436ac53c1c4aa79997997134afb55",
+          "download_url": "https://drive.google.com/uc?export=download&id=1z6C-K0P2FZAm4WVp5z_S1JyuIn5fYkZu",
+          "source_sha256": "e00aa09c8a382bcd3d52e993626df61cf59436ac53c1c4aa79997997134afb55",
+          "bytes": 199876
+        },
+        {
+          "archive_name": "background.png",
+          "name": "background.png",
+          "sha256": "e364d6d2d1661fc979c33265225f366abcae73428fdd7fdab085c9d0fb4d0456",
+          "download_url": "https://drive.google.com/uc?export=download&id=1yH4hR1p7JBa2f9QH-WewJq8PkLr21C_P",
+          "source_sha256": "e364d6d2d1661fc979c33265225f366abcae73428fdd7fdab085c9d0fb4d0456",
+          "bytes": 541558
+        },
+        {
+          "archive_name": "notes.chart",
+          "name": "notes.chart",
+          "sha256": "9c842c91155417a3598ef4988675644ef99f44affe05ccbb520f7e9ab2866556",
+          "download_url": "https://drive.google.com/uc?export=download&id=1hxk-zkbUMLw-IoBATyE5oIvH96A6hw4Y",
+          "source_sha256": "9c842c91155417a3598ef4988675644ef99f44affe05ccbb520f7e9ab2866556",
+          "bytes": 92116
+        },
+        {
+          "archive_name": "song.ini",
+          "name": "song.ini",
+          "sha256": "dc804ed53944d596458224f439baff4d6f698f044c54f43842f62546a825ccae",
+          "download_url": "https://drive.google.com/uc?export=download&id=1QfoU0BipsAfpQAX4H2Dc3JQ0c2xXj01Z",
+          "source_sha256": "47d620abdd59b3b2e7fa6f05407d4bf83dba06c9fe283fb094eb47e0a5a223f2",
+          "bytes": 503
+        },
+        {
+          "archive_name": "song.ogg",
+          "name": "song.ogg",
+          "sha256": "98ce113664e4d65673082a644078e82e8ed2b29b7ffa2e9623198b9a676f07e8",
+          "download_url": "https://drive.google.com/uc?export=download&id=1o-15wzCzUFHD9_Roko3SWzSbHJzKHlSW",
+          "source_sha256": "98ce113664e4d65673082a644078e82e8ed2b29b7ffa2e9623198b9a676f07e8",
+          "bytes": 6694946
+        }
+      ],
+      "prepared_bytes": 7529001,
+      "double_kick": {
+        "confirmed": false,
+        "status": "unverified",
+        "optional_kick_notes": 0,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "No optional Expert+ notes or verified full-2x author claim in this original; zero extras does not establish a one-pedal reduction."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "baofeatobkatiekatchuchulovely",
+      "selection_scope": "Requested OBKATIEKAT drum charts and original Bring Me The Horizon (ft. BABYMETAL) Kingslayer; OBKATIEKAT Kingslayer cover has no public drum chart. Two-pedal priority checked in actual original files."
+    },
+    {
+      "artist": "Bring Me The Horizon ft. Babymetal",
+      "title": "Kingslayer",
+      "file_id": "77bd919418894f12ab8a7104ea82181d",
+      "source_url": "https://rhythmverse.co/songfile/77bd919418894f12ab8a7104ea82181d",
+      "download_url": "https://drive.google.com/uc?export=download&id=1m_VL86Ig_T8_A6speYIpQPZSOH7Nfzj7",
+      "archive_format": "zip",
+      "folder": "Bring Me The Horizon ft. Babymetal - Kingslayer [77bd9194]",
+      "charter": "Mrluigibear",
+      "set_pro_drums": true,
+      "drum_mode": "pro",
+      "validation": {
+        "drums": {
+          "format": "mid",
+          "expert_note_on_count": 1478,
+          "kick_note_on_count": 507,
+          "expert_plus_kick_note_on_count": 57,
+          "kick_note_on_count_with_2x": 564,
+          "tom_marker_count": 22,
+          "last_expert_onset_seconds": 215.513,
+          "validation_scope": "conductor and PART DRUMS; other instruments unverified",
+          "pro_drums_configured": true,
+          "pro_drums_evidence": true
+        },
+        "decoded_audio_files": 4,
+        "game_verified": false
+      },
+      "match": {
+        "file_id": "77bd919418894f12ab8a7104ea82181d",
+        "artist": "Bring Me The Horizon ft. Babymetal",
+        "title": "Kingslayer",
+        "source_url": "https://rhythmverse.co/songfile/77bd919418894f12ab8a7104ea82181d",
+        "download_url": "https://drive.google.com/file/d/1m_VL86Ig_T8_A6speYIpQPZSOH7Nfzj7/view",
+        "game": "rv",
+        "catalog": "RhythmVerse",
+        "catalog_charter": "Gunnard Magnuson",
+        "match_basis": "Exact requested artist/song; original creator publication; actual Expert four-lane/Pro and double-kick inspection completed."
+      },
+      "files": [
+        {
+          "archive_name": "Kingslayer - Bring Me The Horizon - Full Band/album.png",
+          "name": "album.png",
+          "sha256": "1c64aaecee00b74c39c4325fd60a93996ea7606be4fe59416a88d5244baa56dd"
+        },
+        {
+          "archive_name": "Kingslayer - Bring Me The Horizon - Full Band/bass.ogg",
+          "name": "bass.ogg",
+          "sha256": "fe226bf31339d390f88f0e49c159a05504389dc0cc81723a6f99e2ff480d601d"
+        },
+        {
+          "archive_name": "Kingslayer - Bring Me The Horizon - Full Band/drums.ogg",
+          "name": "drums.ogg",
+          "sha256": "ed5c197c2255ee5ae60e36aaa27a7bcf3e08e79cf19c23d99479959eebc33480"
+        },
+        {
+          "archive_name": "Kingslayer - Bring Me The Horizon - Full Band/guitar.ogg",
+          "name": "guitar.ogg",
+          "sha256": "bc6263fdcac1f06447f9e880a9d898c53e2cade09640babf5739b8f82fbfc867"
+        },
+        {
+          "archive_name": "Kingslayer - Bring Me The Horizon - Full Band/notes.mid",
+          "name": "notes.mid",
+          "sha256": "352351cbc0805147b5c79c6132610ffb3c4fa9f2e6c632cd45fc6c07e7f59f57"
+        },
+        {
+          "archive_name": "Kingslayer - Bring Me The Horizon - Full Band/song.ini",
+          "name": "song.ini",
+          "sha256": "1906ace5720fae9c489cada4aca8c0ad695aaa3b262ffef93dbf04b2e2428754"
+        },
+        {
+          "archive_name": "Kingslayer - Bring Me The Horizon - Full Band/vocals.ogg",
+          "name": "vocals.ogg",
+          "sha256": "551a8b25993e5b629213f067c2c8f82b8e9e5110e16bba78cfae1b1d92dc3def"
+        }
+      ],
+      "archive_sha256": "4e7ce344fec71b14954b4ed8df54e1b035367f5ec4e146cf8f3a354d215044f2",
+      "archive_bytes": 16170528,
+      "prepared_bytes": 16396128,
+      "double_kick": {
+        "confirmed": true,
+        "status": "confirmed_expert_plus",
+        "optional_kick_notes": 57,
+        "author_claim": false,
+        "author_claim_basis": null,
+        "basis": "Actual optional Expert+ kick notes inspected (MIDI 95 or .chart 32); enable Modifiers > 2x Kick in Clone Hero."
+      },
+      "qobuz_track_ids": [],
+      "playlist_track_ids": [],
+      "curation_key": "bmthkingslayer",
+      "selection_scope": "Requested OBKATIEKAT drum charts and original Bring Me The Horizon (ft. BABYMETAL) Kingslayer; OBKATIEKAT Kingslayer cover has no public drum chart. Two-pedal priority checked in actual original files."
+    }
+  ]
+}

@@ -1,9 +1,15 @@
 # Biblioteca de músicas — MixDrumRock
 
+**OBKATIEKAT e Kingslayer:** [OBKATIEKAT-KINGSLAYER.md](OBKATIEKAT-KINGSLAYER.md)
+oferece o lote 53 com quatro faixas de bateria da OBKATIEKAT (*BREAK*, *To the Hellfire*,
+*A Match Into Water (Cover)* e *Chu Chu Lovely*) e a versão original de *Kingslayer*
+(Bring Me The Horizon ft. Babymetal), todas Pro Drums / Expert; três têm dois pedais
+confirmados. A seleção padrão agora tem **788 charts**, mais Nightmare opcional.
+
 **Everlong e One Punch Man:** [EVERLONG-ONE-PUNCH-MAN.md](EVERLONG-ONE-PUNCH-MAN.md)
 oferece o lote 52 com Everlong (Foo Fighters) e The Hero!! (Jam Project), ambas
-Pro Drums / Expert. Dois pedais ficam não confirmados nessas fontes. A seleção
-padrão agora tem **783 charts**, mais Nightmare opcional.
+Pro Drums / Expert. Dois pedais ficam não confirmados nessas fontes. Essa adição
+havia levado a seleção padrão a **783 charts**, mais Nightmare opcional.
 
 **Avenged Sevenfold:** [AVENGED-SEVENFOLD.md](AVENGED-SEVENFOLD.md) reúne 95 charts
 novos nos lotes 45–51, todos Pro Drums / Expert, incluindo Almost Easy, Bat Country

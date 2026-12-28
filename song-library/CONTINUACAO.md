@@ -1,10 +1,16 @@
 # Baixar a continuação da MixDrumRock
 
+**OBKATIEKAT e Kingslayer:** [OBKATIEKAT-KINGSLAYER.md](OBKATIEKAT-KINGSLAYER.md)
+traz o lote 53 com cinco músicas Pro Drums / Expert: quatro da OBKATIEKAT e a versão
+original de *Kingslayer* (Bring Me The Horizon ft. Babymetal). Três têm dois pedais
+confirmados; reserve 1 GB livre para esse lote. A coleção padrão agora tem 788 charts,
+mais Nightmare opcional.
+
 **Everlong e One Punch Man:** [EVERLONG-ONE-PUNCH-MAN.md](EVERLONG-ONE-PUNCH-MAN.md)
 traz o lote 52 com duas músicas Pro Drums / Expert: Everlong (Foo Fighters) e
 The Hero!! (Jam Project), abertura da primeira temporada de One Punch Man.
 O guia recupera somente esse lote e recomenda 1 GB livre; 2x não foi confirmado.
-A coleção padrão agora tem 783 charts, mais Nightmare opcional.
+Essa adição havia chegado a 783 charts, mais Nightmare opcional.
 
 **Avenged Sevenfold:** [AVENGED-SEVENFOLD.md](AVENGED-SEVENFOLD.md) traz 95 charts
 novos nos lotes 45–51, todos Pro Drums / Expert, incluindo Almost Easy, Bat Country
@@ -41,7 +47,7 @@ As receitas anteriores e correções do Onyx foram preservadas.
 **Novos lotes temáticos 13–18:** [TEMATICOS.md](TEMATICOS.md) traz 45 charts
 adicionais de League of Legends, Imagine Dragons e bandas semelhantes a Linkin Park,
 sem repetir o piloto/lotes 02–12. Use o bloco dessa página para baixar somente
-os novos lotes. O comando geral abaixo agora percorre todos os lotes 02–52 e
+os novos lotes. O comando geral abaixo agora percorre todos os lotes 02–53 e
 reaproveita os já conferidos. As receitas antigas e correções do Onyx foram mantidas.
 
 Os números a seguir descrevem a preparação anterior da playlist Qobuz:
@@ -58,8 +64,8 @@ Os downloads originais somam aproximadamente **3,7 GiB**. Reserve pelo menos
 somam aproximadamente 3,1 GiB. Alguns originais incluem vídeo/arquivos extras que
 ficam fora das pastas entregues ao jogo.
 
-Para executar o comando geral com **todos os lotes 02–52**, incluindo a curadoria
-temática, reserve **43 GB livres**. Para somente os lotes 13–18, TEMATICOS.md
+Para executar o comando geral com **todos os lotes 02–53**, incluindo a curadoria
+temática, reserve **44 GB livres**. Para somente os lotes 13–18, TEMATICOS.md
 oferece o comando seletivo e recomenda 4 GB livres.
 
 Use a mesma pasta do piloto. As novas músicas ficam em `Songs\MixDrumRock - Lote XX`,
